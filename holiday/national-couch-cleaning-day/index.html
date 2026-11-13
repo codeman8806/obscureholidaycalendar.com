@@ -819,6 +819,12 @@
         <p>Dust mites thrive in dark, warm, humid spots, so a sofa that gets sat on daily — with a steady supply of shed skin cells for them to feed on — is close to an ideal habitat.</p>
       </section>
 
+      <section class="section shop-cta" id="shop-cta">
+        <h2>Get the merch</h2>
+        <p>Celebrating today? Grab official National Couch Cleaning Day gear from the shop.</p>
+        <a class="btn-pill shop-cta-link" href="https://shop.obscureholidaycalendar.com/?utm_source=site&utm_medium=content_cta&utm_campaign=national-couch-cleaning-day" target="_blank" rel="noopener">Shop the merch →</a>
+      </section>
+
   <section class="section ad-section" aria-label="Advertisement">
 
 
@@ -941,6 +947,7 @@
       const recentList = document.querySelector('.recent-list');
       const pageData = { slug: "national-couch-cleaning-day", name: "National Couch Cleaning Day", url: "https://www.obscureholidaycalendar.com/holiday/national-couch-cleaning-day/?utm_source=share&utm_medium=copy&utm_campaign=holiday_page&utm_content=national-couch-cleaning-day" };
       const shopLink = document.querySelector('.shop-link');
+      const shopCtaLink = document.querySelector('.shop-cta-link');
 
       function setFeedback(msg) {
         if (feedback) feedback.textContent = msg;
@@ -1005,6 +1012,15 @@
           gtag('event', 'shop_click', {
             link_url: shopLink.href,
             link_text: 'Shop',
+            source_page: "national-couch-cleaning-day"
+          });
+        });
+      }
+      if (shopCtaLink && window.gtag) {
+        shopCtaLink.addEventListener('click', () => {
+          gtag('event', 'shop_click', {
+            link_url: shopCtaLink.href,
+            link_text: 'Shop CTA (content)',
             source_page: "national-couch-cleaning-day"
           });
         });
