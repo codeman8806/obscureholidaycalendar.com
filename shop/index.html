@@ -3,7 +3,6 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="google-adsense-account" content="ca-pub-7162731177966348" />
   <title>Shop — Obscure Holiday Calendar</title>
   <meta name="robots" content="noindex,follow" />
   <meta http-equiv="refresh" content="0; url=https://shop.obscureholidaycalendar.com/" />
@@ -48,6 +47,20 @@
     })();
   </script>
 
+  <meta name="apple-itunes-app" content="app-id=6755315850" />
+  <!-- app_store_click: logs App Store / Google Play badge taps to GA4 -->
+  <script>
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"], a[href*="play.google.com/store"]');
+      if (!a || !window.gtag) return;
+      gtag("event", "app_store_click", {
+        store: a.href.indexOf("apps.apple.com") > -1 ? "app_store" : "google_play",
+        page_path: location.pathname,
+        link_url: a.href,
+        transport_type: "beacon"
+      });
+    }, true);
+  </script>
 </head>
 <body class="modern">
   <main class="card">

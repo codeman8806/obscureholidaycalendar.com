@@ -18,26 +18,6 @@
   <meta name="twitter:title" content="2026 National Day Report: 743 Observances, Fully Re-Audited" />
   <meta name="twitter:description" content="A fully re-audited data analysis of 743 observances: honest category breakdown, food trends, emoji patterns, and a full changelog of corrections since the February edition." />
   <meta name="twitter:image" content="https://www.obscureholidaycalendar.com/assets/images/reports/2026-national-day-report/category-breakdown.svg?v=20260716" />
-  <!-- AdSense, loaded only on the live site and never for the owner's browser.
-       Visit any page with ?owner=1 once to stop ads in this browser (?owner=0 undoes it),
-       so checking the site never counts as invalid impressions or clicks. -->
-  <script>
-    (function () {
-      var h = location.hostname;
-      if (h !== "www.obscureholidaycalendar.com" && h !== "obscureholidaycalendar.com") return;
-      try {
-        var q = location.search;
-        if (/[?&]owner=1\b/.test(q)) localStorage.setItem("ohc_owner", "1");
-        if (/[?&]owner=0\b/.test(q)) localStorage.removeItem("ohc_owner");
-        if (localStorage.getItem("ohc_owner") === "1") return;
-      } catch (e) {}
-      var s = document.createElement("script");
-      s.async = true;
-      s.crossOrigin = "anonymous";
-      s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7162731177966348";
-      document.head.appendChild(s);
-    })();
-  </script>
 
   <link rel="stylesheet" href="/styles.css" />
   <style>
@@ -136,6 +116,20 @@
   }
   </script>
 
+  <meta name="apple-itunes-app" content="app-id=6755315850" />
+  <!-- app_store_click: logs App Store / Google Play badge taps to GA4 -->
+  <script>
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"], a[href*="play.google.com/store"]');
+      if (!a || !window.gtag) return;
+      gtag("event", "app_store_click", {
+        store: a.href.indexOf("apps.apple.com") > -1 ? "app_store" : "google_play",
+        page_path: location.pathname,
+        link_url: a.href,
+        transport_type: "beacon"
+      });
+    }, true);
+  </script>
 </head>
 <body class="page content-page">
   <header class="site-header">
@@ -254,17 +248,6 @@ Obscure Holiday Calendar — 2026 National Day Report. https://www.obscureholida
       <p>We also formally separated <strong>11 floating-date observances</strong> (Thanksgiving, Winter Solstice, World Sleep Day, and 8 others) from the fixed 366-day calendar, resolving 9 of them to a real date each year via calculated date rules (e.g. "3rd Thursday of November"). The remaining 2 don't yet have a confirmed rule and are excluded from date-based figures in this report.</p>
     </section>
 
-    <section class="ad-section" aria-label="Advertisement">
-      <ins class="adsbygoogle"
-           style="display:block"
-           data-ad-client="ca-pub-7162731177966348"
-           data-ad-slot="7747026448"
-           data-ad-format="auto"
-           data-full-width-responsive="true"></ins>
-      <script>
-        (adsbygoogle = window.adsbygoogle || []).push({});
-      </script>
-    </section>
 
     <section>
       <h2>What This Report Covers</h2>
@@ -316,17 +299,6 @@ Obscure Holiday Calendar — 2026 National Day Report. https://www.obscureholida
       <p>For editorial planning, this spread supports dessert content for seasonal baking periods, beverage content for quick social formats, and savory or produce content for utility-first recipe posts — the food lane is not a one-note dessert blog.</p>
     </section>
 
-    <section class="ad-section" aria-label="Advertisement">
-      <ins class="adsbygoogle"
-           style="display:block"
-           data-ad-client="ca-pub-7162731177966348"
-           data-ad-slot="7747026448"
-           data-ad-format="auto"
-           data-full-width-responsive="true"></ins>
-      <script>
-        (adsbygoogle = window.adsbygoogle || []).push({});
-      </script>
-    </section>
 
     <section>
       <h2>Emoji Analysis</h2>
@@ -439,17 +411,6 @@ Obscure Holiday Calendar — 2026 National Day Report. https://www.obscureholida
       <p class="report-meta">Licensed for reuse with attribution to Obscure Holiday Calendar and a link back to this report.</p>
     </section>
 
-    <section class="ad-section" aria-label="Advertisement">
-      <ins class="adsbygoogle"
-           style="display:block"
-           data-ad-client="ca-pub-7162731177966348"
-           data-ad-slot="7747026448"
-           data-ad-format="auto"
-           data-full-width-responsive="true"></ins>
-      <script>
-        (adsbygoogle = window.adsbygoogle || []).push({});
-      </script>
-    </section>
 
     <section id="methodology">
       <h2>Methodology</h2>

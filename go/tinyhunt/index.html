@@ -8,6 +8,20 @@
   <link rel="canonical" href="https://tinyhunt.dev/projects/obscure-holiday-calendar">
   <style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;padding:24px;color:#0f172a}</style>
 
+  <meta name="apple-itunes-app" content="app-id=6755315850" />
+  <!-- app_store_click: logs App Store / Google Play badge taps to GA4 -->
+  <script>
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"], a[href*="play.google.com/store"]');
+      if (!a || !window.gtag) return;
+      gtag("event", "app_store_click", {
+        store: a.href.indexOf("apps.apple.com") > -1 ? "app_store" : "google_play",
+        page_path: location.pathname,
+        link_url: a.href,
+        transport_type: "beacon"
+      });
+    }, true);
+  </script>
 </head>
 <body>
   <p>Sending you to Tinyhunt… If you’re not redirected, <a href="https://tinyhunt.dev/projects/obscure-holiday-calendar?utm_source=site&utm_medium=banner&utm_campaign=tinyhunt_launch_2026-03-03">click here</a>.</p>

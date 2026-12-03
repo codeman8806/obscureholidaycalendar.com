@@ -16,7 +16,6 @@
   <meta name="twitter:image" content="https://www.obscureholidaycalendar.com/assets/app-icon.png" />
   <meta name="last-modified" content="2026-07-08" />
   <meta name="theme-color" content="#206e12" />
-  <meta name="google-adsense-account" content="ca-pub-7162731177966348" />
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-JTLDP7FMGV"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -28,29 +27,7 @@
   <link rel="preload" href="/styles.css" as="style" crossorigin="anonymous" onload="this.onload=null;this.rel='stylesheet'" />
   <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin />
   <link rel="preconnect" href="https://www.google-analytics.com" crossorigin />
-  <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin />
-  <link rel="preconnect" href="https://tpc.googlesyndication.com" crossorigin />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <!-- AdSense, loaded only on the live site and never for the owner's browser.
-       Visit any page with ?owner=1 once to stop ads in this browser (?owner=0 undoes it),
-       so checking the site never counts as invalid impressions or clicks. -->
-  <script>
-    (function () {
-      var h = location.hostname;
-      if (h !== "www.obscureholidaycalendar.com" && h !== "obscureholidaycalendar.com") return;
-      try {
-        var q = location.search;
-        if (/[?&]owner=1\b/.test(q)) localStorage.setItem("ohc_owner", "1");
-        if (/[?&]owner=0\b/.test(q)) localStorage.removeItem("ohc_owner");
-        if (localStorage.getItem("ohc_owner") === "1") return;
-      } catch (e) {}
-      var s = document.createElement("script");
-      s.async = true;
-      s.crossOrigin = "anonymous";
-      s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7162731177966348";
-      document.head.appendChild(s);
-    })();
-  </script>
   <!-- Critical above-the-fold CSS -->
   <style>
     body {
@@ -625,6 +602,20 @@
   }
 }
 </script>
+  <meta name="apple-itunes-app" content="app-id=6755315850" />
+  <!-- app_store_click: logs App Store / Google Play badge taps to GA4 -->
+  <script>
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"], a[href*="play.google.com/store"]');
+      if (!a || !window.gtag) return;
+      gtag("event", "app_store_click", {
+        store: a.href.indexOf("apps.apple.com") > -1 ? "app_store" : "google_play",
+        page_path: location.pathname,
+        link_url: a.href,
+        transport_type: "beacon"
+      });
+    }, true);
+  </script>
 </head>
 <body class="page">
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -706,7 +697,7 @@
               <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
                    alt="Download on the App Store" class="store-badge" />
             </a>
-            <a href="https://play.google.com/store/apps/details?id=com.codeman8806.obscureholidaycalendar?utm_source=site&utm_medium=store_badge&utm_campaign=holiday_page&utm_content=international-ninja-day" target="_blank" rel="noopener">
+            <a href="https://play.google.com/store/apps/details?id=com.codeman8806.obscureholidaycalendar&utm_source=site&utm_medium=store_badge&utm_campaign=holiday_page&utm_content=international-ninja-day" target="_blank" rel="noopener">
               <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
                    alt="Get it on Google Play" class="store-badge" />
             </a>
@@ -730,40 +721,6 @@
         <strong>Why it matters:</strong> International Ninja Day on December 5 celebrates the rich cultural heritage of feudal Japan, highlighting the unique skills and historical significance of ninjas. This observance encourages appreciation for their contributions to martial arts and their lasting impact on modern popular culture.
       </div>
 
-      <section class="section ad-section" aria-label="Advertisement">
-
-
-        <!-- banner -->
-
-
-        <ins class="adsbygoogle"
-
-
-             style="display:block"
-
-
-             data-ad-client="ca-pub-7162731177966348"
-
-
-             data-ad-slot="7747026448"
-
-
-             data-ad-format="auto"
-
-
-             data-full-width-responsive="true"></ins>
-
-
-        <script>
-
-
-          (adsbygoogle = window.adsbygoogle || []).push({});
-
-
-        </script>
-
-
-      </section>
 
 
       <section class="section">
@@ -812,40 +769,6 @@
         <p>Historical shinobi likely didn't wear all-black outfits at all — a genuine spy needed to blend in, so they were more often disguised as monks, merchants, or performers than dressed in anything that would make them stand out.</p>
       </section>
 
-  <section class="section ad-section" aria-label="Advertisement">
-
-
-    <!-- banner -->
-
-
-    <ins class="adsbygoogle"
-
-
-         style="display:block"
-
-
-         data-ad-client="ca-pub-7162731177966348"
-
-
-         data-ad-slot="7747026448"
-
-
-         data-ad-format="auto"
-
-
-         data-full-width-responsive="true"></ins>
-
-
-    <script>
-
-
-      (adsbygoogle = window.adsbygoogle || []).push({});
-
-
-    </script>
-
-
-  </section>
 
 
       <section class="section" id="fun-facts">
@@ -896,7 +819,7 @@
       <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
            alt="Download on the App Store" class="store-badge" />
     </a>
-    <a href="https://play.google.com/store/apps/details?id=com.codeman8806.obscureholidaycalendar?utm_source=site&utm_medium=store_badge&utm_campaign=holiday_page&utm_content=international-ninja-day" target="_blank" rel="noopener">
+    <a href="https://play.google.com/store/apps/details?id=com.codeman8806.obscureholidaycalendar&utm_source=site&utm_medium=store_badge&utm_campaign=holiday_page&utm_content=international-ninja-day" target="_blank" rel="noopener">
       <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
            alt="Get it on Google Play" class="store-badge" />
     </a>

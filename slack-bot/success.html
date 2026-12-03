@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Premium activated — Obscure Holiday Bot</title>
   <meta name="description" content="Thanks for upgrading to premium. Your Slack workspace now has premium features unlocked." />
-  <meta name="google-adsense-account" content="ca-pub-7162731177966348" />
   <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" />
   <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
@@ -13,27 +12,21 @@
   <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <link rel="stylesheet" href="/styles.css">
-  <!-- AdSense, loaded only on the live site and never for the owner's browser.
-       Visit any page with ?owner=1 once to stop ads in this browser (?owner=0 undoes it),
-       so checking the site never counts as invalid impressions or clicks. -->
-  <script>
-    (function () {
-      var h = location.hostname;
-      if (h !== "www.obscureholidaycalendar.com" && h !== "obscureholidaycalendar.com") return;
-      try {
-        var q = location.search;
-        if (/[?&]owner=1\b/.test(q)) localStorage.setItem("ohc_owner", "1");
-        if (/[?&]owner=0\b/.test(q)) localStorage.removeItem("ohc_owner");
-        if (localStorage.getItem("ohc_owner") === "1") return;
-      } catch (e) {}
-      var s = document.createElement("script");
-      s.async = true;
-      s.crossOrigin = "anonymous";
-      s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7162731177966348";
-      document.head.appendChild(s);
-    })();
-  </script>
 
+  <meta name="apple-itunes-app" content="app-id=6755315850" />
+  <!-- app_store_click: logs App Store / Google Play badge taps to GA4 -->
+  <script>
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"], a[href*="play.google.com/store"]');
+      if (!a || !window.gtag) return;
+      gtag("event", "app_store_click", {
+        store: a.href.indexOf("apps.apple.com") > -1 ? "app_store" : "google_play",
+        page_path: location.pathname,
+        link_url: a.href,
+        transport_type: "beacon"
+      });
+    }, true);
+  </script>
 </head>
 <body class="modern page">
   <main class="page-wrap">

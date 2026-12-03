@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Holiday Library — Obscure Holiday Calendar</title>
   <meta name="description" content="Browse every fun and obscure holiday by month. Quick links to each day’s page, plus app downloads for reminders and widgets.">
-  <meta name="google-adsense-account" content="ca-pub-7162731177966348">
   <link rel="canonical" href="https://www.obscureholidaycalendar.com/holiday/">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
@@ -23,30 +22,22 @@
     gtag('js', new Date());
     gtag('config', 'G-JTLDP7FMGV');
   </script>
-  <!-- AdSense, loaded only on the live site and never for the owner's browser.
-       Visit any page with ?owner=1 once to stop ads in this browser (?owner=0 undoes it),
-       so checking the site never counts as invalid impressions or clicks. -->
-  <script>
-    (function () {
-      var h = location.hostname;
-      if (h !== "www.obscureholidaycalendar.com" && h !== "obscureholidaycalendar.com") return;
-      try {
-        var q = location.search;
-        if (/[?&]owner=1\b/.test(q)) localStorage.setItem("ohc_owner", "1");
-        if (/[?&]owner=0\b/.test(q)) localStorage.removeItem("ohc_owner");
-        if (localStorage.getItem("ohc_owner") === "1") return;
-      } catch (e) {}
-      var s = document.createElement("script");
-      s.async = true;
-      s.crossOrigin = "anonymous";
-      s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7162731177966348";
-      document.head.appendChild(s);
-    })();
-  </script>
   <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin />
   <link rel="preconnect" href="https://www.google-analytics.com" crossorigin />
-  <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin />
-  <link rel="preconnect" href="https://tpc.googlesyndication.com" crossorigin />
+  <meta name="apple-itunes-app" content="app-id=6755315850" />
+  <!-- app_store_click: logs App Store / Google Play badge taps to GA4 -->
+  <script>
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"], a[href*="play.google.com/store"]');
+      if (!a || !window.gtag) return;
+      gtag("event", "app_store_click", {
+        store: a.href.indexOf("apps.apple.com") > -1 ? "app_store" : "google_play",
+        page_path: location.pathname,
+        link_url: a.href,
+        transport_type: "beacon"
+      });
+    }, true);
+  </script>
 </head>
 <body class="page holiday-library">
   <header class="site-header">
@@ -120,40 +111,6 @@
     New: <a href="/reports/2026-national-day-report/">Read the 2026 National Day Report</a> for full calendar density and category analysis.
   </p>
 
-  <section class="section ad-section" aria-label="Advertisement">
-
-
-    <!-- banner -->
-
-
-    <ins class="adsbygoogle"
-
-
-         style="display:block"
-
-
-         data-ad-client="ca-pub-7162731177966348"
-
-
-         data-ad-slot="7747026448"
-
-
-         data-ad-format="auto"
-
-
-         data-full-width-responsive="true"></ins>
-
-
-    <script>
-
-
-      (adsbygoogle = window.adsbygoogle || []).push({});
-
-
-    </script>
-
-
-  </section>
 
   <div class="month-grid">
     <section class="month-section" id="january">
