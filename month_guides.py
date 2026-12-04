@@ -2212,9 +2212,9 @@ MAY = {
          "<a href=\"/holiday/put-a-pillow-on-your-fridge-day/\">Full holiday page &rarr;</a>"),
 
         ("loomis-day",
-         "An unusual entry: an unofficial nod to an actual cash-logistics company, not a folk tradition or "
-         "invented joke. Loomis traces back to 1852, originally transporting gold and silver, and its armored "
-         "trucks now move billions of dollars daily across more than 20 countries. "
+         "Honors Mahlon Loomis, a 19th-century Virginia dentist who claimed he sent signals between "
+         "wire-carrying kites on mountaintops about 18 miles apart in 1866, and who received one of the first "
+         "U.S. patents for wireless telegraphy in 1872. Historians still debate what he actually achieved. "
          "<a href=\"/holiday/loomis-day/\">Full holiday page &rarr;</a>"),
         ("national-mint-julep-day",
          "The official drink of the Kentucky Derby since 1938, and Churchill Downs reportedly serves more than "

@@ -12,7 +12,7 @@
           "Making New Year's resolutions is a tradition that started with the Babylonians, who promised their gods to return borrowed farm equipment.",
           "In Spain, it's customary to eat 12 grapes at each stroke of midnight on New Year's Eve, one for each month of good luck in the coming year."
         ],
-        "name": "New Years Day",
+        "name": "New Year's Day",
         "slug": "new-years-day"
       },
       {
@@ -49,7 +49,7 @@
       {
         "date": "01-02",
         "description": "National Buffet Day, celebrated on January 2nd, is a delectable occasion dedicated to the art and joy of all-you-can-eat dining. It's a day to indulge in a wide variety of dishes, from savory appetizers to sweet desserts, allowing everyone to customize their meal exactly to their liking without limits.",
-        "emoji": "🍽",
+        "emoji": "🍽️",
         "funFacts": [
           "The word 'buffet' comes from the French word 'buffet' which refers to a side-board or counter where food is served.",
           "The concept of smörgåsbord, a type of Scandinavian buffet, popularized the serve-yourself style of dining in the Western world.",
@@ -64,7 +64,7 @@
     "01-03": [
       {
         "date": "01-03",
-        "description": "Women Rock! day is an annual celebration dedicated to recognizing and honoring the immense contributions, achievements, and resilience of women across all fields and walks of life. It's a day to empower, uplift, and acknowledge the powerful impact women have made and continue to make on the world, inspiring future generations to break barriers and reach for their dreams.",
+        "description": "Women Rock! Day is an annual celebration dedicated to recognizing and honoring the immense contributions, achievements, and resilience of women across all fields and walks of life. It's a day to empower, uplift, and acknowledge the powerful impact women have made and continue to make on the world, inspiring future generations to break barriers and reach for their dreams.",
         "emoji": "💪",
         "funFacts": [
           "Countries with more women in leadership tend to score higher on health and education",
@@ -73,7 +73,7 @@
           "This day encourages reflection on the countless unsung heroines whose efforts have shaped our world but may not always receive public recognition.",
           "Celebrating 'Women Rock!' can involve supporting women-owned businesses, advocating for gender equality, or simply recognizing the 'rockstar' women in your own life."
         ],
-        "name": "Women Rock! day",
+        "name": "Women Rock! Day",
         "slug": "women-rock-day"
       },
       {
@@ -186,7 +186,7 @@
       {
         "date": "01-07",
         "description": "Old Rock Day, celebrated on January 7th, is an unofficial holiday dedicated to appreciating the ancient and enduring beauty of the Earth's geological formations. It's a day to reflect on the immense history encapsulated within rocks, from tiny pebbles to massive mountains, and to marvel at the forces that shaped our planet over billions of years.",
-        "emoji": "🗿",
+        "emoji": "🪨",
         "funFacts": [
           "The oldest known rocks on Earth are about 4 billion years old, found in parts of Canada and Australia.",
           "Rocks are broadly classified into three main types: igneous (formed from cooled magma), sedimentary (formed from accumulated sediments), and metamorphic (transformed by heat and pressure).",
@@ -226,7 +226,7 @@
           "At the equator, the Earth rotates at a speed of about 1,040 miles per hour (1,670 km/h), while at the poles, the rotational speed is effectively zero.",
           "Earth's rotation is responsible for the alternating cycle of day and night, the Coriolis effect that influences ocean currents and weather patterns, and the slight bulge at the equator."
         ],
-        "name": "Earths Rotation Day",
+        "name": "Earth's Rotation Day",
         "slug": "earths-rotation-day"
       },
       {
@@ -279,7 +279,7 @@
       {
         "date": "01-10",
         "description": "Celebrated annually on January 10th, Houseplant Appreciation Day is dedicated to recognizing the myriad benefits and simple joys that indoor plants bring to our living and working spaces. It's a perfect occasion to acknowledge their beauty, enhance your environment, and give your leafy companions some extra care, such as watering, fertilizing, or repotting.",
-        "emoji": "🌼",
+        "emoji": "🪴",
         "funFacts": [
           "Houseplants significantly improve indoor air quality by absorbing common toxins and releasing oxygen.",
           "Scientific studies indicate that having houseplants can reduce stress levels, boost mood, and even improve concentration.",
@@ -371,7 +371,7 @@
       {
         "date": "01-13",
         "description": "Korean American Day, observed annually on January 13th, commemorates the arrival of the first Korean immigrants to the United States in 1903. This day celebrates the rich history, culture, and significant contributions of Korean Americans to American society, recognizing their perseverance, achievements, and the vibrant heritage they share.",
-        "emoji": "🎉",
+        "emoji": "🇰🇷🇺🇸",
         "funFacts": [
           "Korean American Day was officially recognized by the U.S. Congress in 2005 through H.Res.130 as a day to celebrate the accomplishments of Korean Americans.",
           "The first group of 102 Korean immigrants arrived in Honolulu, Hawaii, aboard the SS Gaelic on January 13, 1903, marking the beginning of Korean immigration to the U.S.",
@@ -612,7 +612,7 @@
       {
         "date": "01-21",
         "description": "Celebrated annually on January 21st, Squirrel Appreciation Day is dedicated to recognizing the often-overlooked charm and ecological importance of these busy, bushy-tailed rodents. It's a day to observe their playful antics, marvel at their nut-stashing prowess, and acknowledge their significant role in seed dispersal and forest regeneration.",
-        "emoji": "🐿",
+        "emoji": "🐿️",
         "funFacts": [
           "Squirrel Appreciation Day was created by Christy Hargrove, a wildlife rehabilitator in Asheville, North Carolina, in 2001.",
           "The holiday is celebrated every year on January 21st, typically in the colder months when squirrels might need a little extra recognition and help.",
@@ -773,7 +773,7 @@
       {
         "date": "01-27",
         "description": "Chocolate Cake Day is celebrated on January 27th to honor the rich, decadent, and versatile dessert that has captured the hearts of many. On this day, people around the world indulge in delicious chocolate cakes, whether homemade or from their favorite bakeries, often sharing recipes, hosting taste tests, or baking competitions.",
-        "emoji": "🍫",
+        "emoji": "🎂",
         "funFacts": [
           "Chocolate cake originated in the 18th century, with early recipes appearing in American cookbooks.",
           "The world’s largest chocolate cake weighed over 4,000 pounds and was made in 2016 in Australia.",
@@ -850,7 +850,7 @@
       {
         "date": "01-29",
         "description": "Corn Chip Day, observed annually on January 29th, is an unofficial holiday dedicated to celebrating the beloved crunchy snack made from cornmeal. It's a day for enthusiasts to enjoy their favorite brand of corn chips, whether plain, seasoned, or dipped, recognizing their unique texture and savory flavor.",
-        "emoji": "🌽🥨",
+        "emoji": "🌽",
         "funFacts": [
           "Corn chips were invented in 1932 by Elmer Doolin, who bought the recipe from a street vendor in San Antonio, Texas, for $100.",
           "Doolin's 'Fritos' became immensely popular, and his company eventually merged with H.W. Lay & Company in 1961 to form the snack giant Frito-Lay.",
@@ -1264,7 +1264,7 @@
       {
         "date": "02-14",
         "description": "Valentine's Day, observed annually on February 14th, is a widely recognized day for expressing love and affection. It's a time when individuals celebrate their relationships with partners, friends, and family through gestures like exchanging cards, flowers, chocolates, and gifts. The holiday's origins are complex, tracing back to ancient Roman fertility festivals and the stories of early Christian martyrs named Saint Valentine.",
-        "emoji": "❤",
+        "emoji": "❤️",
         "funFacts": [
           "Over 1 billion Valentine's Day cards are sent worldwide each year, making it the second-largest card-sending holiday after Christmas.",
           "The first commercially produced Valentine's Day cards in the United States were created by Esther Howland in the 1840s.",
@@ -1348,7 +1348,7 @@
       {
         "date": "02-17",
         "description": "Random Acts of Kindness Day, observed annually on February 17th, encourages people worldwide to practice compassion and generosity. It's a day dedicated to performing selfless acts, big or small, to spread positivity and demonstrate the ripple effect of kindness in communities and individuals.",
-        "emoji": "❤",
+        "emoji": "❤️",
         "funFacts": [
           "Random Acts of Kindness Day was established by the Random Acts of Kindness Foundation, a non-profit organization dedicated to making kindness the norm.",
           "The holiday is celebrated globally, with people in schools, workplaces, and homes participating in various acts of kindness.",
@@ -1769,7 +1769,7 @@
       {
         "date": "03-03",
         "description": "National Anthem Day commemorates the day 'The Star-Spangled Banner' was officially designated as the national anthem of the United States by an act of Congress in 1931. It is a day to reflect on the anthem's history, its significance, and the patriotism it represents.",
-        "emoji": "🇺",
+        "emoji": "🇺🇸",
         "funFacts": [
           "The lyrics to 'The Star-Spangled Banner' were written by Francis Scott Key in 1814 after witnessing the bombardment of Fort McHenry during the War of 1812.",
           "Key's poem was originally titled 'Defence of Fort M'Henry' and was set to the tune of a popular British drinking song, 'To Anacreon in Heaven'.",
@@ -1786,7 +1786,7 @@
       {
         "date": "03-04",
         "description": "March Forth Day is an informal holiday that encourages individuals to take proactive steps towards their goals and aspirations. Playing on the phonetic pun of \"March 4th\" sounding like \"March forth,\" it serves as a fun reminder to embrace new beginnings, set intentions, and move forward with determination.",
-        "emoji": "➡",
+        "emoji": "➡️",
         "funFacts": [
           "The holiday's name is a clever pun, encouraging people to literally \"march forth\" and take action on March 4th.",
           "It often falls during early spring in the Northern Hemisphere, a season historically associated with renewal, growth, and new beginnings.",
@@ -1800,7 +1800,7 @@
       {
         "date": "03-04",
         "description": "National Grammar Day, celebrated annually on March 4th, is a day dedicated to appreciating and promoting the importance of proper grammar, punctuation, and usage in written and spoken communication. It encourages individuals to improve their linguistic skills and recognize the clarity and precision that good grammar brings to everyday interactions.",
-        "emoji": "✍",
+        "emoji": "✍️",
         "funFacts": [
           "National Grammar Day was established in 2008 by Martha Brockenbrough, founder of the Society for the Promotion of Good Grammar (SPOGG).",
           "The date, March 4th, was chosen because it's a command: 'March forth!' emphasizing forward movement in linguistic improvement.",
@@ -1910,7 +1910,7 @@
       {
         "date": "03-08",
         "description": "International Women's Day is a global day celebrating the social, economic, cultural, and political achievements of women. The day also marks a call to action for accelerating gender parity.",
-        "emoji": "♀",
+        "emoji": "♀️",
         "funFacts": [
           "The first National Woman's Day was observed in the United States on February 28, 1909.",
           "In 1910, at the second International Conference of Working Women in Copenhagen, Clara Zetkin proposed an International Women's Day.",
@@ -2128,7 +2128,7 @@
       {
         "date": "03-15",
         "description": "The Ides of March is a day on the Roman calendar that corresponds to March 15. While it was originally an ordinary day for settling debts and marked various religious observances, it gained infamous notoriety as the date of Julius Caesar's assassination in 44 BC. This event, which took place at a meeting of the Senate, was a pivotal moment that ultimately led to the demise of the Roman Republic and the rise of the Roman Empire. Due to William Shakespeare's play \"Julius Caesar,\" the phrase \"Beware the Ides of March\" has become a widespread cultural reference for impending doom or betrayal.",
-        "emoji": "🗡",
+        "emoji": "🗡️",
         "funFacts": [
           "In the Roman calendar, the 'Ides' referred to the middle of the month, typically the 13th for most months, but the 15th for March, May, July, and October.",
           "Prior to Caesar's assassination, the Ides of March was also a day for a festival honoring Anna Perenna, a Roman goddess of the New Year and abundance.",
@@ -2594,7 +2594,7 @@
       {
         "date": "03-31",
         "description": "National Crayon Day, celebrated on March 31st, is a fun holiday that honors the colorful influence of crayons in art and education. This day encourages people of all ages to unleash their creativity, whether through drawing, coloring, or crafting. Schools often integrate activities revolving around crayons to inspire artistic expression and innovation in young minds.",
-        "emoji": "🖍",
+        "emoji": "🖍️",
         "funFacts": [
           "The first Crayola crayons were made in 1903 and were sold for just five cents a box.",
           "Crayons come in a variety of colors, with Crayola offering over 120 unique shades.",
@@ -3640,7 +3640,7 @@
       {
         "date": "05-10",
         "description": "Clean Up Your Room Day, observed annually on May 10th, is an unofficial holiday encouraging individuals, particularly children, to organize and tidy their personal living spaces. It serves as a light-hearted reminder to declutter, establish good habits for maintaining order, and appreciate the benefits of a clean environment, which can contribute to a more focused and peaceful state of mind.",
-        "emoji": "✨",
+        "emoji": "🧹",
         "funFacts": [
           "While its exact origin is largely unknown, \"Clean Up Your Room Day\" has been a popular unofficial observance since at least the late 20th century.",
           "Studies have indicated that living in a cluttered environment can increase stress and anxiety, whereas an organized space can improve concentration and reduce mental fatigue.",
@@ -4020,7 +4020,7 @@
       {
         "date": "05-24",
         "description": "Brother's Day, observed annually on May 24th, is a special occasion dedicated to celebrating the unique bond between brothers. It's a day to acknowledge and appreciate the male siblings and brother-like figures in our lives, recognizing their companionship, support, and the lasting impact they have on us. People often use this day to express gratitude, spend time together, or simply acknowledge the importance of their brothers.",
-        "emoji": "🤝",
+        "emoji": "👬",
         "funFacts": [
           "While not a federally recognized holiday, Brother's Day is widely observed, with its origins sometimes attributed to C. Daniel Rhodes of Alabama.",
           "The day is typically celebrated by spending quality time with brothers, reaching out to them, or expressing gratitude for their presence and support.",
@@ -4175,12 +4175,14 @@
       },
       {
         "date": "05-30",
-        "description": "Loomis Day, observed annually on May 30th, is an unofficial recognition of Loomis, a prominent global cash handling and security company. While not a public holiday, it is acknowledged by employees and often humorously by the public, drawing attention to the armored vehicles and the secure transport of cash and valuables that Loomis facilitates worldwide. It highlights the often-unseen work involved in keeping the flow of currency secure.",
-        "emoji": "💰",
+        "description": "Loomis Day, observed annually on May 30th, honors Mahlon Loomis (1826–1886), an American dentist and inventor who was one of the earliest people to experiment with wireless communication. Loomis believed electrically charged layers in the atmosphere could carry signals, and he claimed that in 1866 he sent messages between kites flown from two Virginia mountaintops about 18 miles apart, decades before radio became practical. Historians still debate how much he actually achieved, but the day celebrates his curiosity and the long road to the wireless technology we rely on today.",
+        "emoji": "📡",
         "funFacts": [
-          "Loomis is one of the world's largest cash management companies, operating in over 20 countries.",
-          "The company's origins date back to 1852 in the United States, initially providing transport services for gold and silver.",
-          "Loomis armored vehicles transport billions in cash and other valuables daily, serving banks, retailers, and other businesses."
+          "In 1872, Loomis received U.S. Patent No. 129,971 for an \"Improvement in Telegraphing,\" often credited as the first U.S. patent for wireless telegraphy.",
+          "His most famous claimed experiment, recorded in his notebook in October 1866, used wire-carrying kites flown from Bear's Den Mountain in Virginia toward a Catoctin Mountain peak about 18 miles away.",
+          "In 1873, Congress passed and President Ulysses S. Grant signed a bill incorporating the Loomis Aerial Telegraph Company, though no government money was ever provided.",
+          "Before his wireless work, Loomis patented a process in 1857 for making dentures entirely out of porcelain.",
+          "Historians remain divided: some call him the true inventor of wireless communication, while others say there is no accepted evidence his transmissions worked."
         ],
         "name": "Loomis Day",
         "slug": "loomis-day"
@@ -4372,7 +4374,7 @@
       {
         "date": "06-07",
         "description": "Celebrated every June 7, National Chocolate Ice Cream Day honors one of the world's most beloved frozen desserts. The day invites ice cream lovers to indulge in the rich, creamy treat—whether in a cone, cup, sundae, or milkshake—and to appreciate the long history of chocolate-flavored frozen confections that predate even vanilla in some early recipes.",
-        "emoji": "🍫",
+        "emoji": "🍨",
         "funFacts": [
           "Chocolate ice cream is generally considered older than vanilla; some of the earliest frozen chocolate recipes appeared in Italy in the late 17th century, well before vanilla ice cream became popular.",
           "A 1692 Italian recipe collection by Antonio Latini is often cited as one of the first written descriptions of a frozen chocolate dessert.",
@@ -4979,7 +4981,7 @@
       {
         "date": "06-30",
         "description": "National OOTD Day, observed annually on June 30th, encourages individuals to celebrate and share their \"Outfit of the Day\" on social media. It's a day dedicated to personal style, fashion expression, and creativity, inviting participants to showcase their sartorial choices and engage with a global community through the universal language of clothing.",
-        "emoji": "✨",
+        "emoji": "👗",
         "funFacts": [
           "The acronym \"OOTD\" stands for \"Outfit of the Day\" and gained widespread popularity on platforms like Instagram and fashion blogs in the early 2010s.",
           "The hashtag #OOTD has been used millions of times on Instagram alone, making it one of the most prevalent fashion-related tags globally.",
@@ -5253,7 +5255,7 @@
       {
         "date": "07-10",
         "description": "Teddy Bear Picnic Day is an informal annual celebration held on July 10th, encouraging people of all ages to gather their beloved teddy bears for an outdoor picnic. It's a day dedicated to imaginative play, enjoying nature, and creating cherished memories with these iconic plush companions, often involving blankets, packed lunches, and the company of family and friends.",
-        "emoji": "🐻",
+        "emoji": "🧸",
         "funFacts": [
           "The day is inspired by the popular children's song \"The Teddy Bears' Picnic,\" with music composed by John Walter Bratton in 1907 and lyrics added by Jimmy Kennedy in 1932.",
           "The teddy bear itself was named after U.S. President Theodore Roosevelt, following a hunting trip incident in 1902 where he refused to shoot a bear cub.",
@@ -5575,7 +5577,7 @@
           "The Pied Piper legend serves as a cautionary tale about keeping promises, as the Piper allegedly led away the town's children when he wasn't paid for removing the rats.",
           "The German town of Hamelin (Hameln) continues to embrace its legendary past, featuring Pied Piper-themed attractions and an annual historical play."
         ],
-        "name": "Rat Catcher’s Day",
+        "name": "Rat Catcher's Day",
         "slug": "rat-catchers-day"
       }
     ],
@@ -5707,7 +5709,7 @@
           "Exposing houseplants to natural outdoor light can provide a fuller spectrum of light than artificial indoor sources, benefiting photosynthesis and overall plant health.",
           "The 'walk' can be symbolic, involving simply moving a plant to a porch or garden, or literal, with owners playfully strolling with their potted friends."
         ],
-        "name": "Take your Houseplant for a Walk Day",
+        "name": "Take Your Houseplant for a Walk Day",
         "slug": "take-your-houseplant-for-a-walk-day"
       }
     ],
@@ -6859,7 +6861,7 @@
       {
         "date": "09-09",
         "description": "National Teddy Bear Day, observed annually on September 9th, is a heartwarming occasion dedicated to celebrating the beloved stuffed animal that has brought comfort and companionship to generations worldwide. It's a day to appreciate the history of the teddy bear, its enduring appeal, and the special place it holds in the hearts of children and adults alike, often marked by playing with bears, sharing stories, or even acquiring new ones.",
-        "emoji": "🐻",
+        "emoji": "🧸",
         "funFacts": [
           "The teddy bear was named after U.S. President Theodore \"Teddy\" Roosevelt after a political cartoon depicted him refusing to shoot a bear cub during a 1902 hunting trip.",
           "The concept of the teddy bear emerged almost simultaneously in the United States by Morris Michtom and in Germany by the Steiff company, designed by Richard Steiff.",
@@ -7265,7 +7267,7 @@
       {
         "date": "09-24",
         "description": "Heritage Day is observed annually on September 24th, a South African public holiday celebrating the diverse cultures, traditions, and histories that make up the country's \"Rainbow Nation.\" First observed in 1995, the date carries deeper roots: in KwaZulu-Natal it was long known as Shaka Day, marking the presumed 1828 death of the Zulu king who united the region's Nguni clans. When the newly democratic Parliament nearly left the date off its 1994 holiday list, objections from Zulu communities led to a compromise — rather than honor one people or figure, the day would belong to all South Africans' heritage. Since 2005, it has also taken on a second identity as National Braai Day, when an informal campaign to rebrand the holiday around South Africa's backyard-barbecue tradition won the backing of Archbishop Desmond Tutu two years later.",
-        "emoji": "🌍",
+        "emoji": "🇿🇦",
         "funFacts": [
           "Heritage Day was first observed on September 24, 1995, the year after South Africa's first democratic elections.",
           "Before it became a national holiday, September 24 was known in KwaZulu-Natal as Shaka Day, commemorating the presumed 1828 death of Shaka, the Zulu king credited with uniting the region's Nguni clans.",
@@ -7333,7 +7335,7 @@
       {
         "date": "09-27",
         "description": "National Chocolate Milk Day, celebrated annually on September 27th, is a sweet observance dedicated to the universally beloved beverage. This day encourages people of all ages to enjoy the classic combination of cocoa and milk, whether prepared fresh, from a ready-to-drink carton, or as a homemade treat. It highlights chocolate milk's comforting taste, nostalgic appeal, and its versatility as a refreshing drink for everyday enjoyment or even as a post-exercise recovery option.",
-        "emoji": "🍫",
+        "emoji": "🥛",
         "funFacts": [
           "Sir Hans Sloane, an Irish botanist and physician, is widely credited with introducing chocolate milk to Europe in the late 1600s after encountering a cocoa drink in Jamaica and adding milk to make it more palatable.",
           "Many athletes and sports nutritionists recommend chocolate milk as an effective post-exercise recovery drink due to its ideal carbohydrate-to-protein ratio and electrolyte content, which aids in muscle repair and replenishment.",
@@ -8283,7 +8285,7 @@
           "The U.S. Department of Commerce officially recognized National Author's Day in 1949, encouraging people to write letters to their favorite authors.",
           "Many famous authors have written under pseudonyms, such as Samuel Clemens (Mark Twain), Mary Ann Evans (George Eliot), and Eric Arthur Blair (George Orwell)."
         ],
-        "name": "National Author’s Day",
+        "name": "National Author's Day",
         "slug": "national-authors-day"
       }
     ],
@@ -8685,7 +8687,7 @@
       {
         "date": "11-16",
         "description": "Have a Party with Your Bear Day, celebrated on November 16th, is an unofficial holiday that encourages individuals, especially children, to spend quality time with their beloved teddy bears or other stuffed animals. It's a day dedicated to imaginative play, friendship, and appreciating the comfort and companionship these cherished toys provide, often through activities like hosting a tea party or a small celebration with their furry friends.",
-        "emoji": "🐻",
+        "emoji": "🧸",
         "funFacts": [
           "The 'teddy bear' was named after U.S. President Theodore 'Teddy' Roosevelt, following an incident where he refused to shoot a bear cub during a hunting trip in 1902.",
           "The first teddy bears were simultaneously created in the early 1900s by Morris Michtom in the United States and Richard Steiff in Germany.",
@@ -9132,7 +9134,7 @@
       {
         "date": "12-02",
         "description": "Special Education Day, observed annually on December 2nd, celebrates the signing of the Individuals with Disabilities Education Act (IDEA) into law. This day honors the profound impact of special education in providing equitable and inclusive learning opportunities for students with disabilities, recognizing the dedicated educators, support staff, and families who champion their success and well-being. It's a day to raise awareness, advocate for continued progress, and celebrate the diverse abilities and achievements of all learners.",
-        "emoji": "🧩",
+        "emoji": "📚",
         "funFacts": [
           "Special Education Day commemorates December 2, 1975, when President Gerald Ford signed the Education for All Handicapped Children Act, later reauthorized as IDEA.",
           "The Individuals with Disabilities Education Act (IDEA) ensures that children with disabilities nationwide have access to free appropriate public education (FAPE) tailored to their needs.",
@@ -9250,7 +9252,7 @@
       },
       {
         "date": "12-06",
-        "description": "Put on your own shoes day celebrates the small but significant milestone of self-sufficiency. It's a day to appreciate the ability to dress oneself, especially the simple act of putting on shoes, symbolizing independence and personal capability from childhood onward.",
+        "description": "Put On Your Own Shoes Day celebrates the small but significant milestone of self-sufficiency. It's a day to appreciate the ability to dress oneself, especially the simple act of putting on shoes, symbolizing independence and personal capability from childhood onward.",
         "emoji": "🧦👟",
         "funFacts": [
           "For many toddlers, learning to put on their own shoes is a key developmental milestone, fostering a sense of accomplishment.",
@@ -9259,7 +9261,7 @@
           "Velcro, often used in children's shoes, was invented in the 1940s after a Swiss engineer observed burrs sticking to his dog's fur.",
           "Some cultures view the act of putting on shoes as a preparatory ritual for the day's journey and challenges."
         ],
-        "name": "Put on your own shoes day",
+        "name": "Put On Your Own Shoes Day",
         "slug": "put-on-your-own-shoes-day"
       }
     ],
@@ -9267,7 +9269,7 @@
       {
         "date": "12-07",
         "description": "International Civil Aviation Day is observed annually on December 7th, celebrating the crucial role of civil aviation in fostering social and economic development worldwide. It also highlights the unique role of the International Civil Aviation Organization (ICAO) in helping states cooperate and realize a truly global rapid transit network.",
-        "emoji": "✈",
+        "emoji": "✈️",
         "funFacts": [
           "The day was established in 1994 to commemorate the 50th anniversary of the signing of the Convention on International Civil Aviation.",
           "The Convention on International Civil Aviation, also known as the Chicago Convention, was signed on December 7, 1944.",
@@ -9282,7 +9284,7 @@
       {
         "date": "12-07",
         "description": "National Letter Writing Day, celebrated on December 7th, encourages everyone to rediscover the joy and personal touch of handwritten correspondence. It's a day to slow down, connect with loved ones, and appreciate the art of composing a thoughtful letter in an increasingly digital world.",
-        "emoji": "✍",
+        "emoji": "✍️",
         "funFacts": [
           "Before the advent of email and instant messaging, letters were the primary form of long-distance communication.",
           "The U.S. Postal Service processes billions of mail pieces annually, including a significant number of personal letters.",
@@ -9330,7 +9332,7 @@
       {
         "date": "12-09",
         "description": "Christmas Card Day, observed annually on December 9th, commemorates the tradition of sending holiday greetings to friends and family. It marks the day in 1843 when Sir Henry Cole commissioned the very first commercial Christmas card, initiating a beloved custom that continues to thrive.",
-        "emoji": "✉",
+        "emoji": "✉️",
         "funFacts": [
           "The first Christmas card was created in 1843 by John Calcott Horsley for Sir Henry Cole in London.",
           "Only 1,000 of the original Christmas cards were printed, and they depicted a family toasting, alongside scenes of charity.",
@@ -9362,7 +9364,7 @@
       {
         "date": "12-10",
         "description": "Human Rights Day is observed every year on 10 December – the day the United Nations General Assembly adopted, in 1948, the Universal Declaration of Human Rights (UDHR), a milestone document proclaiming the inalienable rights which everyone is inherently entitled to as a human being – regardless of race, colour, religion, sex, language, political or other opinion, national or social origin, property, birth or other status.",
-        "emoji": "⚖",
+        "emoji": "⚖️",
         "funFacts": [
           "The Universal Declaration of Human Rights (UDHR) is the most translated document in the world, available in over 500 languages.",
           "The UDHR was drafted by representatives with different legal and cultural backgrounds from all regions of the world.",
@@ -9583,8 +9585,8 @@
       },
       {
         "date": "12-17",
-        "description": "Wright Brother Day, observed annually on December 17th, commemorates Orville and Wilbur Wright's monumental achievement of the first successful sustained flight of a motor-driven airplane in 1903. This day celebrates their pioneering spirit, ingenuity, and the dawn of aviation, which revolutionized travel and opened up the skies.",
-        "emoji": "✈",
+        "description": "Wright Brothers Day, observed annually on December 17th, commemorates Orville and Wilbur Wright's monumental achievement of the first successful sustained flight of a motor-driven airplane in 1903. This day celebrates their pioneering spirit, ingenuity, and the dawn of aviation, which revolutionized travel and opened up the skies.",
+        "emoji": "✈️",
         "funFacts": [
           "The first successful flight, made by Orville Wright, lasted 12 seconds and covered a distance of 120 feet.",
           "The historic flight took place at Kill Devil Hills, four miles south of Kitty Hawk, North Carolina.",
@@ -9592,7 +9594,7 @@
           "Their first aircraft, known as the 'Wright Flyer' (or 'Kitty Hawk'), was largely constructed from spruce wood and muslin cloth.",
           "Both brothers were present for the first flight; Orville piloted, while Wilbur ran alongside to steady the wing."
         ],
-        "name": "Wright Brother Day",
+        "name": "Wright Brothers Day",
         "slug": "wright-brother-day"
       }
     ],
@@ -9891,7 +9893,7 @@
       {
         "date": "12-27",
         "description": "A delightful winter observance dedicated to the timeless art of crafting intricate paper snowflakes. This day encourages creativity, precision, and the joy of bringing the unique beauty of winter indoors through simple paper and scissors, making it a perfect cozy activity for all ages.",
-        "emoji": "❄",
+        "emoji": "❄️",
         "funFacts": [
           "Every real snowflake boasts a unique six-sided crystalline structure, inspiring the many patterns we try to mimic with paper.",
           "The tradition of paper cutting, from which snowflake crafting derives, has ancient roots, with various cultures developing intricate paper art forms.",
@@ -10229,7 +10231,7 @@
         "type": "solstice"
       },
       "description": "The Winter Solstice marks the shortest day and longest night of the year in the Northern Hemisphere, occurring when the North Pole is tilted furthest away from the Sun. It is an astronomical event that signifies the official start of winter, after which the days gradually begin to lengthen.",
-      "emoji": "❄",
+      "emoji": "❄️",
       "funFacts": [
         "The Winter Solstice has been celebrated since ancient times by various cultures, often associated with rebirth, new beginnings, and the return of light.",
         "In many cultures, the Winter Solstice is known by different names, such as Yule in Germanic traditions or Dongzhi Festival in East Asia.",
