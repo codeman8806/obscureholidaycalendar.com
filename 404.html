@@ -18,7 +18,7 @@
     gtag('config', 'G-JTLDP7FMGV');
   </script>
   <script>
-    // Redirect common non-canonical URLs (no trailing slash or index.html) to canonical paths.
+    // Redirect common non-canonical URLs (index.html, missing slash) to canonical paths.
     (function() {
       var path = window.location.pathname || "/";
       var search = window.location.search || "";
@@ -31,13 +31,40 @@
         target = "/holiday/";
       } else if (path === "/app") {
         target = "/app/";
-      } else if (path.startsWith("/holiday/") && !path.endsWith("/")) {
-        target = path + "/";
       }
 
       if (target) {
         window.location.replace(target + search + hash);
+        return;
       }
+
+      // Missing holiday page: try close matches (people and AI tools often guess
+      // "tv-dinner-day" for "national-tv-dinner-day", or tack a date on the end).
+      var m = path.match(/^\/holiday\/([^\/]+)\/?$/);
+      if (!m || !window.fetch) return;
+      var slug = decodeURIComponent(m[1]).toLowerCase()
+        .replace(/['’]/g, "").replace(/[^a-z0-9-]+/g, "-").replace(/^-+|-+$/g, "");
+      var bases = [slug, slug.replace(/-(\d{1,2}-\d{1,2}|\d{4}|\d+)$/, "")];
+      var prefixes = ["national-", "international-", "world-"];
+      var candidates = [];
+      bases.forEach(function(b) {
+        if (!b) return;
+        var core = b.replace(/^(national|international|world)-/, "");
+        [b, core].concat(prefixes.map(function(p) { return p + core; })).forEach(function(c) {
+          if (candidates.indexOf(c) === -1) candidates.push(c);
+        });
+      });
+      var current = path.replace(/\/$/, "").split("/").pop();
+      candidates = candidates.filter(function(c) { return c && c !== current; });
+
+      (function tryNext(i) {
+        if (i >= candidates.length) return;
+        var url = "/holiday/" + candidates[i] + "/";
+        fetch(url, { method: "HEAD" }).then(function(r) {
+          if (r.ok) window.location.replace(url + search + hash);
+          else tryNext(i + 1);
+        }).catch(function() { tryNext(i + 1); });
+      })(0);
     })();
   </script>
   <link rel="stylesheet" href="/styles.css" />
