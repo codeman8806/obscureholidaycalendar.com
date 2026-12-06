@@ -11,9 +11,9 @@
   <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <meta charset="UTF-8" />
-  <title>Obscure Holiday Calendar – Fun, Weird & Obscure Daily Holidays</title>
+  <title>Today’s Weird &amp; Obscure Holidays | Obscure Holiday Calendar</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Discover today's obscure, weird & fun holidays with the Obscure Holiday Calendar app. Includes widgets, reminders, deep links & daily content. Free on iOS & Android." />
+  <meta name="description" content="What weird holiday is it today? See today’s fun and obscure national days, what’s coming up this week, and the story behind each one." />
   <meta name="keywords" content="obscure holidays app, holiday calendar app, fun holidays app, daily holiday app, weird holidays app, holiday reminders app, holiday widget app, national day app, obscure holiday calendar, daily observance app">
   <meta name="robots" content="index,follow,max-image-preview:large">
 
@@ -25,8 +25,8 @@
   <link rel="canonical" href="https://www.obscureholidaycalendar.com/" />
 
   <!-- OG / Twitter -->
-  <meta property="og:title" content="Obscure Holiday Calendar – Fun, Weird & Daily Holidays">
-  <meta property="og:description" content="Celebrate a fun, weird or obscure holiday every day with widgets, reminders, fun facts & more.">
+  <meta property="og:title" content="Today’s Weird &amp; Obscure Holidays | Obscure Holiday Calendar">
+  <meta property="og:description" content="What weird holiday is it today? See today’s fun and obscure national days, what’s coming up this week, and the story behind each one.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://www.obscureholidaycalendar.com/assets/app-icon.png">
   <meta property="og:url" content="https://www.obscureholidaycalendar.com/">
@@ -55,15 +55,13 @@
   }
   </script>
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Obscure Holiday Calendar – Daily Fun Holidays">
-  <meta name="twitter:description" content="Discover today's obscure, weird and fun holidays. Widgets, reminders, deep links & more.">
+  <meta name="twitter:title" content="Today’s Weird &amp; Obscure Holidays | Obscure Holiday Calendar">
+  <meta name="twitter:description" content="What weird holiday is it today? See today’s fun and obscure national days, what’s coming up this week, and the story behind each one.">
   <meta name="twitter:image" content="https://www.obscureholidaycalendar.com/assets/app-icon.png">
 
   <!-- Preconnect hints -->
   <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin />
   <link rel="preconnect" href="https://www.google-analytics.com" crossorigin />
-
-  <!-- AdSense -->
 
   <script type="application/ld+json">
   {
@@ -284,6 +282,75 @@
       object-fit: cover;
       display: inline-block;
     }
+    .home-today {
+      display: grid;
+      gap: 14px;
+    }
+    .home-today .section-heading {
+      margin: 0;
+      font-size: 1.25rem;
+    }
+    #today-date {
+      color: var(--home-muted);
+      font-weight: 500;
+    }
+    .today-list,
+    .week-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 12px;
+    }
+    .today-list {
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+    .today-list li {
+      background: var(--home-panel);
+      border: 1px solid var(--home-line);
+      border-radius: 16px;
+      padding: 16px 18px;
+      box-shadow: 0 10px 22px rgba(15, 23, 42, 0.06);
+    }
+    .today-list h3 {
+      margin: 0 0 6px;
+      font-size: 1.05rem;
+    }
+    .today-list h3 a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .today-list h3 a:hover {
+      text-decoration: underline;
+    }
+    .today-list p {
+      margin: 0;
+      color: var(--home-muted);
+      line-height: 1.5;
+    }
+    .week-list li {
+      display: grid;
+      grid-template-columns: 7.5rem 1fr;
+      gap: 10px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--home-line);
+    }
+    .week-list .week-day {
+      font-weight: 700;
+      color: var(--home-ink);
+    }
+    .week-list a {
+      color: var(--home-accent);
+    }
+    .today-list li.today-empty,
+    .week-list li.today-empty {
+      display: block;
+      background: none;
+      border: 0;
+      box-shadow: none;
+      padding: 0;
+      color: var(--home-muted);
+    }
     .home-steps {
       display: grid;
       gap: 16px;
@@ -500,8 +567,8 @@
       <section class="home-hero reveal">
         <div class="hero-copy">
           <span class="hero-kicker">Daily fun holidays</span>
-          <h1>Celebrate something new every day.</h1>
-          <p>Obscure Holiday Calendar brings weird, fun, and surprisingly delightful observances to your day with quick facts, reminders, and shareable cards.</p>
+          <h1>Today’s weird &amp; obscure holidays</h1>
+          <p>Every day is a holiday, and most of them are delightfully strange. See what’s being celebrated today, what’s coming up this week, and the story behind each one.</p>
           <div class="hero-actions">
             <a class="btn primary" href="/holiday/">Browse all holidays</a>
             <a class="btn secondary" id="alt-holiday" href="/holiday/">See today’s alternate holiday</a>
@@ -516,6 +583,17 @@
             <a id="learn-more" href="/holiday/">View the holiday page</a>
           </div>
         </div>
+      </section>
+
+      <section class="home-today" aria-labelledby="today-heading">
+        <h2 id="today-heading" class="section-heading">All of today’s holidays<span id="today-date"></span></h2>
+        <ul id="today-list" class="today-list">
+          <li class="today-empty">See every holiday in the <a href="/holiday/">full holiday calendar</a>.</li>
+        </ul>
+        <h2 class="section-heading">Coming up this week</h2>
+        <ul id="week-list" class="week-list">
+          <li class="today-empty">Browse the <a href="/holiday/">holiday calendar</a> to plan ahead.</li>
+        </ul>
       </section>
 
       <section class="home-steps reveal">
@@ -703,19 +781,84 @@
       fetch("/holidays.json")
         .then((res) => res.json())
         .then((data) => {
-          const holidays = ((data && data.holidays && data.holidays[key]) || []).slice();
           const floating = (data && data.floatingHolidays) || {};
-          const year = now.getFullYear();
-          Object.keys(floating).forEach((slug) => {
-            const entry = floating[slug];
-            const resolved = window.FloatingDates && window.FloatingDates.resolveDateRule(entry.dateRule, year);
-            if (resolved && resolved.month === Number(mm) && resolved.day === Number(dd)) {
-              // Prioritize floating holidays as the featured pick — they're the rare
-              // case (this exact date only happens this once), so they shouldn't get
-              // silently buried behind fixed holidays that show up on this day every year.
-              holidays.unshift({ name: entry.name, emoji: entry.emoji, slug: slug });
+          function holidaysFor(d) {
+            const m = d.getMonth() + 1;
+            const day = d.getDate();
+            const k = `${String(m).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
+            const list = ((data && data.holidays && data.holidays[k]) || []).slice();
+            Object.keys(floating).forEach((slug) => {
+              const entry = floating[slug];
+              const resolved = window.FloatingDates && window.FloatingDates.resolveDateRule(entry.dateRule, d.getFullYear());
+              if (resolved && resolved.month === m && resolved.day === day) {
+                // Prioritize floating holidays as the featured pick — they're the rare
+                // case (this exact date only happens this once), so they shouldn't get
+                // silently buried behind fixed holidays that show up on this day every year.
+                list.unshift({ name: entry.name, emoji: entry.emoji, slug: slug, description: entry.description });
+              }
+            });
+            return list;
+          }
+          function firstSentence(text) {
+            if (!text) return "";
+            const m = String(text).match(/^.*?[.!?](\s|$)/);
+            const s = (m ? m[0] : String(text)).trim();
+            return s.length > 180 ? s.slice(0, 177).replace(/\s+\S*$/, "") + "…" : s;
+          }
+          const holidays = holidaysFor(now);
+
+          // Full list of today's holidays + the rest of the week.
+          const todayList = document.getElementById("today-list");
+          const todayDate = document.getElementById("today-date");
+          if (todayList && holidays.length) {
+            todayList.textContent = "";
+            if (todayDate) todayDate.textContent = " — " + formatDisplayDate(Number(mm), Number(dd));
+            holidays.forEach((h) => {
+              const li = document.createElement("li");
+              const h3 = document.createElement("h3");
+              const a = document.createElement("a");
+              a.href = `/holiday/${h.slug || slugify(h.name || "")}/`;
+              a.textContent = `${h.emoji ? h.emoji + " " : ""}${h.name}`;
+              h3.appendChild(a);
+              li.appendChild(h3);
+              const blurb = firstSentence(h.description);
+              if (blurb) {
+                const p = document.createElement("p");
+                p.textContent = blurb;
+                li.appendChild(p);
+              }
+              todayList.appendChild(li);
+            });
+          }
+          const weekList = document.getElementById("week-list");
+          if (weekList) {
+            const rows = [];
+            for (let i = 1; i <= 6; i++) {
+              const d = new Date(now.getFullYear(), now.getMonth(), now.getDate() + i);
+              const list = holidaysFor(d);
+              if (!list.length) continue;
+              const li = document.createElement("li");
+              const label = document.createElement("span");
+              label.className = "week-day";
+              label.textContent = d.toLocaleString("en-US", { weekday: "short", month: "short", day: "numeric" });
+              const names = document.createElement("span");
+              list.forEach((h, idx) => {
+                if (idx) names.appendChild(document.createTextNode(", "));
+                const a = document.createElement("a");
+                a.href = `/holiday/${h.slug || slugify(h.name || "")}/`;
+                a.textContent = h.name;
+                names.appendChild(a);
+              });
+              li.appendChild(label);
+              li.appendChild(names);
+              rows.push(li);
             }
-          });
+            if (rows.length) {
+              weekList.textContent = "";
+              rows.forEach((li) => weekList.appendChild(li));
+            }
+          }
+
           const first = holidays[0];
           if (!first) {
             nameEl.textContent = "Check back tomorrow for a new holiday!";
