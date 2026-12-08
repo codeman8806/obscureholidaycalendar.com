@@ -59,6 +59,7 @@ Node.js Discord bot that answers holiday questions using `holidays.json`.
       - Optional: `STRIPE_PORTAL_URL=<portal_link>` (preferred upgrade link for trial reminders)  
       - `PORT` (Railway injects this; HTTP server listens here for Stripe/webhook)  
       - Optional: `PUBLIC_BASE_URL=https://your-bot-host.example.com` (used for trial start links)
+      - Optional: `DISCORD_ADMIN_TOKEN=<random string>` (enables `GET /admin/stats` with header `x-admin-token`, which returns the server count for the owner dashboard)
    - Run `npm start`.
 3) Invite the bot to your server using the OAuth URL with `bot` scope and at least `Send Messages` / `Embed Links` permissions.
 

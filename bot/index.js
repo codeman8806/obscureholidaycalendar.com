@@ -1,6 +1,7 @@
 import fs from "fs";
 import path from "path";
 import http from "http";
+import crypto from "crypto";
 import express from "express";
 import Stripe from "stripe";
 import { fileURLToPath } from "url";
@@ -123,6 +124,7 @@ const STRIPE_SUCCESS_URL = process.env.STRIPE_SUCCESS_URL || `${SITE_URL}/discor
 const STRIPE_CANCEL_URL = process.env.STRIPE_CANCEL_URL || `${SITE_URL}/discord-bot/?canceled=1`;
 const STRIPE_PORTAL_RETURN_URL = process.env.STRIPE_PORTAL_RETURN_URL || `${SITE_URL}/discord-bot/`;
 const PUBLIC_BASE_URL = process.env.PUBLIC_BASE_URL || null;
+const DISCORD_ADMIN_TOKEN = process.env.DISCORD_ADMIN_TOKEN || null; // for GET /admin/stats (owner dashboard)
 const DEFAULT_HOLIDAY_CHOICE = 0; // which holiday of the day to schedule: 0 = first, 1 = second
 const DEFAULT_EMBED_COLOR = 0x1c96f3;
 const DEFAULT_EMBED_STYLE = "compact";
@@ -722,6 +724,17 @@ app.post("/create-checkout-session", express.json(), async (req, res) => {
     console.error("Stripe checkout error:", err);
     return res.status(500).json({ error: "Stripe checkout failed" });
   }
+});
+
+// Owner dashboard: server count, same as /installcount. Needs header x-admin-token: <DISCORD_ADMIN_TOKEN>.
+app.get("/admin/stats", (req, res) => {
+  const given = Buffer.from(String(req.headers["x-admin-token"] || ""));
+  const expected = Buffer.from(DISCORD_ADMIN_TOKEN || "");
+  if (!DISCORD_ADMIN_TOKEN || given.length !== expected.length || !crypto.timingSafeEqual(given, expected)) {
+    return res.status(403).send("Forbidden");
+  }
+  if (!client.isReady()) return res.status(503).json({ error: "Bot is still starting" });
+  return res.json({ servers: client.guilds.cache.size });
 });
 
 app.get("/start-trial", async (req, res) => {
