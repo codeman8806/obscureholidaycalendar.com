@@ -1,0 +1,56 @@
+# Obscure Holiday Calendar: notes for Claude
+
+This repo is the public website (www.obscureholidaycalendar.com, served from GitHub `codeman8806/obscureholidaycalendar.com`, behind Cloudflare) plus the Discord bot (`bot/`) and Slack bot (`slack-bot/`).
+
+- **Pushing to `main` deploys everything.** The site updates within about a minute, and Railway redeploys both bots automatically.
+- **The repo is PUBLIC.** Never commit secrets or paid downloads, such as the marketing calendar PDF.
+
+## Source of truth
+
+- **Holiday data lives in Firebase Realtime Database:** `https://gen-lang-client-0034763265-default-rtdb.firebaseio.com/`.
+  - `holidays/<MM-DD>/<index>`: index 0 is the day's primary holiday, index 1 the alternate.
+  - `floatingHolidays/<slug>`: holidays with a `dateRule` instead of a fixed date.
+- **This repo can only read Firebase.** Write access is in `~/github/Curator`: `google-services.json` is a service-account key, used with `firebase_admin`. Run those scripts with plain `python3`, not `-I`. Back up the node before writing.
+- **Every holiday entry must have a `slug`** that matches its page folder `holiday/<slug>/`. The mobile apps link to the site using it.
+
+## Adding a new holiday: the full checklist
+
+1. **Add it to Firebase** via Curator: name, emoji, description, funFacts and slug.
+2. **Sync it down:**
+   ```
+   ./update_holidays_from_firebase.sh
+   ```
+   This updates `holidays.json`, `bot/holidays.json` and `slack-bot/holidays.json`, writes a `holidays_snapshot_*.json`, **and rebuilds the Holidle puzzles** (`play/puzzles.json`). Existing puzzle numbers never change; new holidays join the end of the queue.
+3. **Hand-write the page** `holiday/<slug>/index.html` by copying a current holiday page as the template, with researched content.
+   - Pages are hand-maintained. The old generators were deleted on purpose; don't recreate them.
+   - Don't add AdSense; it was removed from the site on 2026-12-03.
+4. **Update what the new page touches:**
+   - the calendar grid (`holiday/index.html`);
+   - the month guide in `articles/<month>/`;
+   - "Also on this date" sibling links;
+   - neighbouring days' "Continue your streak" links;
+   - the sitemaps (`python3 generate_sitemaps.py`; static pages are listed in its `STATIC_PAGE_PATHS`).
+5. **Commit and push.** Commit only the files from this change. Leave unrelated work-in-progress uncommitted; see "Paused work" below.
+
+Mobile apps need no rebuild for a new holiday; they read Firebase directly.
+
+## Holidle (daily game), live since 2026-12-07
+
+- **Files:**
+  - `play/index.html`: the game, a self-contained page.
+  - `play/puzzles.json`: generated; don't hand-edit.
+  - `build_game_puzzles.py`: the generator. It hides any fact word sharing a 4-letter root with the answer.
+- **Puzzle #1 = 2026-12-07** (the `epoch` in puzzles.json). The puzzle rolls over at the player's local midnight. `?n=<number>` plays any puzzle as practice, without counting toward stats.
+- **Linked from:** a "Holidle" nav link on every page, a homepage hero button, `/holidle` in the Discord bot and `/ohc-holidle` in the Slack bot.
+- **GA4 events:** `holidle_start`, `holidle_complete`, `holidle_share`, `holidle_answer_click`.
+- **Name risk:** "-dle" echoes NYT's Wordle trademark. If a cease-and-desist or a GitHub DMCA notice ever arrives, rename it the same day. Run a USPTO search before putting it in the app stores.
+
+## Other conventions
+
+- **GA4** ID is `G-JTLDP7FMGV`.
+- **The Charmed Cardinal** (the owner's wife's Etsy shop) has product boxes (`#charmed-cardinal`) on 9 holiday pages. If a product is delisted, remove its box.
+- **Paused work, deliberately uncommitted:**
+  - `marketing-calendar/` and `assets/marketing-calendar/`;
+  - the `/marketing-calendar/` lines in `generate_sitemaps.py` and `sitemaps/sitemap-static.xml`.
+
+  Don't commit these until the owner decides to launch the paid marketing calendar.

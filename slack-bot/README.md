@@ -75,6 +75,7 @@ All commands are prefixed with `ohc-` to avoid name collisions with other Slack 
 - `/ohc-rate`
 - `/ohc-support`
 - `/ohc-app`
+- `/ohc-holidle` — post today's Holidle puzzle link to the channel
 - `/ohc-schedule test|status|debug`
 
 ## /ohc-setup examples

@@ -951,6 +951,7 @@ app.post("/slack/commands", async (req, res) => {
     rate: "/ohc-rate — get the link to leave a review.",
     support: "/ohc-support — get the support/contact link.",
     app: "/ohc-app — get links to the Obscure Holiday Calendar mobile app.",
+    holidle: "/ohc-holidle — post today's Holidle, the daily guess-the-holiday puzzle, to this channel.",
     schedule: "/ohc-schedule test|status|debug — test a post, check status, or debug your automated daily posts (Premium).",
     help: "/ohc-help — list all available commands.",
   };
@@ -961,7 +962,7 @@ app.post("/slack/commands", async (req, res) => {
   }
 
   // Commands that don't take any arguments: any other input is unrecognized.
-  const NO_ARG_COMMANDS = new Set(["manage", "invite", "vote", "rate", "support", "app", "upgrade"]);
+  const NO_ARG_COMMANDS = new Set(["manage", "invite", "vote", "rate", "support", "app", "upgrade", "holidle"]);
   if (NO_ARG_COMMANDS.has(cmd) && trimmedText) {
     return respond(`/ohc-${cmd} doesn't take any arguments. ${HELP_TEXT[cmd] || ""}`);
   }
@@ -993,6 +994,7 @@ app.post("/slack/commands", async (req, res) => {
               "• /ohc-invite",
               "• /ohc-vote, /ohc-rate",
               "• /ohc-support, /ohc-app",
+              "• /ohc-holidle — daily guess-the-holiday puzzle",
               "",
               "Tip: add \"help\" after any command for details, e.g. /ohc-today help",
             ].join("\n"),
@@ -1032,6 +1034,7 @@ app.post("/slack/commands", async (req, res) => {
         "/ohc-rate",
         "/ohc-support",
         "/ohc-app",
+        "/ohc-holidle — daily guess-the-holiday puzzle",
         "",
         "Tip: Use `/ohc-setup` to open the guided setup modal. Add \"help\" after any command for details.",
       ].join("\n")
@@ -1039,6 +1042,23 @@ app.post("/slack/commands", async (req, res) => {
   }
 
   if (cmd === "support") return respond(SUPPORT_URL ? `Support: ${SUPPORT_URL}` : "Support link not configured.");
+  if (cmd === "holidle") {
+    const url = "https://www.obscureholidaycalendar.com/play/?utm_source=slack&utm_medium=bot&utm_campaign=holidle";
+    const intro = "🎯 *Holidle*: guess today's obscure holiday in 5 tries. You start with one emoji, and every wrong guess unlocks a new clue. Same puzzle for everyone, new one every day. Post your score in the thread!";
+    return res.json({
+      response_type: "in_channel",
+      text: `Holidle: guess today's obscure holiday ${url}`,
+      blocks: [
+        { type: "section", text: { type: "mrkdwn", text: intro } },
+        {
+          type: "actions",
+          elements: [
+            { type: "button", text: { type: "plain_text", text: "Play today's Holidle" }, url, action_id: "holidle_open", style: "primary" },
+          ],
+        },
+      ],
+    });
+  }
   if (cmd === "app") return respond(APP_URL ? `App: ${APP_URL}` : "App link not configured.");
   if (cmd === "invite") return respond(SLACK_INSTALL_URL ? `Install the Slack bot: ${SLACK_INSTALL_URL}` : "Invite link not configured.");
   if (cmd === "vote") return respond(TOPGG_VOTE_URL ? `Vote: ${TOPGG_VOTE_URL}` : "Vote link not configured.");

@@ -68,3 +68,7 @@ print(f"Snapshot saved to {snap_path.name}")
 print(f"Kept {len(payload.get('floatingHolidays', {}))} floating holidays")
 print("Updated holidays.json, bot/holidays.json, and slack-bot/holidays.json")
 PY
+
+# Rebuild the Holidle game puzzles (play/puzzles.json) from the fresh holidays.json.
+# Existing puzzle numbers stay the same; new holidays are added to the end of the queue.
+python3 "$ROOT/build_game_puzzles.py"

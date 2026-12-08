@@ -60,6 +60,7 @@ function resolveHolidaysPath() {
 const HOLIDAYS_PATH = resolveHolidaysPath();
 const APP_URL = "https://www.obscureholidaycalendar.com/app/";
 const SITE_URL = "https://www.obscureholidaycalendar.com";
+const HOLIDLE_URL = `${SITE_URL}/play/`;
 const BOT_INVITE_URL =
   process.env.BOT_INVITE_URL ||
   "https://discord.com/oauth2/authorize?client_id=1447955404142153789&permissions=2684438528&integration_type=0&scope=applications.commands+bot";
@@ -2374,7 +2375,7 @@ async function handleHelp(interaction) {
     return interaction.reply({
       content: [
         "ObscureHolidayBot quick help",
-        "/today, /fact, /streak",
+        "/today, /fact, /streak, /holidle",
         "/setup, /analytics, /lore (premium/admin)",
         "/premium, /upgrade, /manage",
         "/help full — full command list",
@@ -2395,6 +2396,7 @@ async function handleHelp(interaction) {
       "/facts [name|MM-DD] — fun facts (multiple)",
       "/week [days] — 7-day digest (3–14)",
       "/streak — show the server streak",
+      "/holidle — play the daily guess-the-holiday puzzle",
       "/categories — list holiday categories + server settings",
       "",
       "Premium content",
@@ -4154,6 +4156,21 @@ client.on("interactionCreate", async (interaction) => {
               ),
             ],
             flags: MessageFlags.Ephemeral,
+          });
+        case "holidle":
+          return interaction.reply({
+            content: [
+              "🎯 **Holidle**: guess today's obscure holiday in 5 tries.",
+              "You start with one emoji, and every wrong guess unlocks a new clue. Same puzzle for everyone, new one every day. Post your score here!",
+            ].join("\n"),
+            components: [
+              new ActionRowBuilder().addComponents(
+                new ButtonBuilder()
+                  .setLabel("Play today's Holidle")
+                  .setStyle(ButtonStyle.Link)
+                  .setURL(HOLIDLE_URL + "?utm_source=discord&utm_medium=bot&utm_campaign=holidle")
+              ),
+            ],
           });
         case "help":
           return handleHelp(interaction);

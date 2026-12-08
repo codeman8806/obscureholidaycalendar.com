@@ -74,6 +74,7 @@ export const commandDefs = [
   { name: "support", description: "Get help/landing page link" },
   { name: "app", description: "Get the mobile app links" },
   { name: "slack", description: "Get the Slack bot link" },
+  { name: "holidle", description: "Play Holidle, the daily guess-the-holiday puzzle" },
   {
     name: "help",
     description: "Show help",
