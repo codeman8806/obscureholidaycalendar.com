@@ -34,8 +34,12 @@
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-JTLDP7FMGV');
+    // Don't count automated browsers (scrapers).
+    if (!(navigator.webdriver || /HeadlessChrome/.test(navigator.userAgent) ||
+        (screen.width === 1280 && screen.height === 1200 && /Windows/.test(navigator.userAgent) && !document.referrer))) {
+      gtag('js', new Date());
+      gtag('config', 'G-JTLDP7FMGV');
+    }
   </script>
   <script type="application/ld+json">
   {
