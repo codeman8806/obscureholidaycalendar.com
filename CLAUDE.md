@@ -42,6 +42,7 @@ Mobile apps need no rebuild for a new holiday; they read Firebase directly.
   - `build_game_puzzles.py`: the generator. It hides any fact word sharing a 4-letter root with the answer.
 - **Puzzle #1 = 2026-12-07** (the `epoch` in puzzles.json). The puzzle rolls over at the player's local midnight. `?n=<number>` plays any puzzle as practice, without counting toward stats.
 - **Linked from:** a "Holidle" nav link on every page, a homepage hero button, `/holidle` in the Discord bot and `/ohc-holidle` in the Slack bot.
+- **The mobile apps play it natively.** Android (`HolidleGame.kt`/`HolidleScreen.kt`) and iOS (`HolidleView.swift`) download `play/puzzles.json` from the live site. Keep its format backward compatible: same keys (`epoch`, `names[n,m,d]`, `puzzles[name,slug,m,d,emoji,facts,skeleton]`), never reorder or remove existing puzzles, and never change `epoch`. Otherwise app users get different puzzles or a broken game until they update.
 - **GA4 events:** `holidle_start`, `holidle_complete`, `holidle_share`, `holidle_answer_click`.
 - **Name risk:** "-dle" echoes NYT's Wordle trademark. If a cease-and-desist or a GitHub DMCA notice ever arrives, rename it the same day. Run a USPTO search before putting it in the app stores.
 
