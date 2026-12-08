@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Holidle: The Daily Obscure Holiday Puzzle</title>
+  <meta name="description" content="Guess today's obscure holiday from its emoji, its month and a couple of fun facts. One new puzzle every day, five guesses.">
+  <link rel="canonical" href="https://www.obscureholidaycalendar.com/play/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Holidle: guess today's obscure holiday">
+  <meta property="og:description" content="One emoji, five guesses, a new weird holiday every day.">
+  <meta property="og:url" content="https://www.obscureholidaycalendar.com/play/">
+  <meta property="og:image" content="https://www.obscureholidaycalendar.com/assets/app-icon.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JTLDP7FMGV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JTLDP7FMGV');
+  </script>
+  <style>
+    :root {
+      --bg: #0d0a1f; --card: #ffffff; --ink: #0f172a; --muted: #64748b; --line: #e5e7eb;
+      --accent: #ff7a3c; --accent-ink: #c2410c; --soft: #fff4ee; --purple: #3b1d6e;
+      --hit: #16a34a; --near: #f59e0b; --miss: #cbd5e1;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0; min-height: 100vh; color: var(--ink);
+      font-family: Manrope, system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at 80% 0%, #3b1d6e 0, var(--bg) 60%) fixed, var(--bg);
+    }
+    button, input { font: inherit; }
+    .wrap { max-width: 560px; margin: 0 auto; padding: 14px 16px 40px; }
+    .top { display: flex; align-items: center; justify-content: space-between; gap: 8px; color: #fff; }
+    .brand { color: #cbd5e1; text-decoration: none; font-weight: 700; font-size: .85rem; display: inline-flex; align-items: center; gap: 8px; }
+    .brand img { width: 28px; height: 28px; border-radius: 8px; }
+    .icons { display: flex; gap: 6px; }
+    .icon-btn { background: rgba(255,255,255,.1); border: 0; color: #fff; width: 38px; height: 38px; border-radius: 12px; cursor: pointer; font-size: 1.05rem; }
+    .icon-btn:hover, .icon-btn:focus-visible { background: rgba(255,255,255,.2); }
+    h1 { color: #fff; font-size: 2.1rem; font-weight: 800; letter-spacing: -.02em; margin: 18px 0 2px; }
+    h1 span { color: var(--accent); }
+    .sub { color: #cbd5e1; margin: 0 0 16px; font-size: .95rem; }
+
+    .card { background: var(--card); border-radius: 20px; padding: 18px; box-shadow: 0 24px 64px rgba(0,0,0,.35); }
+    .clues { display: grid; gap: 10px; }
+    .clue { border: 1px solid var(--line); border-radius: 14px; padding: 10px 14px; display: flex; gap: 12px; align-items: center; min-height: 54px; }
+    .clue .lbl { flex: none; width: 64px; font-size: .7rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+    .clue .val { line-height: 1.4; }
+    .clue.emoji .val { font-size: 2.2rem; line-height: 1.1; }
+    .clue.skel .val { font-family: ui-monospace, Menlo, monospace; font-weight: 700; letter-spacing: .08em; word-break: break-word; }
+    .clue.locked { background: #f8fafc; color: var(--muted); border-style: dashed; }
+    .clue.new { animation: pop .35s ease; border-color: var(--accent); background: var(--soft); }
+    @keyframes pop { from { transform: scale(.97); opacity: .3; } to { transform: none; opacity: 1; } }
+
+    .guess-box { position: relative; margin-top: 16px; }
+    .guess-row { display: flex; gap: 8px; }
+    #guess { flex: 1; min-width: 0; border: 2px solid var(--line); border-radius: 14px; padding: 12px 14px; font-size: 1rem; outline: none; }
+    #guess:focus { border-color: var(--accent); }
+    .btn { border: 0; border-radius: 14px; padding: 12px 18px; font-weight: 800; cursor: pointer; background: linear-gradient(135deg, #ff7a3c, #ff4f7b); color: #fff; }
+    .btn:disabled { opacity: .5; cursor: default; }
+    .btn.ghost { background: #f1f5f9; color: var(--ink); }
+    .suggest { position: absolute; left: 0; right: 0; top: calc(100% + 4px); background: #fff; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 12px 30px rgba(15,23,42,.15); list-style: none; margin: 0; padding: 4px; z-index: 5; max-height: 260px; overflow-y: auto; }
+    .suggest li { padding: 9px 10px; border-radius: 10px; cursor: pointer; }
+    .suggest li[aria-selected="true"], .suggest li:hover { background: var(--soft); }
+    .suggest mark { background: none; color: var(--accent-ink); font-weight: 800; }
+    .msg { min-height: 1.3em; margin: 8px 2px 0; font-size: .9rem; color: var(--accent-ink); font-weight: 700; }
+
+    .guesses { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 8px; }
+    .g { display: flex; align-items: center; gap: 10px; border-radius: 12px; padding: 9px 12px; background: #f8fafc; }
+    .g .dot { flex: none; width: 14px; height: 14px; border-radius: 4px; background: var(--miss); }
+    .g.near .dot { background: var(--near); } .g.hit .dot { background: var(--hit); }
+    .g .nm { flex: 1; font-weight: 700; }
+    .g .hint { flex: none; font-size: .82rem; color: var(--muted); text-align: right; }
+    .left { margin-top: 10px; font-size: .85rem; color: var(--muted); }
+
+    .result { margin-top: 16px; border-radius: 16px; padding: 16px; background: linear-gradient(135deg, #1e1145, #3b1d6e); color: #fff; text-align: center; }
+    .result .big { font-size: 2.6rem; }
+    .result h2 { margin: 6px 0 4px; font-size: 1.3rem; }
+    .result p { margin: 4px 0; color: #e2e8f0; }
+    .result a { color: #ffb38f; font-weight: 700; }
+    .result .row { display: flex; gap: 8px; justify-content: center; margin-top: 12px; flex-wrap: wrap; }
+    .next { margin-top: 10px; font-size: .85rem; color: #cbd5e1; }
+
+    dialog { border: 0; border-radius: 20px; padding: 20px; max-width: 420px; width: calc(100% - 32px); color: var(--ink); }
+    dialog::backdrop { background: rgba(13,10,31,.65); }
+    dialog h2 { margin: 0 0 10px; }
+    dialog ul { padding-left: 18px; line-height: 1.5; }
+    .key { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -1px; margin-right: 4px; }
+    .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; text-align: center; margin: 10px 0 16px; }
+    .stats b { display: block; font-size: 1.5rem; }
+    .stats span { font-size: .72rem; color: var(--muted); }
+    .dist { display: grid; gap: 4px; }
+    .bar { display: flex; align-items: center; gap: 6px; font-size: .85rem; }
+    .bar i { display: block; height: 20px; min-width: 22px; border-radius: 5px; background: var(--miss); color: var(--ink); font-style: normal; font-weight: 700; text-align: right; padding: 0 6px; line-height: 20px; }
+    .bar.cur i { background: var(--accent); color: #fff; }
+    .close { float: right; }
+    .foot { text-align: center; margin-top: 18px; font-size: .85rem; color: #94a3b8; }
+    .foot a { color: #cbd5e1; }
+    .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+    @media (max-width: 400px) { h1 { font-size: 1.8rem; } .clue .lbl { width: 54px; } .card { padding: 14px; } }
+    @media (prefers-reduced-motion: reduce) { .clue.new { animation: none; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="/"><img src="/assets/app-icon.png" alt="">Obscure Holiday Calendar</a>
+      <div class="icons">
+        <button class="icon-btn" id="help-btn" aria-label="How to play">?</button>
+        <button class="icon-btn" id="stats-btn" aria-label="Your stats">📊</button>
+      </div>
+    </div>
+    <h1>Holi<span>dle</span></h1>
+    <p class="sub" id="sub">Guess today's obscure holiday.</p>
+
+    <main class="card" id="game" aria-live="polite">
+      <div class="clues" id="clues"></div>
+      <div class="guess-box" id="guess-box">
+        <div class="guess-row">
+          <label class="sr" for="guess">Your guess</label>
+          <input id="guess" type="text" autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="Type a holiday…" role="combobox" aria-expanded="false" aria-controls="suggest" aria-autocomplete="list">
+          <button class="btn" id="go" type="button">Guess</button>
+        </div>
+        <ul class="suggest" id="suggest" role="listbox" hidden></ul>
+        <p class="msg" id="msg"></p>
+      </div>
+      <ol class="guesses" id="guesses"></ol>
+      <div class="left" id="left"></div>
+      <section class="result" id="result" hidden></section>
+    </main>
+    <p class="foot">A new holiday every day at midnight. <a href="/">Browse the calendar</a></p>
+  </div>
+
+  <dialog id="help">
+    <button class="btn ghost close" data-close aria-label="Close">✕</button>
+    <h2>How to play</h2>
+    <ul>
+      <li>Guess the obscure holiday in <b>5 tries</b>.</li>
+      <li>You start with its emoji. Every wrong guess unlocks another clue: the month, two fun facts, then the shape of its name.</li>
+      <li>Each guess shows how close its date is:<br>
+        <span class="key" style="background:var(--hit)"></span>right holiday
+        <span class="key" style="background:var(--near);margin-left:8px"></span>within a month
+        <span class="key" style="background:var(--miss);margin-left:8px"></span>further away</li>
+      <li>Arrows point toward the answer's date in the calendar year.</li>
+      <li>Everyone gets the same holiday each day.</li>
+    </ul>
+    <button class="btn" data-close style="width:100%">Let's play</button>
+  </dialog>
+
+  <dialog id="stats">
+    <button class="btn ghost close" data-close aria-label="Close">✕</button>
+    <h2>Your stats</h2>
+    <div class="stats" id="stats-grid"></div>
+    <div class="dist" id="dist"></div>
+  </dialog>
+
+  <script>
+  (function () {
+    const MAX = 5;
+    const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    const MONTHS_LONG = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+    const $ = (id) => document.getElementById(id);
+    const store = {
+      get(k, d) { try { const v = localStorage.getItem('holidle:' + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+      set(k, v) { try { localStorage.setItem('holidle:' + k, JSON.stringify(v)); } catch (e) {} }
+    };
+    const track = (name, params) => { try { if (window.gtag) gtag('event', name, params || {}); } catch (e) {} };
+    const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const norm = (s) => s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[’']/g, "'").replace(/\s+/g, ' ').trim();
+    const dayOfYear = (m, d) => Math.round((Date.UTC(2027, m - 1, d) - Date.UTC(2027, 0, 1)) / 864e5);
+
+    let data, puzzle, num, state, names, byNorm;
+
+    function todayNumber(epoch) {
+      const now = new Date();
+      const [y, m, d] = epoch.split('-').map(Number);
+      const days = Math.floor((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(y, m - 1, d)) / 864e5);
+      return Math.max(1, days + 1);
+    }
+
+    function feedback(guessName) {
+      const g = byNorm.get(norm(guessName));
+      if (norm(guessName) === norm(puzzle.name)) return { cls: 'hit', text: '🎉 That’s it!', sq: '🟩' };
+      const a = dayOfYear(puzzle.m, puzzle.d), b = dayOfYear(g.m, g.d);
+      const diff = a - b;
+      const circ = Math.min(Math.abs(diff), 365 - Math.abs(diff));
+      const near = circ <= 31;
+      const arrow = diff > 0 ? 'later →' : diff < 0 ? '← earlier' : 'same day!';
+      const when = MONTHS[g.m - 1] + ' ' + g.d;
+      return { cls: near ? 'near' : 'miss', text: when + ' · answer is ' + arrow, sq: near ? '🟨' : '⬜' };
+    }
+
+    function clueList() {
+      return [
+        { lbl: 'Emoji', cls: 'emoji', val: esc(puzzle.emoji) },
+        { lbl: 'Month', cls: '', val: 'Celebrated in <b>' + MONTHS_LONG[puzzle.m - 1] + '</b>' },
+        { lbl: 'Fact', cls: '', val: esc(puzzle.facts[0]) },
+        { lbl: 'Fact', cls: '', val: esc(puzzle.facts[1]) },
+        { lbl: 'Name', cls: 'skel', val: esc(puzzle.skeleton) }
+      ];
+    }
+
+    function render(justRevealed) {
+      const done = state.status !== 'playing';
+      const shown = done ? MAX : Math.min(MAX, state.guesses.length + 1);
+      $('clues').innerHTML = clueList().map((c, i) => i < shown
+        ? '<div class="clue ' + c.cls + (i === justRevealed ? ' new' : '') + '"><span class="lbl">' + c.lbl + '</span><span class="val">' + c.val + '</span></div>'
+        : '<div class="clue locked"><span class="lbl">Clue ' + (i + 1) + '</span><span class="val">🔒 Unlocks after guess ' + i + '</span></div>'
+      ).join('');
+      $('guesses').innerHTML = state.guesses.map((g) => {
+        const f = feedback(g);
+        return '<li class="g ' + f.cls + '"><span class="dot" aria-hidden="true"></span><span class="nm">' + esc(g) + '</span><span class="hint">' + esc(f.text) + '</span></li>';
+      }).join('');
+      $('guess-box').hidden = done;
+      $('left').textContent = done ? '' : (MAX - state.guesses.length) + ' of ' + MAX + ' guesses left';
+      if (done) renderResult();
+    }
+
+    function shareText() {
+      const sq = state.guesses.map((g) => feedback(g).sq).join('');
+      const score = state.status === 'won' ? state.guesses.length + '/' + MAX : 'X/' + MAX;
+      return 'Holidle #' + num + ' ' + puzzle.emoji + ' ' + score + '\n' + sq + '\nobscureholidaycalendar.com/play/';
+    }
+
+    function renderResult() {
+      const won = state.status === 'won';
+      const el = $('result');
+      el.hidden = false;
+      el.innerHTML =
+        '<div class="big">' + esc(puzzle.emoji) + '</div>' +
+        '<p>' + (won ? (state.guesses.length === 1 ? 'First try! Impressive.' : 'Got it in ' + state.guesses.length + '!') : 'So close. Today’s holiday was') + '</p>' +
+        '<h2>' + esc(puzzle.name) + '</h2>' +
+        '<p>' + MONTHS_LONG[puzzle.m - 1] + ' ' + puzzle.d + ' · <a href="/holiday/' + encodeURIComponent(puzzle.slug) + '/?utm_source=holidle&utm_medium=game&utm_campaign=answer">Read all about it →</a></p>' +
+        '<div class="row"><button class="btn" id="share">Share result</button><button class="btn ghost" id="see-stats">Stats</button></div>' +
+        '<p class="next" id="next"></p>';
+      $('share').onclick = share;
+      $('see-stats').onclick = openStats;
+      const a = el.querySelector('a');
+      a.addEventListener('click', () => track('holidle_answer_click', { puzzle: num, slug: puzzle.slug }));
+      tick();
+    }
+
+    let timer;
+    function tick() {
+      clearTimeout(timer);
+      const now = new Date();
+      const mid = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
+      const s = Math.max(0, Math.floor((mid - now) / 1000));
+      const p = (n) => String(n).padStart(2, '0');
+      const n = $('next');
+      if (n) n.textContent = 'Next holiday in ' + p(Math.floor(s / 3600)) + ':' + p(Math.floor(s / 60) % 60) + ':' + p(s % 60);
+      if (s === 0 && !location.search) { location.reload(); return; }
+      timer = setTimeout(tick, 1000);
+    }
+
+    async function share() {
+      const text = shareText();
+      track('holidle_share', { puzzle: num, status: state.status });
+      try {
+        if (navigator.share && matchMedia('(pointer: coarse)').matches) { await navigator.share({ text }); return; }
+        await navigator.clipboard.writeText(text);
+        $('share').textContent = 'Copied!';
+      } catch (e) {
+        if (e && e.name === 'AbortError') return;
+        prompt('Copy your result:', text);
+      }
+    }
+
+    function submit(raw) {
+      if (state.status !== 'playing') return;
+      const key = norm(raw || '');
+      const entry = byNorm.get(key);
+      if (!key) return;
+      if (!entry) { $('msg').textContent = 'Pick a holiday from the list.'; return; }
+      if (state.guesses.some((g) => norm(g) === key)) { $('msg').textContent = 'You already guessed that one.'; return; }
+      $('msg').textContent = '';
+      state.guesses.push(entry.n);
+      if (state.guesses.length === 1) track('holidle_start', { puzzle: num });
+      if (key === norm(puzzle.name)) state.status = 'won';
+      else if (state.guesses.length >= MAX) state.status = 'lost';
+      if (state.status !== 'playing') finish();
+      save();
+      $('guess').value = '';
+      closeSuggest();
+      render(state.status === 'playing' ? state.guesses.length : -1);
+      if (state.status === 'playing') $('guess').focus();
+    }
+
+    function finish() {
+      track('holidle_complete', { puzzle: num, won: state.status === 'won', guesses: state.guesses.length, slug: puzzle.slug });
+      if (isPractice) return;
+      const s = store.get('stats', { played: 0, wins: 0, streak: 0, best: 0, dist: [0, 0, 0, 0, 0], last: 0 });
+      s.played++;
+      if (state.status === 'won') {
+        s.wins++;
+        s.dist[state.guesses.length - 1]++;
+        s.streak = s.last === num - 1 ? s.streak + 1 : 1;
+        s.best = Math.max(s.best, s.streak);
+      } else {
+        s.streak = 0;
+      }
+      s.last = num;
+      store.set('stats', s);
+    }
+
+    function save() { if (!isPractice) store.set('game', { num, guesses: state.guesses, status: state.status }); }
+
+    // Autocomplete
+    let sel = -1, items = [];
+    function suggest() {
+      const q = norm($('guess').value);
+      $('msg').textContent = '';
+      if (q.length < 2) { closeSuggest(); return; }
+      const starts = [], has = [];
+      for (const n of names) {
+        const k = n.k;
+        if (state.guesses.some((g) => norm(g) === k)) continue;
+        if (k.startsWith(q) || k.replace(/^(national|international|world|global) /, '').startsWith(q)) starts.push(n);
+        else if (k.includes(q)) has.push(n);
+        if (starts.length >= 8) break;
+      }
+      items = starts.concat(has).slice(0, 8);
+      sel = items.length ? 0 : -1;
+      const box = $('suggest');
+      if (!items.length) { box.innerHTML = '<li aria-disabled="true">No holiday by that name</li>'; box.hidden = false; return; }
+      const re = new RegExp('(' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'i');
+      box.innerHTML = items.map((n, i) => '<li role="option" id="opt' + i + '" data-i="' + i + '" aria-selected="' + (i === sel) + '">' + esc(n.n).replace(re, '<mark>$1</mark>') + '</li>').join('');
+      box.hidden = false;
+      $('guess').setAttribute('aria-expanded', 'true');
+    }
+    function closeSuggest() { $('suggest').hidden = true; items = []; sel = -1; $('guess').setAttribute('aria-expanded', 'false'); }
+    function highlight() {
+      [...$('suggest').children].forEach((li, i) => li.setAttribute('aria-selected', String(i === sel)));
+      const li = $('opt' + sel); if (li) li.scrollIntoView({ block: 'nearest' });
+    }
+
+    function openStats() {
+      const s = store.get('stats', { played: 0, wins: 0, streak: 0, best: 0, dist: [0, 0, 0, 0, 0] });
+      const pct = s.played ? Math.round((s.wins / s.played) * 100) : 0;
+      $('stats-grid').innerHTML = [[s.played, 'Played'], [pct, 'Win %'], [s.streak, 'Streak'], [s.best, 'Best']].map(([v, l]) => '<div><b>' + v + '</b><span>' + l + '</span></div>').join('');
+      const max = Math.max(1, ...s.dist);
+      const cur = state && state.status === 'won' ? state.guesses.length - 1 : -1;
+      $('dist').innerHTML = s.dist.map((v, i) => '<div class="bar' + (i === cur ? ' cur' : '') + '"><span>' + (i + 1) + '</span><i style="width:' + Math.max(8, (v / max) * 100) + '%">' + v + '</i></div>').join('');
+      $('stats').showModal();
+    }
+
+    let isPractice = false;
+    async function init() {
+      try {
+        const res = await fetch('puzzles.json', { cache: 'no-cache' });
+        data = await res.json();
+      } catch (e) {
+        $('game').innerHTML = '<p>Couldn’t load today’s puzzle. Check your connection and refresh.</p>';
+        return;
+      }
+      names = data.names.map((n) => ({ ...n, k: norm(n.n) }));
+      byNorm = new Map(names.map((n) => [n.k, n]));
+      const params = new URLSearchParams(location.search);
+      const forced = parseInt(params.get('n'), 10);
+      num = todayNumber(data.epoch);
+      if (forced > 0) { num = forced; isPractice = true; }
+      puzzle = data.puzzles[(num - 1) % data.puzzles.length];
+      const saved = store.get('game', null);
+      state = !isPractice && saved && saved.num === num ? saved : { num, guesses: [], status: 'playing' };
+      const today = new Date();
+      $('sub').textContent = 'Puzzle #' + num + (isPractice ? ' (practice)' : ' · ' + today.toLocaleDateString(undefined, { month: 'long', day: 'numeric' }));
+      render(-1);
+      if (!store.get('seenHelp', false)) { store.set('seenHelp', true); $('help').showModal(); }
+    }
+
+    $('guess').addEventListener('input', suggest);
+    $('guess').addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowDown' && items.length) { e.preventDefault(); sel = (sel + 1) % items.length; highlight(); }
+      else if (e.key === 'ArrowUp' && items.length) { e.preventDefault(); sel = (sel - 1 + items.length) % items.length; highlight(); }
+      else if (e.key === 'Enter') { e.preventDefault(); submit(sel >= 0 && items[sel] ? items[sel].n : $('guess').value); }
+      else if (e.key === 'Escape') closeSuggest();
+    });
+    $('suggest').addEventListener('mousedown', (e) => {
+      const li = e.target.closest('li[data-i]');
+      if (li) { e.preventDefault(); submit(items[+li.dataset.i].n); }
+    });
+    $('guess').addEventListener('blur', () => setTimeout(closeSuggest, 150));
+    $('go').addEventListener('click', () => submit(sel >= 0 && items[sel] ? items[sel].n : $('guess').value));
+    $('help-btn').addEventListener('click', () => $('help').showModal());
+    $('stats-btn').addEventListener('click', openStats);
+    document.querySelectorAll('[data-close]').forEach((b) => b.addEventListener('click', () => b.closest('dialog').close()));
+    document.querySelectorAll('dialog').forEach((d) => d.addEventListener('click', (e) => { if (e.target === d) d.close(); }));
+
+    init();
+  })();
+  </script>
+</body>
+</html>
