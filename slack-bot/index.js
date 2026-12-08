@@ -875,10 +875,15 @@ app.get("/slack/oauth/callback", async (req, res) => {
   const code = req.query.code;
   const state = req.query.state;
   if (!code) return res.status(400).send("Missing code.");
-  if (!state || !oauthStateStore.has(String(state))) return res.status(400).send("Invalid OAuth state.");
-  const expiresAt = oauthStateStore.get(String(state));
-  oauthStateStore.delete(String(state));
-  if (!expiresAt || Date.now() > expiresAt) return res.status(400).send("Expired OAuth state.");
+  // Installs started from Slack itself (Marketplace "Add to Slack" / the app's shareable
+  // install URL) arrive without a state value, so a missing state is allowed. A state
+  // that IS present must be one we issued from /slack/install and still be fresh.
+  if (state) {
+    if (!oauthStateStore.has(String(state))) return res.status(400).send("Invalid OAuth state.");
+    const expiresAt = oauthStateStore.get(String(state));
+    oauthStateStore.delete(String(state));
+    if (!expiresAt || Date.now() > expiresAt) return res.status(400).send("Expired OAuth state.");
+  }
   try {
     const body = new URLSearchParams({
       client_id: SLACK_CLIENT_ID,
