@@ -96,13 +96,17 @@ def main():
                 "facts": [facts[0][2], facts[1][2]],
                 "skeleton": skeleton(name),
             })
-    # Stable order: shuffle by slug-sorted list so additions don't reshuffle everything.
+    # Puzzle numbers are a contract with the website AND the mobile apps: puzzle #N must
+    # stay puzzle #N forever. Existing puzzles keep their slot (a holiday removed from
+    # Firebase keeps its last saved puzzle rather than shifting everything after it);
+    # new holidays are shuffled and appended to the end.
     old = []
     if OUT.exists():
-        old = [p["slug"] for p in json.loads(OUT.read_text(encoding="utf-8"))["puzzles"]]
+        old = json.loads(OUT.read_text(encoding="utf-8"))["puzzles"]
     by_slug = {p["slug"]: p for p in puzzles}
-    ordered = [by_slug[s] for s in old if s in by_slug]
-    rest = sorted((p for p in puzzles if p["slug"] not in set(old)), key=lambda p: p["slug"])
+    ordered = [by_slug.get(p["slug"], p) for p in old]
+    old_slugs = {p["slug"] for p in old}
+    rest = sorted((p for p in puzzles if p["slug"] not in old_slugs), key=lambda p: p["slug"])
     random.Random(SEED).shuffle(rest)
     ordered += rest
     OUT.parent.mkdir(exist_ok=True)
