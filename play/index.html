@@ -92,6 +92,10 @@
     .result p { margin: 4px 0; color: #e2e8f0; }
     .result a { color: #ffb38f; font-weight: 700; }
     .result .row { display: flex; gap: 8px; justify-content: center; margin-top: 12px; flex-wrap: wrap; }
+    .result .app-more { margin-top: 14px; padding-top: 14px; border-top: 1px solid rgba(255, 255, 255, .18); }
+    .result .app-more p { margin: 0 0 10px; }
+    .result .app-more b { color: #fff; }
+    .result a.btn { display: inline-block; color: #fff; text-decoration: none; }
     .next { margin-top: 10px; font-size: .85rem; color: #cbd5e1; }
 
     dialog { border: 0; border-radius: 20px; padding: 20px; max-width: 420px; width: calc(100% - 32px); color: var(--ink); }
@@ -246,12 +250,27 @@
         '<h2>' + esc(puzzle.name) + '</h2>' +
         '<p>' + MONTHS_LONG[puzzle.m - 1] + ' ' + puzzle.d + ' · <a href="/holiday/' + encodeURIComponent(puzzle.slug) + '/?utm_source=holidle&utm_medium=game&utm_campaign=answer">Read all about it →</a></p>' +
         '<div class="row"><button class="btn" id="share">Share result</button><button class="btn ghost" id="see-stats">Stats</button></div>' +
-        '<p class="next" id="next"></p>';
+        '<p class="next" id="next"></p>' +
+        appPromo();
       $('share').onclick = share;
       $('see-stats').onclick = openStats;
       const a = el.querySelector('a');
       a.addEventListener('click', () => track('holidle_answer_click', { puzzle: num, slug: puzzle.slug }));
+      $('app-more').addEventListener('click', () => track('holidle_app_click', { puzzle: num }));
       tick();
+    }
+
+    // After a game: point players at the bonus and past puzzles in the apps.
+    function appPromo() {
+      const ua = navigator.userAgent;
+      const ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+      const android = /Android/.test(ua);
+      const href = ios ? 'https://apps.apple.com/us/app/obscure-holiday-calendar/id6755315850'
+        : android ? 'https://play.google.com/store/apps/details?id=com.codeman8806.obscureholidaycalendar&referrer=utm_source%3Dholidle_web'
+        : '/app/?utm_source=holidle&utm_medium=game&utm_campaign=more_puzzles';
+      const label = ios ? 'Get it on the App Store' : android ? 'Get it on Google Play' : 'Get the free app';
+      return '<div class="app-more"><p><b>Can’t wait until tomorrow?</b> Play bonus puzzles and every past day in the free Obscure Holiday Calendar app.</p>' +
+        '<a class="btn" id="app-more" href="' + href + '">' + label + '</a></div>';
     }
 
     let timer;

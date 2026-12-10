@@ -116,6 +116,15 @@ def main():
         "puzzles": ordered,
     }, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"{len(ordered)} puzzles, {len(names)} guessable names -> {OUT.relative_to(ROOT)}")
+    write_emojis(ordered)
+
+
+def write_emojis(ordered):
+    """play/emojis.json: just each puzzle's emoji, in puzzle order, so the homepage can
+    tease today's emoji without downloading the whole puzzles.json."""
+    path = OUT.parent / "emojis.json"
+    path.write_text(json.dumps({"epoch": "2026-12-07", "e": [p["emoji"] for p in ordered]},
+                               ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 
 if __name__ == "__main__":
