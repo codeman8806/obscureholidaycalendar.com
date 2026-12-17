@@ -62,6 +62,7 @@ Mobile apps need no rebuild for a new holiday; they read Firebase directly.
 ## Other conventions
 
 - **GA4** ID is `G-JTLDP7FMGV`.
+- **Contact email** is `support@obscureholidaycalendar.com` (Zoho Mail, since 2026-12-17). Use it for any new page, store listing or bot contact. The old address was retired from the site.
 - **The Charmed Cardinal** (the owner's wife's Etsy shop) has product boxes (`#charmed-cardinal`) on 9 holiday pages. If a product is delisted, remove its box.
 - **Paused work, deliberately uncommitted:**
   - `marketing-calendar/` and `assets/marketing-calendar/`;
