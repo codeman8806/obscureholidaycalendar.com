@@ -226,7 +226,7 @@ function normalizeAllGuildConfigs() {
       changed = true;
       updated = true;
     }
-    if (!cfg.channelSettings) {
+    if (!cfg.channelSettings && cfg.channelSettings !== 0) {
       cfg.channelSettings = {};
       changed = true;
       updated = true;
@@ -266,37 +266,37 @@ function normalizeAllGuildConfigs() {
       changed = true;
       updated = true;
     }
-    if (!cfg.trialStartedAt) {
+    if (!cfg.trialStartedAt && cfg.trialStartedAt !== 0) {
       cfg.trialStartedAt = 0;
       changed = true;
       updated = true;
     }
-    if (!cfg.trialEndsAt) {
+    if (!cfg.trialEndsAt && cfg.trialEndsAt !== 0) {
       cfg.trialEndsAt = 0;
       changed = true;
       updated = true;
     }
-    if (!cfg.trialRedeemedAt) {
+    if (!cfg.trialRedeemedAt && cfg.trialRedeemedAt !== 0) {
       cfg.trialRedeemedAt = 0;
       changed = true;
       updated = true;
     }
-    if (!cfg.featureAnnouncementSentAt) {
+    if (!cfg.featureAnnouncementSentAt && cfg.featureAnnouncementSentAt !== 0) {
       cfg.featureAnnouncementSentAt = 0;
       changed = true;
       updated = true;
     }
-    if (!cfg.trialReminderSentAt) {
+    if (!cfg.trialReminderSentAt && cfg.trialReminderSentAt !== 0) {
       cfg.trialReminderSentAt = 0;
       changed = true;
       updated = true;
     }
-    if (!cfg.trialDay1SentAt) {
+    if (!cfg.trialDay1SentAt && cfg.trialDay1SentAt !== 0) {
       cfg.trialDay1SentAt = 0;
       changed = true;
       updated = true;
     }
-    if (!cfg.trialDay5SentAt) {
+    if (!cfg.trialDay5SentAt && cfg.trialDay5SentAt !== 0) {
       cfg.trialDay5SentAt = 0;
       changed = true;
       updated = true;
@@ -306,7 +306,7 @@ function normalizeAllGuildConfigs() {
       changed = true;
       updated = true;
     }
-    if (!cfg.trialReminderSentAt) {
+    if (!cfg.trialReminderSentAt && cfg.trialReminderSentAt !== 0) {
       cfg.trialReminderSentAt = 0;
       changed = true;
       updated = true;
@@ -356,32 +356,32 @@ function normalizeAllGuildConfigs() {
       changed = true;
       updated = true;
     }
-    if (!cfg.lastVotePromptAt) {
+    if (!cfg.lastVotePromptAt && cfg.lastVotePromptAt !== 0) {
       cfg.lastVotePromptAt = 0;
       changed = true;
       updated = true;
     }
-    if (!cfg.lastRatePromptAt) {
+    if (!cfg.lastRatePromptAt && cfg.lastRatePromptAt !== 0) {
       cfg.lastRatePromptAt = 0;
       changed = true;
       updated = true;
     }
-    if (!cfg.lastPremiumPromptAt) {
+    if (!cfg.lastPremiumPromptAt && cfg.lastPremiumPromptAt !== 0) {
       cfg.lastPremiumPromptAt = 0;
       changed = true;
       updated = true;
     }
-    if (!cfg.lastSharePromptAt) {
+    if (!cfg.lastSharePromptAt && cfg.lastSharePromptAt !== 0) {
       cfg.lastSharePromptAt = 0;
       changed = true;
       updated = true;
     }
-    if (!cfg.lastWeeklyRecapAt) {
+    if (!cfg.lastWeeklyRecapAt && cfg.lastWeeklyRecapAt !== 0) {
       cfg.lastWeeklyRecapAt = 0;
       changed = true;
       updated = true;
     }
-    if (!cfg.lastMonthlyHighlightsAt) {
+    if (!cfg.lastMonthlyHighlightsAt && cfg.lastMonthlyHighlightsAt !== 0) {
       cfg.lastMonthlyHighlightsAt = 0;
       changed = true;
       updated = true;
