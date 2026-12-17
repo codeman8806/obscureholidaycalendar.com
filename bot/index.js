@@ -4766,8 +4766,25 @@ function scheduleMonthlyHighlights() {
 
 // Start HTTP server (Stripe + health)
 const listenPort = PORT || 8080;
-http.createServer(app).listen(listenPort, () => {
+const httpServer = http.createServer(app).listen(listenPort, () => {
   console.log(`HTTP server listening on ${listenPort}`);
 });
+
+// Railway sends SIGTERM to the old copy on every redeploy. Exit cleanly (code 0) so it
+// isn't reported as a crash. Config saves are synchronous, so nothing is pending.
+let shuttingDown = false;
+function shutdown(signal) {
+  if (shuttingDown) return;
+  shuttingDown = true;
+  console.log(`${signal} received, shutting down`);
+  setTimeout(() => process.exit(0), 5000).unref();
+  try { httpServer.close(); } catch (e) {}
+  Promise.resolve()
+    .then(() => client.destroy())
+    .catch(() => {})
+    .finally(() => process.exit(0));
+}
+process.on("SIGTERM", () => shutdown("SIGTERM"));
+process.on("SIGINT", () => shutdown("SIGINT"));
 
 client.login(TOKEN);

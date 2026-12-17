@@ -1745,10 +1745,23 @@ app.get("/admin/installs.html", requireAdminAuth, (req, res) => {
   res.sendFile(pagePath);
 });
 
-app.listen(PORT, async () => {
+const httpServer = app.listen(PORT, async () => {
   if (stripeClient) await syncPremiumFromStripe();
   setInterval(pruneOauthStateStore, 60 * 1000);
   setInterval(handleDailyPosts, 60 * 1000);
   setInterval(handleMonthlyHighlights, 6 * 60 * 60 * 1000);
   console.log(`${SLACK_APP_NAME} Slack bot running on ${PORT}`);
 });
+
+// Railway sends SIGTERM to the old copy on every redeploy. Exit cleanly (code 0) so it
+// isn't reported as a crash. Data saves are synchronous, so nothing is pending.
+let shuttingDown = false;
+function shutdown(signal) {
+  if (shuttingDown) return;
+  shuttingDown = true;
+  console.log(`${signal} received, shutting down`);
+  setTimeout(() => process.exit(0), 5000).unref();
+  httpServer.close(() => process.exit(0));
+}
+process.on("SIGTERM", () => shutdown("SIGTERM"));
+process.on("SIGINT", () => shutdown("SIGINT"));
