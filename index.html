@@ -591,7 +591,7 @@
         </div>
       </section>
 
-      <aside class="holidle-promo holidle-promo--home" aria-labelledby="holidle-promo-title">
+      <aside class="holidle-promo holidle-promo--home" aria-labelledby="holidle-promo-title" data-holidle-teaser="home_teaser">
         <span class="holidle-promo-emoji" id="holidle-emoji" aria-hidden="true">❓</span>
         <div class="holidle-promo-text">
           <strong id="holidle-promo-title">Can you guess today’s weird holiday in 5 tries?</strong>
@@ -599,15 +599,6 @@
         </div>
         <a class="holidle-promo-btn" href="/play/?utm_source=site&amp;utm_medium=home_teaser&amp;utm_campaign=holidle">Play today’s puzzle</a>
       </aside>
-      <script>
-        // Tease today's Holidle emoji (same day math as /play/).
-        fetch('/play/emojis.json').then(function (r) { return r.json(); }).then(function (d) {
-          var now = new Date(), p = d.epoch.split('-').map(Number);
-          var n = Math.floor((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(p[0], p[1] - 1, p[2])) / 864e5);
-          var e = d.e[((Math.max(0, n) % d.e.length) + d.e.length) % d.e.length];
-          if (e) document.getElementById('holidle-emoji').textContent = e;
-        }).catch(function () {});
-      </script>
 
       <section class="home-today" aria-labelledby="today-heading">
         <h2 id="today-heading" class="section-heading">All of today’s holidays<span id="today-date"></span></h2>
@@ -997,5 +988,6 @@
       }
     })();
   </script>
+<script src="/play/teaser.js" defer></script>
 </body>
 </html>

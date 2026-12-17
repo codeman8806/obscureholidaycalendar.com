@@ -117,6 +117,15 @@ def main():
     }, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"{len(ordered)} puzzles, {len(names)} guessable names -> {OUT.relative_to(ROOT)}")
     write_emojis(ordered)
+    write_names(names)
+
+
+def write_names(names):
+    """play/names.json: every guessable holiday name, sorted, for the guess box in the
+    Holidle teaser on the homepage and guides (play/teaser.js)."""
+    path = OUT.parent / "names.json"
+    path.write_text(json.dumps({"n": [x["n"] for x in sorted(names.values(), key=lambda x: x["n"].lower())]},
+                               ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 
 def write_emojis(ordered):

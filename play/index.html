@@ -308,7 +308,7 @@
       if (state.guesses.some((g) => norm(g) === key)) { $('msg').textContent = 'You already guessed that one.'; return; }
       $('msg').textContent = '';
       state.guesses.push(entry.n);
-      if (state.guesses.length === 1) track('holidle_start', { puzzle: num });
+      if (state.guesses.length === 1) track('holidle_start', startFrom ? { puzzle: num, from: startFrom } : { puzzle: num });
       if (key === norm(puzzle.name)) state.status = 'won';
       else if (state.guesses.length >= MAX) state.status = 'lost';
       if (state.status !== 'playing') finish();
@@ -378,6 +378,7 @@
     }
 
     let isPractice = false;
+    let startFrom = '';
     async function init() {
       try {
         const res = await fetch('puzzles.json', { cache: 'no-cache' });
@@ -398,6 +399,15 @@
       const today = new Date();
       $('sub').textContent = 'Puzzle #' + num + (isPractice ? ' (practice)' : ' · ' + today.toLocaleDateString(undefined, { month: 'long', day: 'numeric' }));
       render(-1);
+      // A first guess typed into the teaser on the homepage or a guide (/play/?g=...).
+      const g = params.get('g');
+      if (g) {
+        history.replaceState(null, '', location.pathname + (forced > 0 ? '?n=' + forced : ''));
+        if (state.status === 'playing' && !state.guesses.length) {
+          if (byNorm.has(norm(g))) { startFrom = 'teaser'; submit(g); store.set('seenHelp', true); return; }
+          $('guess').value = g; suggest(); $('guess').focus();
+        }
+      }
       if (!store.get('seenHelp', false)) { store.set('seenHelp', true); $('help').showModal(); }
     }
 
