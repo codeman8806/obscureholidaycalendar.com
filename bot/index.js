@@ -2150,6 +2150,10 @@ async function maybeSendActivationNudgeForGuild(guildId, now = Date.now()) {
   if ((config.channelIds || []).length > 0) return false;
   const dueAt = Number(config.activationReminderDueAt || 0);
   if (!dueAt || now < dueAt) return false;
+  // Servers that removed the bot keep their config entry (history/analytics),
+  // but there's no one to nudge — skip them instead of a failing API call
+  // every 30 minutes.
+  if (!client.guilds.cache.has(guildId)) return false;
   try {
     const guild = await client.guilds.fetch(guildId);
     const owner = await guild.fetchOwner();
@@ -2174,7 +2178,11 @@ async function maybeSendActivationNudgeForGuild(guildId, now = Date.now()) {
     saveGuildConfig();
     return true;
   } catch (err) {
-    console.warn("Activation nudge DM failed:", err?.message || err);
+    console.warn(`Activation nudge DM failed for guild ${guildId}:`, err?.message || err);
+    // Owner has DMs closed (or similar): wait for the normal repeat interval
+    // rather than retrying on every 30-minute sweep.
+    config.activationReminderDueAt = now + ACTIVATION_NUDGE_REPEAT_MS;
+    saveGuildConfig();
     return false;
   }
 }
