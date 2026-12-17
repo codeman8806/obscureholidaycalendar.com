@@ -28,7 +28,7 @@
     }
   </script>
   <link rel="canonical" href="https://www.obscureholidaycalendar.com/holiday/national-great-american-pot-pie-day/" />
-  <link rel="preload" href="/styles.css?v=20261210" as="style" crossorigin="anonymous" onload="this.onload=null;this.rel='stylesheet'" />
+  <link rel="preload" href="/styles.css?v=20261217" as="style" crossorigin="anonymous" onload="this.onload=null;this.rel='stylesheet'" />
   <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin />
   <link rel="preconnect" href="https://www.google-analytics.com" crossorigin />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -122,11 +122,11 @@
       background: linear-gradient(90deg, rgba(28,150,243,0.08), rgba(255,255,255,0.8));
       border-color: rgba(28,150,243,0.2);
     }
-    @media (min-width: 1280px) {
+    @media (min-width: 1680px) {
       .next-rail {
         display: block;
         position: fixed;
-        right: max(16px, calc((100vw - 1280px) / 2));
+        right: max(16px, calc((100vw - 1120px) / 2 - 264px));
         top: 120px;
         width: 248px;
         border-radius: 16px;
@@ -778,6 +778,19 @@
         <h3>Did you know?</h3>
         <p>The crust itself evolved out of necessity: Roman pastry was little more than flour and olive oil, but Northern European farmers later swapped in butter or lard, producing the softer, more edible crust we associate with pot pie today.</p>
       </section>
+
+      <aside class="work-promo" aria-label="Get a daily holiday in Slack or Discord">
+        <span class="work-promo-emoji" aria-hidden="true">💼</span>
+        <div class="work-promo-text">
+          <strong>Celebrate it at work</strong>
+          <span>Get a fun holiday like this one posted to your team’s Slack or Discord every morning. Free to add.</span>
+        </div>
+        <div class="work-promo-links">
+          <a class="work-promo-btn" href="/slack-bot/" data-bot-promo="slack">Add to Slack</a>
+          <a class="work-promo-btn work-promo-btn--discord" href="/discord-bot/" data-bot-promo="discord">Add to Discord</a>
+        </div>
+        <script>document.currentScript.parentNode.addEventListener("click",function(e){var a=e.target.closest("a[data-bot-promo]");if(a&&window.gtag)gtag("event","bot_promo_click",{bot:a.getAttribute("data-bot-promo"),placement:"holiday_page",transport_type:"beacon"});});</script>
+      </aside>
 
 
 

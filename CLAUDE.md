@@ -52,6 +52,13 @@ Mobile apps need no rebuild for a new holiday; they read Firebase directly.
 - Holiday pages use `<Name> (<Month D>): Fun Facts &amp; Ideas` as the title (also og:title and twitter:title). Long names use `<Name> (<Month D>) | Obscure Holiday Calendar`, or just `<Name> (<Month D>)`. Keep it under ~62 characters, with no year, so it never goes stale. Descriptions are one complete sentence with the date, under ~160 characters, never cut off with "...".
 - As of 2026-12-16 only the January pages use this; the other months still have `<Name> — Obscure Holiday Calendar`.
 
+## Bot promotion (2026-12-17)
+
+- Every holiday page has a "Celebrate it at work" box (`<aside class="work-promo">`, styles in `styles.css`) right after the "Ways to celebrate" section; the month guides have a "Bring these holidays to work" one after the Holidle teaser. Both link to `/slack-bot/` and `/discord-bot/`. GA4 event: `bot_promo_click {bot, placement}`. New holiday pages copied from a current page get it automatically.
+- `/slack-bot/` targets "Slack holiday bot" searches. Its Add to Slack buttons send `slack_install_click {placement}`. Keep its FAQ JSON-LD in sync with the visible FAQ. The daily Slack post is name, emoji, description and link (no fun fact), so don't claim otherwise.
+- The floating "Keep the streak going" panel (`.next-rail`, inline CSS on each holiday page) only shows at 1680px+ and sits beside the content. Before 2026-12-17 it covered the right ~170px of the content on every desktop, including the Holidle button.
+- `styles.css` is loaded as `styles.css?v=<date>`. Bump the version on every page when changing it, or Cloudflare serves the old file.
+
 ## Other conventions
 
 - **GA4** ID is `G-JTLDP7FMGV`.
