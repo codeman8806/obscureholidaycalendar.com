@@ -95,6 +95,7 @@
     .result .app-more { margin-top: 14px; padding-top: 14px; border-top: 1px solid rgba(255, 255, 255, .18); }
     .result .app-more p { margin: 0 0 10px; }
     .result .app-more b { color: #fff; }
+    .result .po-more { margin: 12px 0 0; font-size: .9rem; }
     .result a.btn { display: inline-block; color: #fff; text-decoration: none; }
     .next { margin-top: 10px; font-size: .85rem; color: #cbd5e1; }
 
@@ -257,6 +258,7 @@
       const a = el.querySelector('a');
       a.addEventListener('click', () => track('holidle_answer_click', { puzzle: num, slug: puzzle.slug }));
       $('app-more').addEventListener('click', () => track('holidle_app_click', { puzzle: num }));
+      $('po-more').addEventListener('click', () => track('po_promo_click', { target: 'web', placement: 'holidle' }));
       tick();
     }
 
@@ -270,7 +272,8 @@
         : '/app/?utm_source=holidle&utm_medium=game&utm_campaign=more_puzzles';
       const label = ios ? 'Get it on the App Store' : android ? 'Get it on Google Play' : 'Get the free app';
       return '<div class="app-more"><p><b>Can’t wait until tomorrow?</b> Play bonus puzzles and every past day in the free Obscure Holiday Calendar app.</p>' +
-        '<a class="btn" id="app-more" href="' + href + '">' + label + '</a></div>';
+        '<a class="btn" id="app-more" href="' + href + '">' + label + '</a>' +
+        '<p class="po-more">Like word puzzles too? <a id="po-more" href="https://puzzleotters.com/daily?utm_source=obscureholidaycalendar&amp;utm_medium=referral&amp;utm_campaign=holidle">Puzzle Otters</a> has four holiday puzzles a day to solve with friends.</p></div>';
     }
 
     let timer;

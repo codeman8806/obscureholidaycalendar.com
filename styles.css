@@ -1075,3 +1075,39 @@ main.content-page {
   .work-promo-links { width: 100%; }
   .work-promo a.work-promo-btn { flex: 1; text-align: center; }
 }
+
+/* "Meet Puzzle Otters" box (holiday pages, month guides, homepage): our daily puzzle game, puzzleotters.com. GA4: po_promo_click {target, placement} */
+.po-promo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 28px 0;
+  padding: 18px 20px;
+  border-radius: 18px;
+  background: #eef7f6;
+  border: 1px solid #cfe5e2;
+  color: #1f2937;
+}
+.po-promo-icon { flex: none; width: 56px; height: 56px; border-radius: 14px; }
+.po-promo-text { flex: 1; min-width: 0; }
+.po-promo-text strong { display: block; font-size: 1.08rem; line-height: 1.3; color: #1f4f52; }
+.po-promo-text span { display: block; margin-top: 2px; font-size: 0.95rem; color: #475569; }
+.po-promo-links { flex: none; display: flex; gap: 8px; }
+.po-promo a.po-promo-btn {
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  color: #fff;
+  background: #2f6f73;
+}
+.po-promo a.po-promo-btn--app { background: #111827; }
+.po-promo a.po-promo-btn:hover,
+.po-promo a.po-promo-btn:focus-visible { filter: brightness(1.15); }
+@media (max-width: 560px) {
+  .po-promo { flex-wrap: wrap; }
+  .po-promo-text { flex-basis: calc(100% - 72px); }
+  .po-promo-links { width: 100%; }
+  .po-promo a.po-promo-btn { flex: 1; text-align: center; }
+}

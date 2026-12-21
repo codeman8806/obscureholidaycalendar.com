@@ -59,6 +59,12 @@ Mobile apps need no rebuild for a new holiday; they read Firebase directly.
 - The floating "Keep the streak going" panel (`.next-rail`, inline CSS on each holiday page) only shows at 1680px+ and sits beside the content. Before 2026-12-17 it covered the right ~170px of the content on every desktop, including the Holidle button.
 - `styles.css` is loaded as `styles.css?v=<date>`. Bump the version on every page when changing it, or Cloudflare serves the old file.
 
+## Puzzle Otters promotion (2026-12-20)
+
+- Every holiday page, month guide and the homepage has a "Meet Puzzle Otters" box (`<aside class="po-promo">`, styles in `styles.css`), right after the work-promo box (on the homepage, after the Holidle teaser). Buttons: "Play free" (puzzleotters.com/daily with `utm_source=obscureholidaycalendar&utm_campaign=<placement>`) and "iPhone app" (App Store id6847216812). GA4 event: `po_promo_click {target, placement}`. New holiday pages copied from a current page get it automatically.
+- Holidle's result card keeps its OHC app button first, with a small Puzzle Otters link under it (`placement: holidle`).
+- When the Android app is on Google Play, add a Play button to the box.
+
 ## Other conventions
 
 - **GA4** ID is `G-JTLDP7FMGV`.
