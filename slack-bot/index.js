@@ -616,8 +616,12 @@ async function handleDailyPosts() {
     const choice = Math.min(config.holidayChoice || 0, hits.length - 1);
     const holiday = hits[choice];
     const baseText = formatHoliday(holiday, mmdd);
+    // Puzzle Otters, our daily holiday puzzle game; off when a workspace turned promotions off.
+    const puzzleLine = config.promotionsEnabled !== false
+      ? "\n🦦 <https://puzzleotters.com/daily?utm_source=slack&utm_medium=bot&utm_campaign=daily_post|Play today's free holiday puzzles>"
+      : "";
     const postText =
-      isPremiumTeam(teamId) && config.dailyIntro ? `${config.dailyIntro}\n${baseText}` : baseText;
+      (isPremiumTeam(teamId) && config.dailyIntro ? `${config.dailyIntro}\n${baseText}` : baseText) + puzzleLine;
     const postResult = await slackPostMessage({ id: config.channelId, teamId }, postText);
     if (!postResult.ok) {
       console.warn(`Daily post failed for team ${teamId}: ${postResult.error}`);

@@ -2019,17 +2019,20 @@ function buildEmbed(h, options = {}) {
   return embed;
 }
 
-function buildButtons(h) {
+// Puzzle Otters, our daily holiday puzzle game (puzzleotters.com). Shown on the scheduled daily post only.
+const PUZZLE_OTTERS_DAILY_URL = "https://puzzleotters.com/daily?utm_source=discord&utm_medium=bot&utm_campaign=daily_post";
+
+function buildButtons(h, opts = {}) {
   const name = h.name || "Holiday";
   const slug = h.slug || slugify(name);
   const url = `${SITE_BASE}/${slug}/`;
-  return [
-    new ActionRowBuilder().addComponents(
-      new ButtonBuilder().setLabel("View on Website").setStyle(ButtonStyle.Link).setURL(url),
-      new ButtonBuilder().setLabel("Get the App").setStyle(ButtonStyle.Link).setURL(APP_URL),
-      new ButtonBuilder().setCustomId("invite_cta").setLabel("Invite to another server").setStyle(ButtonStyle.Primary)
-    ),
-  ];
+  const row = new ActionRowBuilder().addComponents(
+    new ButtonBuilder().setLabel("View on Website").setStyle(ButtonStyle.Link).setURL(url),
+    new ButtonBuilder().setLabel("Get the App").setStyle(ButtonStyle.Link).setURL(APP_URL)
+  );
+  if (opts.puzzle) row.addComponents(new ButtonBuilder().setLabel("🦦 Play today's puzzles").setStyle(ButtonStyle.Link).setURL(PUZZLE_OTTERS_DAILY_URL));
+  row.addComponents(new ButtonBuilder().setCustomId("invite_cta").setLabel("Invite to another server").setStyle(ButtonStyle.Primary));
+  return [row];
 }
 
 function buildTrialActionRow() {
@@ -4541,7 +4544,7 @@ async function postTodayForChannel(guildId, channelId, options = {}) {
       trialReminderNote = `Trial ends tomorrow — keep filters active by upgrading: ${upgradeUrl}`;
     }
   }
-  const components = [...buildButtons(pick), ...promoRows, ...(trialRow ? [trialRow] : [])];
+  const components = [...buildButtons(pick, { puzzle: branding }), ...promoRows, ...(trialRow ? [trialRow] : [])]; // no Puzzle Otters button when Premium turned branding off
   const streakLine = config.streakCount ? `\n🔥 Server streak: ${config.streakCount} day${config.streakCount === 1 ? "" : "s"}` : "";
   const wildcardLine = wildcardHoliday ? "\n🪄 Wildcard Day: surprise pick" : "";
   const promptLine = buildMicroPrompt(pick, channelSettings.tone);
