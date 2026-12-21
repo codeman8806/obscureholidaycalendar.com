@@ -62,6 +62,11 @@ Mobile apps need no rebuild for a new holiday; they read Firebase directly.
 ## Puzzle Otters promotion (2026-12-20)
 
 - Every holiday page, month guide and the homepage has a "Meet Puzzle Otters" box (`<aside class="po-promo">`, styles in `styles.css`), right after the work-promo box (on the homepage, after the Holidle teaser). Buttons: "Play free" (puzzleotters.com/daily with `utm_source=obscureholidaycalendar&utm_campaign=<placement>`) and "iPhone app" (App Store id6847216812). GA4 event: `po_promo_click {target, placement}`. New holiday pages copied from a current page get it automatically.
+- Since 2026-12-21, higher up too, because almost nobody scrolled down to the box (it sat ~5.5 phone screens down):
+  - Holiday pages have a slim one-line `<aside class="po-strip">` right after the Overview section and its "Why it matters" note (placement `holiday_top`). The full box stays lower down.
+  - 12 puzzle/word/game holidays (crossword, puzzle, Scrabble, dictionary, thesaurus, grammar, train your brain, tongue twister, video game, card playing, both Morse code days) have the full box right under the hero instead (placement `puzzle_holiday`), with no strip and no lower box. A new holiday in that theme should get the same treatment.
+  - The holiday library (`/holiday/`) has the full box above the month grid (placement `library`).
+  - Judge the placements by `po_promo_click` placement in GA4 after a few weeks, then drop the ones that don't earn clicks.
 - Holidle's result card keeps its OHC app button first, with a small Puzzle Otters link under it (`placement: holidle`).
 - When the Android app is on Google Play, add a Play button to the box.
 

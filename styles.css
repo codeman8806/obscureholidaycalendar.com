@@ -1111,3 +1111,24 @@ main.content-page {
   .po-promo-links { width: 100%; }
   .po-promo a.po-promo-btn { flex: 1; text-align: center; }
 }
+
+/* Slim "Like puzzles?" line under the Overview on holiday pages (placement holiday_top); the full .po-promo box stays lower down. */
+.po-strip { margin: 18px 0 6px; }
+.po-strip a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: #eef7f6;
+  border: 1px solid #cfe5e2;
+  color: #1f2937;
+  text-decoration: none;
+  font-size: 0.97rem;
+  line-height: 1.35;
+}
+.po-strip img { flex: none; width: 32px; height: 32px; border-radius: 8px; }
+.po-strip strong { color: #1f4f52; }
+.po-strip-go { flex: none; margin-left: auto; padding: 6px 12px; border-radius: 999px; background: #2f6f73; color: #fff; font-weight: 700; white-space: nowrap; }
+.po-strip a:hover .po-strip-go,
+.po-strip a:focus-visible .po-strip-go { filter: brightness(1.15); }
