@@ -68,6 +68,7 @@ Mobile apps need no rebuild for a new holiday; they read Firebase directly.
   - The holiday library (`/holiday/`) has the full box above the month grid (placement `library`).
   - Judge the placements by `po_promo_click` placement in GA4 after a few weeks, then drop the ones that don't earn clicks.
 - Holidle's result card keeps its OHC app button first, with a small Puzzle Otters link under it (`placement: holidle`).
+- Holidays that have a Puzzle Otters word search page (puzzleotters.com/word-search/<slug>, one per aired daily set) point their promo at it: the strip says "Play the free <holiday> word search" (`holiday_top_ws`), and on puzzle holidays the box's button says "Play the word search" (`puzzle_holiday_ws`). The puzzle-otters repo's `tools/web/make-word-search-pages.js` makes those edits here; commit and push them after running it.
 - The bots' scheduled daily posts link to puzzleotters.com/daily (since 2026-12-21): Discord adds a "🦦 Play today's puzzles" button (`utm_source=discord&utm_campaign=daily_post`, hidden when a Premium server turned branding off); Slack adds a line under the post (`utm_source=slack`, hidden when promotions are off). Slash-command replies don't get it.
 - When the Android app is on Google Play, add a Play button to the box.
 
