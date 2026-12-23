@@ -72,3 +72,6 @@ PY
 # Rebuild the Holidle game puzzles (play/puzzles.json) from the fresh holidays.json.
 # Existing puzzle numbers stay the same; new holidays are added to the end of the queue.
 python3 "$ROOT/build_game_puzzles.py"
+
+# Rebuild the calendar subscription feeds (calendar/*.ics) and the embed widget data (embed/days.json).
+python3 "$ROOT/build_feeds.py"

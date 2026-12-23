@@ -11,9 +11,9 @@
   <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <meta charset="UTF-8" />
-  <title>Today’s Weird &amp; Obscure Holidays | Obscure Holiday Calendar</title>
+  <title>Today’s Weird, Rare &amp; Obscure Holidays | Obscure Holiday Calendar</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="What weird holiday is it today? See today’s fun and obscure national days, what’s coming up this week, and the story behind each one." />
+  <meta name="description" content="What weird holiday is it today? See today’s fun, rare and obscure national days, the strange holidays coming up this week, and the story behind each one." />
   <meta name="keywords" content="obscure holidays app, holiday calendar app, fun holidays app, daily holiday app, weird holidays app, holiday reminders app, holiday widget app, national day app, obscure holiday calendar, daily observance app">
   <meta name="robots" content="index,follow,max-image-preview:large">
 
@@ -25,8 +25,8 @@
   <link rel="canonical" href="https://www.obscureholidaycalendar.com/" />
 
   <!-- OG / Twitter -->
-  <meta property="og:title" content="Today’s Weird &amp; Obscure Holidays | Obscure Holiday Calendar">
-  <meta property="og:description" content="What weird holiday is it today? See today’s fun and obscure national days, what’s coming up this week, and the story behind each one.">
+  <meta property="og:title" content="Today’s Weird, Rare &amp; Obscure Holidays | Obscure Holiday Calendar">
+  <meta property="og:description" content="What weird holiday is it today? See today’s fun, rare and obscure national days, the strange holidays coming up this week, and the story behind each one.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://www.obscureholidaycalendar.com/assets/app-icon.png">
   <meta property="og:url" content="https://www.obscureholidaycalendar.com/">
@@ -59,8 +59,8 @@
   }
   </script>
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Today’s Weird &amp; Obscure Holidays | Obscure Holiday Calendar">
-  <meta name="twitter:description" content="What weird holiday is it today? See today’s fun and obscure national days, what’s coming up this week, and the story behind each one.">
+  <meta name="twitter:title" content="Today’s Weird, Rare &amp; Obscure Holidays | Obscure Holiday Calendar">
+  <meta name="twitter:description" content="What weird holiday is it today? See today’s fun, rare and obscure national days, the strange holidays coming up this week, and the story behind each one.">
   <meta name="twitter:image" content="https://www.obscureholidaycalendar.com/assets/app-icon.png">
 
   <!-- Preconnect hints -->
@@ -82,6 +82,55 @@
       "query-input": "required name=search_term_string"
     }
   }
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What weird holiday is it today?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every day has at least one. The top of this page shows today’s holidays for your date, plus the rest of the week. You can also browse every date in the full holiday calendar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the rarest holiday?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Leap Day on February 29 only happens once every four years; the next one is in 2028. Others move every year, like National Tight Ends Day and the Winter Solstice, so they’re easy to miss."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many weird holidays are there?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our calendar has more than 700, with at least one for every day of the year and often two or three."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who makes up these holidays?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Companies, trade groups, nonprofits, authors and sometimes one enthusiastic person. Most “national” days aren’t official government holidays; they catch on because people enjoy celebrating them. Each holiday page explains where it came from when that’s known."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I get these holidays in my calendar or on my website?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, both are free. Subscribe in Google, Apple or Outlook Calendar to get one a day, or add the “today’s holiday” widget to your site."
+      }
+    }
+  ]
+}
   </script>
 
   <link rel="stylesheet" href="/styles.css?v=20261223">
@@ -355,6 +404,24 @@
       padding: 0;
       color: var(--home-muted);
     }
+    .home-evergreen, .home-faq { display: grid; gap: 12px; }
+    .home-evergreen .section-heading, .home-faq .section-heading { margin: 0; font-size: 1.25rem; }
+    .home-evergreen p { margin: 0; color: var(--home-muted); line-height: 1.6; }
+    .ev-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+    .ev-col { background: var(--home-panel); border: 1px solid var(--home-line); border-radius: 16px; padding: 14px 18px; box-shadow: 0 10px 22px rgba(15, 23, 42, 0.06); }
+    .ev-col h3 { margin: 0 0 8px; font-size: 1rem; color: var(--home-accent); }
+    .ev-col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
+    .ev-col a { color: var(--home-ink); font-weight: 600; text-decoration: none; }
+    .ev-col a:hover { text-decoration: underline; color: var(--home-accent); }
+    .ev-when { display: block; color: var(--home-muted); font-size: .86rem; }
+    .ev-cta { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; background: var(--home-soft); border: 1px solid var(--home-line); border-radius: 16px; padding: 14px 18px; }
+    .ev-cta > span { font-size: 1.8rem; }
+    .ev-cta div { flex: 1 1 220px; color: var(--home-ink); line-height: 1.5; }
+    .ev-cta a { background: var(--home-accent); color: #fff; font-weight: 800; padding: 10px 18px; border-radius: 999px; text-decoration: none; white-space: nowrap; }
+    .home-faq dl { margin: 0; background: var(--home-panel); border: 1px solid var(--home-line); border-radius: 16px; padding: 4px 18px 14px; }
+    .home-faq dt { font-weight: 800; margin-top: 12px; }
+    .home-faq dd { margin: 4px 0 0; color: var(--home-muted); line-height: 1.6; }
+    .home-faq dd a, .ev-more a { color: var(--home-accent); }
     .home-steps {
       display: grid;
       gap: 16px;
@@ -578,6 +645,7 @@
             <a class="btn primary" href="/holiday/">Browse all holidays</a>
             <a class="btn secondary" id="alt-holiday" href="/holiday/">See today’s alternate holiday</a>
             <a class="btn secondary" href="/play/?utm_source=site&amp;utm_medium=home_hero&amp;utm_campaign=holidle">🎯 Play today’s Holidle</a>
+            <a class="btn secondary" href="/calendar/" onclick="window.gtag&amp;&amp;gtag('event','calendar_cta_click',{placement:'home_hero',transport_type:'beacon'})">📅 Add to your calendar</a>
           </div>
         </div>
         <div class="hero-right">
@@ -629,6 +697,65 @@
         <ul id="week-list" class="week-list">
           <li class="today-empty">Browse the <a href="/holiday/">holiday calendar</a> to plan ahead.</li>
         </ul>
+      </section>
+
+
+      <section class="home-evergreen" aria-labelledby="evergreen-heading">
+        <h2 id="evergreen-heading" class="section-heading">Weird, rare and funny holidays worth knowing</h2>
+        <p>There are hundreds of national days most people have never heard of. Some started as a joke, some as a marketing idea, and a few were invented by one person who simply declared them. Here are a few favorites from our calendar of more than 700:</p>
+        <div class="ev-grid">
+        <div class="ev-col">
+          <h3>The rarest</h3>
+          <ul>
+          <li><a href="/holiday/leap-day/"><span aria-hidden="true">🐸</span> Leap Day</a> <span class="ev-when">Feb 29, every 4 years</span></li>
+          <li><a href="/holiday/national-tight-ends-day/"><span aria-hidden="true">🏈</span> National Tight Ends Day</a> <span class="ev-when">a Sunday in October</span></li>
+          <li><a href="/holiday/festivus/"><span aria-hidden="true">🪵</span> Festivus</a> <span class="ev-when">Dec 23</span></li>
+          <li><a href="/holiday/tuba-day/"><span aria-hidden="true">🎺</span> Tuba Day</a> <span class="ev-when">first Friday in May</span></li>
+          </ul>
+        </div>
+        <div class="ev-col">
+          <h3>The silliest</h3>
+          <ul>
+          <li><a href="/holiday/opposite-day/"><span aria-hidden="true">🙃</span> Opposite Day</a> <span class="ev-when">Jan 25</span></li>
+          <li><a href="/holiday/lost-sock-memorial-day/"><span aria-hidden="true">🧦</span> Lost Sock Memorial Day</a> <span class="ev-when">May 9</span></li>
+          <li><a href="/holiday/talk-like-yoda-day/"><span aria-hidden="true">👽</span> Talk Like Yoda Day</a> <span class="ev-when">May 21</span></li>
+          <li><a href="/holiday/wear-your-pajamas-to-work-day/"><span aria-hidden="true">😴</span> Wear Your Pajamas to Work Day</a> <span class="ev-when">Apr 16</span></li>
+          <li><a href="/holiday/moldy-cheese-day/"><span aria-hidden="true">🧀</span> Moldy Cheese Day</a> <span class="ev-when">Oct 9</span></li>
+          </ul>
+        </div>
+        <div class="ev-col">
+          <h3>Coming up in January</h3>
+          <ul>
+          <li><a href="/holiday/national-rubber-ducky-day/"><span aria-hidden="true">🦆</span> National Rubber Ducky Day</a> <span class="ev-when">Jan 13</span></li>
+          <li><a href="/holiday/appreciate-a-dragon-day/"><span aria-hidden="true">🐉</span> Appreciate a Dragon Day</a> <span class="ev-when">Jan 16</span></li>
+          <li><a href="/holiday/national-nothing-day/"><span aria-hidden="true">🤷</span> National Nothing Day</a> <span class="ev-when">Jan 16</span></li>
+          <li><a href="/holiday/squirrel-appreciation-day/"><span aria-hidden="true">🐿️</span> Squirrel Appreciation Day</a> <span class="ev-when">Jan 21</span></li>
+          <li><a href="/holiday/national-puzzle-day/"><span aria-hidden="true">🧩</span> National Puzzle Day</a> <span class="ev-when">Jan 29</span></li>
+          </ul>
+        </div>
+        </div>
+        <p class="ev-more">See them all in the <a href="/holiday/">holiday calendar</a> or the <a href="/articles/january/">guide to January’s weird holidays</a>.</p>
+        <aside class="ev-cta">
+          <span aria-hidden="true">📅</span>
+          <div><strong>Never miss a weird holiday.</strong> Add them to Google, Apple or Outlook Calendar, free. One a day, and it updates itself.</div>
+          <a href="/calendar/?utm_source=site&amp;utm_medium=home&amp;utm_campaign=evergreen" onclick="window.gtag&amp;&amp;gtag('event','calendar_cta_click',{placement:'home_evergreen',transport_type:'beacon'})">Add to my calendar</a>
+        </aside>
+      </section>
+
+      <section class="home-faq" aria-labelledby="faq-heading">
+        <h2 id="faq-heading" class="section-heading">Weird holiday questions</h2>
+        <dl>
+          <dt>What weird holiday is it today?</dt>
+          <dd>Every day has at least one. The top of this page shows today’s holidays for your date, plus the rest of the week. You can also browse every date in the <a href="/holiday/">full holiday calendar</a>.</dd>
+          <dt>What is the rarest holiday?</dt>
+          <dd><a href="/holiday/leap-day/">Leap Day</a> on February 29 only happens once every four years; the next one is in 2028. Others move every year, like <a href="/holiday/national-tight-ends-day/">National Tight Ends Day</a> and the <a href="/holiday/winter-solstice/">Winter Solstice</a>, so they’re easy to miss.</dd>
+          <dt>How many weird holidays are there?</dt>
+          <dd>Our calendar has more than 700, with at least one for every day of the year and often two or three.</dd>
+          <dt>Who makes up these holidays?</dt>
+          <dd>Companies, trade groups, nonprofits, authors and sometimes one enthusiastic person. Most “national” days aren’t official government holidays; they catch on because people enjoy celebrating them. Each holiday page explains where it came from when that’s known.</dd>
+          <dt>Can I get these holidays in my calendar or on my website?</dt>
+          <dd>Yes, both are free. <a href="/calendar/">Subscribe in Google, Apple or Outlook Calendar</a> to get one a day, or add the <a href="/embed/">“today’s holiday” widget</a> to your site.</dd>
+        </dl>
       </section>
 
       <section class="home-steps reveal">
@@ -711,6 +838,8 @@
               <li><a href="/holiday/#February">February holidays</a></li>
               <li><a href="/discord-bot/">Daily posts in Discord</a></li>
               <li><a href="/slack-bot/">Daily posts in Slack</a></li>
+              <li><a href="/calendar/">Add holidays to your calendar</a></li>
+              <li><a href="/embed/">Free widget for your website</a></li>
             </ul>
           </div>
         </div>
@@ -727,6 +856,8 @@
       <a href="/">Home</a>
       <a href="/holiday/">Holidays</a>
       <a href="/articles/">Articles</a>
+      <a href="/calendar/">Add to your calendar</a>
+      <a href="/embed/">Website widget</a>
       <a href="/holiday/#January">January</a>
       <a href="/holiday/#February">February</a>
       <a href="/holiday/#March">March</a>

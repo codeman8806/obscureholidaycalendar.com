@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Today's weird holiday | Obscure Holiday Calendar</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://www.obscureholidaycalendar.com/embed/">
+  <style>html,body{margin:0;padding:4px;background:transparent}.ohc-today a{font:12px -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#64748b}</style>
+</head>
+<body>
+  <div class="ohc-today"><a href="https://www.obscureholidaycalendar.com/?utm_source=embed_iframe&amp;utm_medium=widget&amp;utm_campaign=embed_today" target="_blank" rel="noopener">Weird holidays today from Obscure Holiday Calendar</a></div>
+  <script>
+    // Theme / options can be passed in the iframe URL: /embed/card/?theme=dark&show=one
+    (function () {
+      var q = new URLSearchParams(location.search), el = document.querySelector(".ohc-today");
+      if (q.get("theme")) el.setAttribute("data-theme", q.get("theme"));
+      if (q.get("show")) el.setAttribute("data-show", q.get("show"));
+    })();
+  </script>
+  <script src="/embed/today.js"></script>
+</body>
+</html>
