@@ -5,7 +5,7 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "start": "node index.js",
+    "start": "exec node index.js",
     "dev": "node index.js",
     "post:dbl": "node post_dbl_commands.js",
     "post:ds": "node post_ds_commands.js"
