@@ -17,6 +17,7 @@ STATIC_PAGE_PATHS = [
     "/reports/2026-national-day-report/",
     "/about/",
     "/marketing-calendar/",
+    "/holiday/100th-day-of-school/",
     "/play/",
     "/articles/",
     "/articles/january/",
