@@ -7571,6 +7571,20 @@
         ],
         "name": "Do Something Nice Day",
         "slug": "do-something-nice-day"
+      },
+      {
+        "date": "10-05",
+        "description": "World Teachers' Day, held every October 5, celebrates teachers around the globe. It marks the anniversary of the 1966 ILO/UNESCO Recommendation concerning the Status of Teachers, which set standards for teachers' rights, training and working conditions, and UNESCO has celebrated it since 1994.",
+        "emoji": "🧑‍🏫",
+        "funFacts": [
+          "October 5 was chosen because a special intergovernmental conference adopted the ILO/UNESCO Recommendation concerning the Status of Teachers on that day in 1966.",
+          "UNESCO has celebrated World Teachers' Day since 1994.",
+          "A 1997 Recommendation extended the same standards to teachers in higher education.",
+          "UNESCO's 2024 Global Report on Teachers estimated the world needs 44 million more teachers by 2030.",
+          "Many countries also keep their own teachers' day, such as India on September 5 and the United States in May."
+        ],
+        "name": "World Teachers' Day",
+        "slug": "world-teachers-day"
       }
     ],
     "10-06": [
@@ -10181,6 +10195,26 @@
       "originalIndex": 1,
       "slug": "stay-home-because-youre-well-day",
       "verifiedAt": "2026-07-03"
+    },
+    "teacher-appreciation-week": {
+      "dateRule": {
+        "month": 5,
+        "ordinal": 1,
+        "type": "nth-weekday-of-month",
+        "weekday": 2
+      },
+      "description": "National Teacher Day honors the teachers who shape every student's future. It falls on the Tuesday of Teacher Appreciation Week, the first full week of May, which the National PTA has set aside since 1984. Students and families mark the week with thank-you notes, small gifts and classroom celebrations.",
+      "emoji": "🍎",
+      "funFacts": [
+        "Eleanor Roosevelt is credited with persuading Congress to set aside a day to honor teachers in 1953.",
+        "Congress declared March 7, 1980, National Teacher Day after lobbying by the National Education Association and its Kansas and Indiana affiliates.",
+        "The National PTA has designated the first full week of May as Teacher Appreciation Week since 1984.",
+        "In 1985, the NEA voted to make the Tuesday of that week National Teacher Day.",
+        "Teachers are honored on other dates too, including World Teachers' Day on October 5."
+      ],
+      "name": "National Teacher Day",
+      "slug": "teacher-appreciation-week",
+      "verifiedAt": "2026-12-22"
     },
     "thanksgiving-day": {
       "dateRule": {
