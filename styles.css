@@ -491,7 +491,7 @@ a:hover {
   max-width: 1120px;
   margin: 14px auto 48px;
   padding: 0 18px;
-  color: #cbd5e1;
+  color: #475569;
   text-align: center;
 }
 
@@ -504,8 +504,17 @@ a:hover {
 }
 
 .footer-links a {
-  color: #dce7ff;
+  color: #5b21b6;
   font-weight: 600;
+}
+
+.footer-links a:hover {
+  color: #7c3aed;
+  text-decoration: underline;
+}
+
+.footer-links strong {
+  color: #1e293b;
 }
 
 /* Generic typography for standalone pages */
