@@ -77,7 +77,7 @@ Mobile apps need no rebuild for a new holiday; they read Firebase directly.
 - **GA4** ID is `G-JTLDP7FMGV`.
 - **Contact email** is `support@obscureholidaycalendar.com` (Zoho Mail, since 2026-12-17). Use it for any new page, store listing or bot contact. The old address was retired from the site.
 - **The Charmed Cardinal** (the owner's wife's Etsy shop) has product boxes (`#charmed-cardinal`) on 9 holiday pages. If a product is delisted, remove its box.
-- **Marketing calendar (live since 2026-12-22):** `/marketing-calendar/` sells the 2027 Holiday Marketing Calendar PDF ($12) through a Stripe Payment Link in the Obscure Holiday Calendar Stripe account. After payment, Stripe redirects to an unlisted download page on puzzleotters.com (`web/dl/<random>/` in the private puzzle-otters repo, which holds the PDF), because this repo is public. Never put the PDF or the download page's address here. The PDF's sources are in `~/Documents/holiday-marketing-calendar/`. The homepage footer links the sales page.
+- **Marketing calendar (live since 2026-12-22):** `/marketing-calendar/` sells the 2027 Holiday Marketing Calendar PDF ($19 business, $49 agency license, since 2026-12-25; was $12) through a Stripe Payment Link in the Obscure Holiday Calendar Stripe account. After payment, Stripe redirects to an unlisted download page on puzzleotters.com (`web/dl/<random>/` in the private puzzle-otters repo, which holds the PDF), because this repo is public. Never put the PDF or the download page's address here. The PDF's sources are in `~/Documents/holiday-marketing-calendar/`. The homepage footer links the sales page.
 
 ## Calendar feed, website widget and home page SEO (2026-12-23)
 

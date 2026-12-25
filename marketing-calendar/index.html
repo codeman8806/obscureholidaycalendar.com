@@ -38,13 +38,21 @@
     "description": "189 fun holidays for 2027, hand-picked for small businesses, each with a ready-to-post idea, caption, fun fact and hashtags.",
     "image": "https://www.obscureholidaycalendar.com/assets/marketing-calendar/preview-1.jpg",
     "brand": { "@type": "Brand", "name": "Obscure Holiday Calendar" },
-    "offers": {
+    "offers": [{
       "@type": "Offer",
-      "price": "12.00",
+      "name": "Business license",
+      "price": "19.00",
       "priceCurrency": "USD",
       "availability": "https://schema.org/InStock",
       "url": "https://www.obscureholidaycalendar.com/marketing-calendar/"
-    }
+    }, {
+      "@type": "Offer",
+      "name": "Agency license",
+      "price": "49.00",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.obscureholidaycalendar.com/marketing-calendar/"
+    }]
   }
   </script>
   <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin />
@@ -123,8 +131,9 @@
       <div class="mc-kicker">For small businesses &amp; social media managers</div>
       <h1>2027 Holiday Marketing Calendar</h1>
       <p class="lead">A year of social media post ideas, already planned. 189 fun holidays hand-picked for small businesses, each with a ready-to-post idea, caption, fun fact and hashtags.</p>
-      <a class="mc-buy" href="https://buy.stripe.com/5kQ00igKNalP8Ql9ze0Ny00">Get the calendar &mdash; $12</a>
+      <a class="mc-buy" data-plan="business" href="https://buy.stripe.com/5kQdR8669bpT8QlcLq0Ny01">Get the calendar &mdash; $19</a>
       <div class="mc-meta">Instant PDF download &middot; 65 pages &middot; Print it or use it on screen</div>
+      <div class="mc-meta">Managing social media for several clients? <a class="mc-agency" data-plan="agency" href="https://buy.stripe.com/8x24gy2TXgKd4A56n20Ny02">Agency license &mdash; $49</a></div>
     </section>
 
     <div class="mc-gallery">
@@ -166,7 +175,9 @@
       <dt>What format is it?</dt>
       <dd>A 65-page, letter-size PDF. It works on any computer, tablet or phone, and prints cleanly in color.</dd>
       <dt>Can I share it with my team?</dt>
-      <dd>Yes, anyone at your business can use it. The license covers one business, so please don't resell or redistribute it. Agencies managing several clients can <a href="/contact/">contact us</a>.</dd>
+      <dd>Yes, anyone at your business can use it. The $19 license covers one business, so please don't resell or redistribute it.</dd>
+      <dt>I run social media for several clients. Which do I need?</dt>
+      <dd>The <a class="mc-agency" data-plan="agency" href="https://buy.stripe.com/8x24gy2TXgKd4A56n20Ny02">Agency license ($49)</a> lets your agency or freelance business use the calendar for all of your clients. It's the same PDF; your Stripe receipt is your proof of license.</dd>
       <dt>Where do the holidays come from?</dt>
       <dd>From the same curated database behind the Obscure Holiday Calendar apps and website, with dates checked for 2027.</dd>
       <dt>Something wrong with my download?</dt>
@@ -174,8 +185,8 @@
     </dl>
 
     <div class="mc-cta-bottom">
-      <a class="mc-buy" href="https://buy.stripe.com/5kQ00igKNalP8Ql9ze0Ny00">Get the 2027 calendar &mdash; $12</a>
-      <div class="mc-meta">Secure checkout by Stripe &middot; Instant download</div>
+      <a class="mc-buy" data-plan="business" href="https://buy.stripe.com/5kQdR8669bpT8QlcLq0Ny01">Get the 2027 calendar &mdash; $19</a>
+      <div class="mc-meta">Secure checkout by Stripe &middot; Instant download &middot; <a class="mc-agency" data-plan="agency" href="https://buy.stripe.com/8x24gy2TXgKd4A56n20Ny02">Agency license &mdash; $49</a></div>
     </div>
   </main>
 
@@ -196,12 +207,13 @@
   </footer>
   <script>
     (function () {
-      document.querySelectorAll(".mc-buy").forEach(function (a, i) {
+      document.querySelectorAll(".mc-buy, .mc-agency").forEach(function (a, i) {
         a.addEventListener("click", function () {
+          var agency = a.getAttribute("data-plan") === "agency", price = agency ? 49 : 19;
           if (window.gtag) gtag("event", "begin_checkout", {
-            currency: "USD", value: 12,
-            items: [{ item_id: "marketing-calendar-2027", item_name: "2027 Holiday Marketing Calendar", price: 12 }],
-            button_position: i === 0 ? "top" : "bottom", transport_type: "beacon"
+            currency: "USD", value: price,
+            items: [{ item_id: agency ? "marketing-calendar-2027-agency" : "marketing-calendar-2027", item_name: agency ? "2027 Holiday Marketing Calendar: Agency License" : "2027 Holiday Marketing Calendar", price: price }],
+            plan: agency ? "agency" : "business", button_position: a.closest(".mc-hero") ? "top" : a.closest(".mc-faq") ? "faq" : "bottom", transport_type: "beacon"
           });
         });
       });
