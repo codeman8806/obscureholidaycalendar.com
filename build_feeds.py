@@ -20,6 +20,8 @@ ROOT = pathlib.Path(__file__).resolve().parent
 SITE = "https://www.obscureholidaycalendar.com"
 YEARS_AHEAD = 5
 FIRST_YEAR = 2026  # fixed holidays start here (old enough that nobody sees gaps)
+EXTRAS = ("Play today's Holidle: https://www.obscureholidaycalendar.com/play/?utm_source=calendar" + "\n"
+          "Today's Puzzle Otters puzzles: https://puzzleotters.com/daily?utm_source=calendar")
 
 
 def first_sentence(text, limit=240):
@@ -62,7 +64,7 @@ def event(uid, start, h, rrule=None):
         lines.append(rrule)
     lines += [
         f"SUMMARY:{esc((h.get('emoji') or '').strip() + ' ' + h['name']).strip()}",
-        f"DESCRIPTION:{esc(first_sentence(h.get('description')) + chr(10) + chr(10) + 'Story, fun facts and ways to celebrate: ' + url)}",
+        f"DESCRIPTION:{esc(first_sentence(h.get('description')) + chr(10) + chr(10) + 'Story, fun facts and ways to celebrate: ' + url + chr(10) + chr(10) + EXTRAS)}",
         f"URL:{url}",
         "TRANSP:TRANSPARENT",  # all-day "free" so it never blocks your schedule
         "END:VEVENT",
