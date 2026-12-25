@@ -49,8 +49,8 @@ Mobile apps need no rebuild for a new holiday; they read Firebase directly.
 
 ## Search titles
 
-- Holiday pages use `<Name> (<Month D>): Fun Facts &amp; Ideas` as the title (also og:title and twitter:title). Long names use `<Name> (<Month D>) | Obscure Holiday Calendar`, or just `<Name> (<Month D>)`. Keep it under ~62 characters, with no year, so it never goes stale. Descriptions are one complete sentence with the date, under ~160 characters, never cut off with "...".
-- As of 2026-12-16 only the January pages use this; the other months still have `<Name> — Obscure Holiday Calendar`.
+- Since 2026-12-25 every holiday page carries the coming year: title (also og:title and twitter:title) `<Name> 2027 (<Mon D>): History &amp; Ideas`, or `<Name> 2027 (<Mon D>)` for long names, kept to ~62 characters; description `<Name> 2027 is <Weekday>, <Month D>.` plus the Overview's first sentence (or a stock tail), under ~160 characters, also copied into the Article/WebPage JSON-LD; a `<p class="date-answer">When is <Name> 2027? ...</p>` box under the date pills; and "In 2027 it falls on ..." appended to the FAQ "When is" answer (visible and JSON-LD).
+- **`refresh_holiday_dates.py <year>` writes all of that and nothing else.** Run it every December for the coming year (and after adding a page), then review the diff. It is idempotent. Its `PAGE_DATES`/`PAGE_RULES` cover pages whose date isn't (correctly) in Firebase; drop an entry once Firebase is fixed. Feb 29 holidays point at the next leap year; 100th Day, Teacher Appreciation Week and Running Backs Day have hand-written answers in `special()`.
 
 ## Bot promotion (2026-12-17)
 
