@@ -949,7 +949,7 @@
         "emoji": "🐿️",
         "funFacts": [
           "The tradition has roots in European weather lore, specifically Candlemas Day, where a badger or hedgehog's shadow was observed to predict the weather.",
-          "Punxsutawney Phil, the most famous groundhog, has an official accuracy rate claimed by the Punxsutawney Groundhog Club, although meteorological data suggests it is closer to 30-40%.",
+          "The Punxsutawney Groundhog Club claims Phil is never wrong; NOAA's checks put his forecasts at about 30% accurate over the past decade.",
           "The holiday gained significant popular awareness after the 1993 Bill Murray film \"Groundhog Day,\" which is set around the celebration in Punxsutawney, Pennsylvania."
         ],
         "name": "Groundhog Day",
@@ -2178,7 +2178,7 @@
         "funFacts": [
           "Saint Patrick was not Irish; he was born in Roman Britain in the late 4th century.",
           "The original color associated with St. Patrick was blue, not green, which became popular later.",
-          "The shamrock, a three-leaf clover, was used by St. Patrick to explain the Holy Trinity to the pagan Irish.",
+          "According to legend (first recorded in the 1700s), Patrick used the three-leaf shamrock to explain the Holy Trinity.",
           "In Chicago, it is a tradition to dye the river green for St. Patrick's Day.",
           "Nearly 13 million pints of Guinness are consumed on St. Patrick's Day worldwide."
         ],
@@ -2716,7 +2716,6 @@
         "description": "Observed annually on April 4th, Tell a Lie Day is an informal and lighthearted observance dedicated to playful deception. It encourages individuals to tell harmless fibs, tall tales, or exaggerated stories for amusement, often serving as a humorous extension or alternative to the pranks associated with April Fools' Day. The day's spirit focuses on good-natured humor and the art of storytelling, rather than malicious untruths.",
         "emoji": "🤥",
         "funFacts": [
-          "It is not a globally recognized or official public holiday, but rather an informal observance.",
           "The day is often viewed as a 'second chance' for playful untruths for those who missed April Fools' Day on April 1st.",
           "The intent of Tell a Lie Day is strictly for amusement and lighthearted fun, not to spread harmful misinformation."
         ],
@@ -3865,12 +3864,12 @@
     "05-19": [
       {
         "date": "05-19",
-        "description": "May-Ray Day, observed annually on May 19th, is a whimsical and unofficial observance. It is not a traditional holiday with deep historical roots but rather a modern, playful concept, often interpreted as a day to appreciate the increasing \"rays\" of sunshine and the general cheer of the month of May. Lacking widespread recognition, it appears to have emerged through popular culture as a lighthearted occasion to enjoy the mid-spring season.",
+        "description": "May-Ray Day, May 19, is a lighthearted day for getting outside and enjoying the sunshine of late spring. Its name is a pun on the month of May and rays of sun, and it's an easy excuse for a picnic, a walk or lunch outdoors.",
         "emoji": "☀️",
         "funFacts": [
           "May-Ray Day is an unofficial observance, distinct from major national or religious holidays.",
           "The name is often playfully associated with the 'rays' of sunshine that become more prominent during the month of May.",
-          "There is no single, widely recognized origin story or founder credited with establishing May-Ray Day, suggesting its likely organic emergence in popular culture."
+          "Popular ways to celebrate: a picnic, a walk in the sun, or taking lunch outdoors (with sunscreen)."
         ],
         "name": "May-Ray Day",
         "slug": "may-ray-day"
@@ -4272,9 +4271,8 @@
         "description": "Repeat Day, celebrated annually on June 3rd, is an unofficial, lighthearted holiday encouraging people to embrace repetition in various forms. Participants often repeat words, phrases, actions, or even entire daily routines, often for humorous effect or simply to acknowledge the cyclical nature of life. It's a day for playful echoes, doing things twice, or reflecting on habitual patterns.",
         "emoji": "🔁",
         "funFacts": [
-          "Repeat Day is a novelty holiday and is not a widely recognized public or national holiday.",
           "Common ways to celebrate include repeating words or phrases, performing the same actions multiple times, or even wearing the same clothes again.",
-          "The exact origin of Repeat Day is largely obscure, but it has gained recognition on various 'days of the year' calendars."
+          "Nobody has claimed credit for inventing Repeat Day, but it shows up on fun-holiday calendars every June 3."
         ],
         "name": "Repeat Day",
         "slug": "repeat-day"
@@ -4405,8 +4403,7 @@
         "emoji": "🍸",
         "funFacts": [
           "The idiom \"name your poison\" is a colloquial invitation to choose a drink, most commonly used in a bar setting.",
-          "Despite the word \"poison,\" the day is not exclusively about alcoholic beverages and can refer to choosing any preferred drink, including non-alcoholic options, or even a preferred activity.",
-          "\"Name Your Poison Day\" is an unofficial holiday with no widely recognized historical origin or creator, likely originating as a modern, whimsical observance."
+          "Despite the word \"poison,\" the day is not exclusively about alcoholic beverages and can refer to choosing any preferred drink, including non-alcoholic options, or even a preferred activity."
         ],
         "name": "Name Your Poison Day",
         "slug": "name-your-poison-day"
@@ -4531,12 +4528,12 @@
       },
       {
         "date": "06-13",
-        "description": "\"Random Acts of Light Day\" on June 13th is a conceptual observance that encourages individuals to perform small, unexpected acts of kindness, positivity, or upliftment that metaphorically 'brighten' someone's day. It's about spreading joy, offering help, or sharing a moment of warmth, aiming to create ripples of goodwill and positive energy within communities and among people.",
+        "description": "Random Acts of Light Day, June 13, was started in 2017 by the Leukemia & Lymphoma Society as part of its Light The Night campaign, to bring some light to people touched by blood cancer. It encourages small, unexpected acts of kindness that brighten someone's day, whether that's helping a patient or caregiver, offering a hand, or sharing a moment of warmth.",
         "emoji": "💡",
         "funFacts": [
-          "Despite its evocative name, 'Random Acts of Light Day' on June 13th is not a widely recognized or formally established holiday by international organizations or national governments.",
+          "The Leukemia & Lymphoma Society started the day in 2017 as part of Light The Night, its fundraising walks for blood cancer research.",
           "Its concept aligns closely with the broader 'Random Acts of Kindness' movement, which promotes spontaneous altruism and positive social interactions.",
-          "As a grassroots or conceptual observance, its celebration primarily relies on individual interpretation and voluntary participation, rather than organized events or traditions."
+          "Many people mark it with a kind gesture for someone living with cancer, a survivor, or a caregiver."
         ],
         "name": "Random Acts of Light Day",
         "slug": "random-acts-of-light-day"
@@ -8358,11 +8355,11 @@
       },
       {
         "date": "11-04",
-        "description": "\"Common Sense Day\" on November 4th is not a globally or widely recognized public holiday or an established observance. There are no official proclamations, widespread traditions, or historical records that designate this specific date for a \"Common Sense Day\" in standard calendars of holidays worldwide.",
+        "description": "Common Sense Day, also called Use Your Common Sense Day, is November 4, a day to slow down and think things through before acting. The date is the birthday of humorist Will Rogers, born November 4, 1879, whose plain-spoken wit made him a byword for common sense. It's a good day to trust your practical judgment, question advice that sounds too clever, and maybe reread Thomas Paine's 1776 pamphlet Common Sense.",
         "emoji": "🤔",
         "funFacts": [
           "The concept of \"common sense\" has been a subject of philosophical and psychological inquiry for centuries, exploring its definition and universality.",
-          "While some individual groups or communities might observe a day related to common sense, November 4th is not broadly acknowledged as such.",
+          "November 4 is Will Rogers's birthday: the humorist and actor was born in 1879 in the Cherokee Nation, in what is now Oklahoma.",
           "Thomas Paine's influential pamphlet \"Common Sense,\" published in 1776, played a crucial role in advocating for American independence."
         ],
         "name": "Common Sense Day",
@@ -8384,7 +8381,7 @@
       },
       {
         "date": "11-05",
-        "description": "While \"American Football Day\" on November 5th is not a widely recognized national holiday, American football itself is one of the most popular and culturally significant sports in the United States. It's a game of intense strategy, physicality, and athleticism, played by millions from youth leagues to the professional National Football League (NFL). The sport commands massive viewership, especially during the autumn and winter months, and plays a central role in American social life, school traditions, and entertainment.",
+        "description": "American Football Day, November 5, lands in the middle of the football season and celebrates one of the most popular and culturally significant sports in the United States. It's a game of intense strategy, physicality, and athleticism, played by millions from youth leagues to the professional National Football League (NFL). The sport commands massive viewership, especially during the autumn and winter months, and plays a central role in American social life, school traditions, and entertainment.",
         "emoji": "🏈",
         "funFacts": [
           "Walter Camp, often called the 'Father of American Football,' introduced many rule changes in the late 19th century, including the line of scrimmage and the system of downs.",
