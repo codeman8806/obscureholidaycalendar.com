@@ -46,11 +46,8 @@ PAGE_DATES = {
     "ditch-new-years-resolutions-day": (1, 17),
     "ask-a-stupid-question-day": (9, 28),          # floatingHolidays entry has no dateRule
     "stay-home-because-youre-well-day": (11, 30),  # floatingHolidays entry has no dateRule
-    "world-frog-day": (3, 20),                     # Firebase: 03-22 (wrong)
 }
 PAGE_RULES = {
-    # Firebase: fixed 04-18 (wrong). The real rule is the third Thursday of April.
-    "national-high-five-day": {"type": "nth-weekday-of-month", "month": 4, "ordinal": 3, "weekday": 4},
 }
 # Display-name tweaks for the title/answer (the H1 stays as written).
 TITLE_NAMES = {
@@ -257,6 +254,8 @@ def process(path, slug, dates, floating, year):
         label = f"{MONTHS[d.month - 1]} {d.day}, {year}"
         s = re.sub(r'(<span class="pill" id="floating-date-pill">)(?:[A-Z][a-z]+ \d{1,2}(?:, \d{4})?)(</span>)',
                    lambda m: m.group(1) + label + m.group(2), s, count=1)
+        s = re.sub(r'(<span id="floating-date-fact">)(?:[A-Z][a-z]+ \d{1,2})(</span>)',
+                   lambda m: m.group(1) + f"{MONTHS[d.month - 1]} {d.day}" + m.group(2), s, count=1)
     # empty date pill (a few pages lost theirs to the old slug bug)
     if slug in dates:
         pm, pd = dates[slug]
