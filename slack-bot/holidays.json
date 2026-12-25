@@ -2288,6 +2288,20 @@
         ],
         "name": "National Alien Abduction Day",
         "slug": "national-alien-abduction-day"
+      },
+      {
+        "date": "03-20",
+        "description": "World Frog Day, observed on March 20, is dedicated to raising awareness about the conservation of frogs and their habitats. It highlights the vital role frogs play in our ecosystem as both predators and prey, as well as their sensitivity to environmental changes. Communities and organizations around the globe engage in activities that educate the public about frogs' declining populations and encourage protective measures.",
+        "emoji": "🐸",
+        "funFacts": [
+          "There are more than 7,000 known species of frogs worldwide.",
+          "Frogs can absorb water through their skin, which helps keep them hydrated.",
+          "Some species of frogs can jump over 20 times their body length.",
+          "Frogs are considered bioindicators, as their health reflects the state of their environment.",
+          "Many frog species have been declining due to habitat loss, pollution, and climate change."
+        ],
+        "name": "World Frog Day",
+        "slug": "world-frog-day"
       }
     ],
     "03-21": [
@@ -2334,20 +2348,6 @@
         ],
         "name": "International Goof Off Day",
         "slug": "international-goof-off-day"
-      },
-      {
-        "date": "03-22",
-        "description": "World Frog Day, observed on March 22, is dedicated to raising awareness about the conservation of frogs and their habitats. It highlights the vital role frogs play in our ecosystem as both predators and prey, as well as their sensitivity to environmental changes. Communities and organizations around the globe engage in activities that educate the public about frogs' declining populations and encourage protective measures.",
-        "emoji": "🐸",
-        "funFacts": [
-          "There are over 6,000 known species of frogs worldwide.",
-          "Frogs can absorb water through their skin, which helps keep them hydrated.",
-          "Some species of frogs can jump over 20 times their body length.",
-          "Frogs are considered bioindicators, as their health reflects the state of their environment.",
-          "Many frog species have been declining due to habitat loss, pollution, and climate change."
-        ],
-        "name": "World Frog Day",
-        "slug": "world-frog-day"
       }
     ],
     "03-23": [
@@ -3063,18 +3063,6 @@
       }
     ],
     "04-18": [
-      {
-        "date": "04-18",
-        "description": "National High-Five Day, observed annually on April 18th, is a lighthearted holiday dedicated to celebrating the simple, powerful gesture of the high-five. It encourages people to spread positivity, offer congratulations, show support, and build camaraderie by physically connecting with friends, colleagues, and even strangers through this iconic hand slap, fostering a sense of shared success and good will.",
-        "emoji": "✋",
-        "funFacts": [
-          "The earliest widely recognized high-five is often attributed to Dusty Baker and Glenn Burke of the Los Angeles Dodgers during a baseball game on October 2, 1977.",
-          "The holiday itself originated in 2002 at the University of Virginia, where a group of students decided to dedicate a day to the high-five.",
-          "The high-five is a universal gesture, understood across many cultures as a sign of greeting, celebration, agreement, or success, transcending language barriers."
-        ],
-        "name": "National High-Five Day",
-        "slug": "national-high-five-day"
-      },
       {
         "date": "04-18",
         "description": "National Animal Crackers Day, observed annually on April 18th, celebrates the iconic, animal-shaped cookies that have been a beloved snack for generations. It's a day to appreciate these crunchy, sweet treats, often associated with childhood memories and their distinctive circus-themed packaging, whether enjoyed on their own or with a glass of milk.",
@@ -10118,6 +10106,26 @@
       "originalIndex": 0,
       "slug": "national-doughnut-day",
       "verifiedAt": "2026-07-03"
+    },
+    "national-high-five-day": {
+      "dateRule": {
+        "month": 4,
+        "ordinal": 3,
+        "type": "nth-weekday-of-month",
+        "weekday": 4
+      },
+      "description": "National High-Five Day, observed annually on the third Thursday of April, is a lighthearted holiday dedicated to celebrating the simple, powerful gesture of the high-five. It encourages people to spread positivity, offer congratulations, show support, and build camaraderie by physically connecting with friends, colleagues, and even strangers through this iconic hand slap, fostering a sense of shared success and good will.",
+      "emoji": "✋",
+      "funFacts": [
+        "The earliest widely recognized high-five is often attributed to Dusty Baker and Glenn Burke of the Los Angeles Dodgers during a baseball game on October 2, 1977.",
+        "The holiday itself originated in 2002 at the University of Virginia, where a group of students decided to dedicate a day to the high-five.",
+        "The high-five is a universal gesture, understood across many cultures as a sign of greeting, celebration, agreement, or success, transcending language barriers."
+      ],
+      "name": "National High-Five Day",
+      "originalDate": "04-18",
+      "originalIndex": 0,
+      "slug": "national-high-five-day",
+      "verifiedAt": "2026-12-25"
     },
     "national-hot-dog-day": {
       "dateRule": {

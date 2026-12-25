@@ -1737,19 +1737,19 @@ URL:https://www.obscureholidaycalendar.com/holiday/haiku-poetry-day/?utm_so
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:national-high-five-day-04-18@obscureholidaycalendar.com
+UID:national-animal-crackers-day-04-18@obscureholidaycalendar.com
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20260418
 DTEND;VALUE=DATE:20260419
 RRULE:FREQ=YEARLY
-SUMMARY:✋ National High-Five Day
-DESCRIPTION:National High-Five Day\, observed annually on April 18th\, is a
-  lighthearted holiday dedicated to celebrating the simple\, powerful gestu
- re of the high-five.\n\nStory\, fun facts and ways to celebrate: https://w
- ww.obscureholidaycalendar.com/holiday/national-high-five-day/?utm_source=c
- alendar&utm_medium=ics&utm_campaign=subscribe
-URL:https://www.obscureholidaycalendar.com/holiday/national-high-five-day/?
- utm_source=calendar&utm_medium=ics&utm_campaign=subscribe
+SUMMARY:🦒 National Animal Crackers Day
+DESCRIPTION:National Animal Crackers Day\, observed annually on April 18th\
+ , celebrates the iconic\, animal-shaped cookies that have been a beloved s
+ nack for generations.\n\nStory\, fun facts and ways to celebrate: https://
+ www.obscureholidaycalendar.com/holiday/national-animal-crackers-day/?utm_s
+ ource=calendar&utm_medium=ics&utm_campaign=subscribe
+URL:https://www.obscureholidaycalendar.com/holiday/national-animal-crackers
+ -day/?utm_source=calendar&utm_medium=ics&utm_campaign=subscribe
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -6133,6 +6133,81 @@ DESCRIPTION:National Doughnut Day is celebrated on the first Friday of June
  alendar&utm_medium=ics&utm_campaign=subscribe
 URL:https://www.obscureholidaycalendar.com/holiday/national-doughnut-day/?u
  tm_source=calendar&utm_medium=ics&utm_campaign=subscribe
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:national-high-five-day-2026@obscureholidaycalendar.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+SUMMARY:✋ National High-Five Day
+DESCRIPTION:National High-Five Day\, observed annually on the third Thursda
+ y of April\, is a lighthearted holiday dedicated to celebrating the simple
+ \, powerful gesture of the high-five.\n\nStory\, fun facts and ways to cel
+ ebrate: https://www.obscureholidaycalendar.com/holiday/national-high-five-
+ day/?utm_source=calendar&utm_medium=ics&utm_campaign=subscribe
+URL:https://www.obscureholidaycalendar.com/holiday/national-high-five-day/?
+ utm_source=calendar&utm_medium=ics&utm_campaign=subscribe
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:national-high-five-day-2027@obscureholidaycalendar.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:✋ National High-Five Day
+DESCRIPTION:National High-Five Day\, observed annually on the third Thursda
+ y of April\, is a lighthearted holiday dedicated to celebrating the simple
+ \, powerful gesture of the high-five.\n\nStory\, fun facts and ways to cel
+ ebrate: https://www.obscureholidaycalendar.com/holiday/national-high-five-
+ day/?utm_source=calendar&utm_medium=ics&utm_campaign=subscribe
+URL:https://www.obscureholidaycalendar.com/holiday/national-high-five-day/?
+ utm_source=calendar&utm_medium=ics&utm_campaign=subscribe
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:national-high-five-day-2028@obscureholidaycalendar.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20280420
+DTEND;VALUE=DATE:20280421
+SUMMARY:✋ National High-Five Day
+DESCRIPTION:National High-Five Day\, observed annually on the third Thursda
+ y of April\, is a lighthearted holiday dedicated to celebrating the simple
+ \, powerful gesture of the high-five.\n\nStory\, fun facts and ways to cel
+ ebrate: https://www.obscureholidaycalendar.com/holiday/national-high-five-
+ day/?utm_source=calendar&utm_medium=ics&utm_campaign=subscribe
+URL:https://www.obscureholidaycalendar.com/holiday/national-high-five-day/?
+ utm_source=calendar&utm_medium=ics&utm_campaign=subscribe
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:national-high-five-day-2029@obscureholidaycalendar.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20290419
+DTEND;VALUE=DATE:20290420
+SUMMARY:✋ National High-Five Day
+DESCRIPTION:National High-Five Day\, observed annually on the third Thursda
+ y of April\, is a lighthearted holiday dedicated to celebrating the simple
+ \, powerful gesture of the high-five.\n\nStory\, fun facts and ways to cel
+ ebrate: https://www.obscureholidaycalendar.com/holiday/national-high-five-
+ day/?utm_source=calendar&utm_medium=ics&utm_campaign=subscribe
+URL:https://www.obscureholidaycalendar.com/holiday/national-high-five-day/?
+ utm_source=calendar&utm_medium=ics&utm_campaign=subscribe
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:national-high-five-day-2030@obscureholidaycalendar.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20300418
+DTEND;VALUE=DATE:20300419
+SUMMARY:✋ National High-Five Day
+DESCRIPTION:National High-Five Day\, observed annually on the third Thursda
+ y of April\, is a lighthearted holiday dedicated to celebrating the simple
+ \, powerful gesture of the high-five.\n\nStory\, fun facts and ways to cel
+ ebrate: https://www.obscureholidaycalendar.com/holiday/national-high-five-
+ day/?utm_source=calendar&utm_medium=ics&utm_campaign=subscribe
+URL:https://www.obscureholidaycalendar.com/holiday/national-high-five-day/?
+ utm_source=calendar&utm_medium=ics&utm_campaign=subscribe
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
