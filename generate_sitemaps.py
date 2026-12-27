@@ -252,7 +252,8 @@ def main():
         if not entries:
             continue
 
-        filename = f"sitemap-{CURRENT_YEAR}-{month}.xml"
+        # Year-free names (since 2026-12-27): sitemap-{YEAR}-MM files listed every URL again each January.
+        filename = f"sitemap-{month}.xml"
         filepath = os.path.join(OUTPUT_DIR, filename)
 
         create_sitemap(entries, filepath)
@@ -278,6 +279,10 @@ def main():
     generated_names = {name for name, _ in sitemap_files}
     for fname in sorted(os.listdir(OUTPUT_DIR)):
         if fname in generated_names or not fname.startswith("sitemap-") or not fname.endswith(".xml"):
+            continue
+        # Old per-year monthly files (sitemap-2025-01.xml …) duplicate the year-free ones: remove them.
+        if re.match(r"^sitemap-\d{4}-\d{2}\.xml$", fname):
+            os.remove(os.path.join(OUTPUT_DIR, fname))
             continue
         filepath = os.path.join(OUTPUT_DIR, fname)
         lastmod = datetime.date.fromtimestamp(os.path.getmtime(filepath)).isoformat()
