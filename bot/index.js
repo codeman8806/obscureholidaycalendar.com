@@ -738,10 +738,14 @@ app.get("/admin/stats", (req, res) => {
 });
 
 app.get("/start-trial", async (req, res) => {
-  const guildId = req.query.guild_id;
-  const userId = req.query.user_id;
-  if (!guildId) return res.status(400).send("Missing guild_id");
-  const result = await startTrialAndGetCheckoutUrl(String(guildId), userId ? String(userId) : "");
+  const guildId = String(req.query.guild_id || "");
+  const userId = req.query.user_id ? String(req.query.user_id) : "";
+  const fallback = SUPPORT_URL || "https://www.obscureholidaycalendar.com/discord-bot/";
+  if (!/^\d{17,20}$/.test(guildId) || (userId && !/^\d{17,20}$/.test(userId))) return res.status(400).send("Bad link");
+  const given = Buffer.from(String(req.query.sig || "")), expected = Buffer.from(trialSig(guildId, userId));
+  if (given.length !== expected.length || !crypto.timingSafeEqual(given, expected)) return res.redirect(fallback);
+  if (client.isReady() && !client.guilds.cache.has(guildId)) return res.redirect(fallback);
+  const result = await startTrialAndGetCheckoutUrl(guildId, userId);
   if (!result.ok) {
     return res.redirect(SUPPORT_URL || "https://www.obscureholidaycalendar.com/discord-bot/");
   }
@@ -1780,10 +1784,15 @@ async function getUpgradeUrlForInteraction(interaction) {
   return upgradeUrl;
 }
 
+// Trial links are signed (HMAC keyed off the bot token), so nobody can start or burn a trial for a server they
+// typed in by hand. Links made before 2026-12-27 have no sig and go to the bot page (run /trial again).
+function trialSig(guildId, userId) {
+  return crypto.createHmac("sha256", "trial:" + (TOKEN || "")).update(`${guildId}:${userId || ""}`).digest("hex").slice(0, 32);
+}
 function buildTrialStartUrl(guildId, userId) {
   if (!PUBLIC_BASE_URL) return null;
   const base = PUBLIC_BASE_URL.replace(/\/+$/, "");
-  return `${base}/start-trial?guild_id=${guildId}&user_id=${userId || ""}`;
+  return `${base}/start-trial?guild_id=${guildId}&user_id=${userId || ""}&sig=${trialSig(guildId, userId)}`;
 }
 
 function startTrialForConfig(config, guildId, userId) {
