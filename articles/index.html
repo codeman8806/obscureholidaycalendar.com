@@ -27,7 +27,9 @@
       gtag('config', 'G-JTLDP7FMGV');
     }
   </script>
-  <link rel="stylesheet" href="/styles.css?v=20261227">
+  <link rel="stylesheet" href="/styles.css?v=20261228">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link id="ohc-fonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&amp;display=swap" media="print" onload="this.media='all'" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -77,7 +79,8 @@
         <span class="brand-tagline">Daily fun, weird, and wonderful observances</span>
       </div>
     </a>
-        <nav class="nav-links">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-bars" aria-hidden="true"></span>Menu</button>
+    <nav class="nav-links" id="site-nav">
       <a href="/holiday/">Holidays</a>
       <a href="/articles/">Articles</a>
       <a href="/play/">Holidle</a>
@@ -88,6 +91,7 @@
       <a href="/about/">About</a>
       <a href="/contact/">Contact</a>
     </nav>
+    <script>(function(h){var b=h.querySelector(".nav-toggle");if(!b)return;h.classList.add("nav-ready");b.addEventListener("click",function(){var o=h.classList.toggle("nav-open");b.setAttribute("aria-expanded",o?"true":"false");});})(document.currentScript.parentNode);</script>
   </header>
 
   <main class="content-page">

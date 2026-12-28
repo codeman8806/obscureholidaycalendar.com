@@ -14,7 +14,9 @@
   <link rel="icon" href="/favicon.ico" type="image/x-icon" />
   <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <link rel="stylesheet" href="/styles.css?v=20261227">
+    <link rel="stylesheet" href="/styles.css?v=20261228">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link id="ohc-fonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&amp;display=swap" media="print" onload="this.media='all'" />
   <script>try{var tq=location.search.match(/[?&]tester=([01])/);if(tq){localStorage.setItem('tester',tq[1]);alert(tq[1]==='1'?'Tester mode on: this browser will not be counted in analytics.':'Tester mode off: this browser is counted again.')}if(localStorage.getItem('tester')==='1'){window['ga-disable-G-J015CDHG00']=true;window['ga-disable-G-JTLDP7FMGV']=true;window['ga-disable-G-2MCCWVDBV3']=true}}catch(e){}</script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-JTLDP7FMGV"></script>
   <script>
@@ -65,7 +67,8 @@
         <span class="brand-tagline">Daily fun, weird, and wonderful observances</span>
       </div>
     </a>
-        <nav class="nav-links">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-bars" aria-hidden="true"></span>Menu</button>
+    <nav class="nav-links" id="site-nav">
       <a href="/holiday/">Holidays</a>
       <a href="/articles/">Articles</a>
       <a href="/play/">Holidle</a>
@@ -76,6 +79,7 @@
       <a href="/about/">About</a>
       <a href="/contact/">Contact</a>
     </nav>
+    <script>(function(h){var b=h.querySelector(".nav-toggle");if(!b)return;h.classList.add("nav-ready");b.addEventListener("click",function(){var o=h.classList.toggle("nav-open");b.setAttribute("aria-expanded",o?"true":"false");});})(document.currentScript.parentNode);</script>
   </header>
 
   <main class="content-page">
@@ -141,7 +145,7 @@
     <script>document.currentScript.parentNode.addEventListener("click",function(e){var a=e.target.closest("a[data-po-promo]");if(a&&window.gtag)gtag("event","po_promo_click",{target:a.getAttribute("data-po-promo"),placement:"library",transport_type:"beacon"});});</script>
   </aside>
 
-  <aside class="cal-strip" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:14px 0;padding:10px 14px;border:1px solid #ddd6fe;border-radius:12px;background:#f5f3ff;color:#1e293b;line-height:1.45"><span aria-hidden="true" style="font-size:1.4rem">📅</span><span style="flex:1 1 220px">Get one of these weird holidays in your calendar every day: free for Google, Apple and Outlook.</span><a href="/calendar/?utm_source=site&amp;utm_medium=library&amp;utm_campaign=cal_strip" style="font-weight:800;color:#5b21b6;white-space:nowrap" onclick="window.gtag&amp;&amp;gtag('event','calendar_cta_click',{placement:'library',transport_type:'beacon'})">Add to my calendar →</a></aside>
+  <aside class="cal-strip"><span aria-hidden="true">📅</span><span>Get one of these weird holidays in your calendar every day: free for Google, Apple and Outlook.</span><a href="/calendar/?utm_source=site&amp;utm_medium=library&amp;utm_campaign=cal_strip" onclick="window.gtag&amp;&amp;gtag('event','calendar_cta_click',{placement:'library',transport_type:'beacon'})">Add to my calendar →</a></aside>
   <aside class="holidle-promo" aria-label="Holidle, the daily holiday guessing game" data-holidle-teaser="calendar_page">
     <span class="holidle-promo-emoji" aria-hidden="true">🎯</span>
     <div class="holidle-promo-text">

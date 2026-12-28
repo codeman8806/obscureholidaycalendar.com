@@ -75,7 +75,9 @@
       })(0);
     })();
   </script>
-  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/styles.css?v=20261228" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link id="ohc-fonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&amp;display=swap" media="print" onload="this.media='all'" />
   <style>
     .not-found-wrap {
       max-width: 640px;
@@ -88,7 +90,7 @@
       font-weight: 900;
       letter-spacing: -0.04em;
       line-height: 1;
-      background: linear-gradient(135deg, #6d28d9, #f25d94);
+      background: linear-gradient(135deg, var(--acc-mid), var(--acc-deep));
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
@@ -97,10 +99,10 @@
     .not-found-wrap h1 {
       font-size: clamp(1.6rem, 3vw, 2.2rem);
       margin: 0 0 12px;
-      color: #0f172a;
+      color: var(--ink);
     }
     .not-found-wrap p {
-      color: #475569;
+      color: var(--ink-2);
       font-size: 1.05rem;
       margin: 0 0 28px;
       line-height: 1.6;
@@ -119,20 +121,20 @@
       font-size: 1rem;
     }
     .not-found-actions .btn-primary {
-      background: #6d28d9;
-      color: #fff;
-      box-shadow: 0 10px 24px rgba(109,40,217,0.25);
+      background: var(--acc-btn);
+      color: var(--acc-on);
+      box-shadow: 0 10px 24px var(--card-shadow);
     }
     .not-found-actions .btn-secondary {
-      border: 1px solid #ddd6fe;
-      color: #0f172a;
-      background: #fff;
+      border: 1px solid var(--line);
+      color: var(--ink);
+      background: var(--chip);
     }
     .not-found-links {
       margin-top: 40px;
       text-align: left;
-      background: #fff;
-      border: 1px solid #ede9fe;
+      background: var(--card);
+      border: 1px solid var(--line);
       border-radius: 16px;
       padding: 20px;
     }
@@ -141,7 +143,7 @@
       font-size: 1rem;
       text-transform: uppercase;
       letter-spacing: 0.08em;
-      color: #6d28d9;
+      color: var(--acc-label);
     }
     .not-found-links ul {
       list-style: none;
@@ -151,7 +153,7 @@
       gap: 8px;
     }
     .not-found-links a {
-      color: #1f2937;
+      color: var(--ink);
       font-weight: 600;
       text-decoration: none;
     }
@@ -192,7 +194,8 @@
         <span class="brand-tagline">Daily fun, weird, and wonderful observances</span>
       </div>
     </a>
-    <nav class="nav-links">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-bars" aria-hidden="true"></span>Menu</button>
+    <nav class="nav-links" id="site-nav">
       <a href="/holiday/">Holidays</a>
       <a href="/articles/">Articles</a>
       <a href="/play/">Holidle</a>
@@ -202,6 +205,7 @@
       <a href="/about/">About</a>
       <a href="/contact/">Contact</a>
     </nav>
+    <script>(function(h){var b=h.querySelector(".nav-toggle");if(!b)return;h.classList.add("nav-ready");b.addEventListener("click",function(){var o=h.classList.toggle("nav-open");b.setAttribute("aria-expanded",o?"true":"false");});})(document.currentScript.parentNode);</script>
   </header>
 
   <main class="page-wrap">

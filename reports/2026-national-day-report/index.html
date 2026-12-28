@@ -19,54 +19,56 @@
   <meta name="twitter:description" content="A fully re-audited data analysis of 743 observances: honest category breakdown, food trends, emoji patterns, and a full changelog of corrections since the February edition." />
   <meta name="twitter:image" content="https://www.obscureholidaycalendar.com/assets/images/reports/2026-national-day-report/category-breakdown.svg?v=20260716" />
 
-  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/styles.css?v=20261228" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link id="ohc-fonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&amp;display=swap" media="print" onload="this.media='all'" />
   <style>
     .report-wrap { max-width: 980px; margin: 0 auto; padding: 24px 18px 64px; }
     .report-wrap h1 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 10px; }
     .report-wrap h2 { margin-top: 42px; margin-bottom: 12px; }
     .report-wrap h3 { margin-top: 24px; margin-bottom: 8px; }
-    .report-wrap p, .report-wrap li { line-height: 1.7; color: #132238; }
-    .report-meta { color: #475569; font-size: 0.95rem; margin-bottom: 20px; }
-    .exec-summary { background: #f8fafc; border: 1px solid #d9e2ec; border-radius: 10px; padding: 16px; margin-bottom: 18px; }
-    .exec-summary p.label { margin: 0 0 6px; font-weight: 700; color: #0f172a; }
-    .callout-quote { margin: 16px 0; padding: 12px 14px; border-left: 4px solid #0ea5e9; background: #f8fbff; color: #0f172a; font-size: 1.05rem; }
+    .report-wrap p, .report-wrap li { line-height: 1.7; color: var(--ink); }
+    .report-meta { color: var(--ink-2); font-size: 0.95rem; margin-bottom: 20px; }
+    .exec-summary { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; margin-bottom: 18px; }
+    .exec-summary p.label { margin: 0 0 6px; font-weight: 700; color: var(--ink); }
+    .callout-quote { margin: 16px 0; padding: 12px 14px; border-left: 4px solid #0ea5e9; background: var(--chip); color: var(--ink); font-size: 1.05rem; }
     .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin: 18px 0 26px; }
-    .kpi-card { border: 1px solid #d9e2ec; border-radius: 12px; padding: 12px; background: #f8fbff; }
-    .kpi-label { font-size: 0.8rem; color: #475569; text-transform: uppercase; letter-spacing: 0.05em; }
-    .kpi-value { font-size: 1.45rem; font-weight: 800; color: #0b3a67; }
+    .kpi-card { border: 1px solid var(--line); border-radius: 12px; padding: 12px; background: var(--chip); }
+    .kpi-label { font-size: 0.8rem; color: var(--ink-2); text-transform: uppercase; letter-spacing: 0.05em; }
+    .kpi-value { font-size: 1.45rem; font-weight: 800; color: var(--ink); }
     figure { margin: 22px 0; }
-    figure img { width: 100%; height: auto; border: 1px solid #d9e2ec; border-radius: 10px; background: #fff; }
-    figcaption { font-size: 0.9rem; color: #475569; margin-top: 8px; }
+    figure img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--card); }
+    figcaption { font-size: 0.9rem; color: var(--ink-2); margin-top: 8px; }
     .ad-section { margin: 24px 0; padding: 8px 0; }
     .table-scroll { overflow-x: auto; }
     table { border-collapse: collapse; width: 100%; min-width: 460px; }
-    th, td { border-bottom: 1px solid #e2e8f0; padding: 8px 10px; text-align: left; }
-    th { background: #f1f5f9; }
-    .method-note { background: #f8fafc; border: 1px solid #d9e2ec; border-radius: 10px; padding: 12px; }
-    .fixbox { background: #fff8ee; border: 1px solid #f3d9a8; border-radius: 10px; padding: 14px; margin: 16px 0; }
-    .fixbox h3 { margin-top: 0; color: #7a4a00; }
-    .changelog-item { display: flex; gap: 12px; align-items: baseline; padding: 8px 0; border-bottom: 1px solid #eef2f7; flex-wrap: wrap; }
+    th, td { border-bottom: 1px solid var(--line); padding: 8px 10px; text-align: left; }
+    th { background: var(--chip); }
+    .method-note { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
+    .fixbox { background: var(--chip); border: 1px solid var(--line); border-radius: 10px; padding: 14px; margin: 16px 0; }
+    .fixbox h3 { margin-top: 0; color: var(--ink); }
+    .changelog-item { display: flex; gap: 12px; align-items: baseline; padding: 8px 0; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
     .changelog-item:last-child { border-bottom: none; }
-    .changelog-date { font-weight: 700; color: #0b3a67; min-width: 60px; }
-    .changelog-old { color: #94a3b8; text-decoration: line-through; }
-    .changelog-arrow { color: #94a3b8; }
-    .changelog-new { font-weight: 700; color: #0f172a; }
+    .changelog-date { font-weight: 700; color: var(--ink); min-width: 60px; }
+    .changelog-old { color: var(--ink-2); text-decoration: line-through; }
+    .changelog-arrow { color: var(--ink-2); }
+    .changelog-new { font-weight: 700; color: var(--ink); }
     .press-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin: 16px 0; }
-    .press-card { background: #fff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 12px; }
-    .press-card strong { display: block; font-size: 1.6rem; color: #0b3a67; }
-    .press-card span { color: #475569; font-size: 0.9rem; }
+    .press-card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
+    .press-card strong { display: block; font-size: 1.6rem; color: var(--ink); }
+    .press-card span { color: var(--ink-2); font-size: 0.9rem; }
     .copy-btn { margin-top: 8px; padding: 8px 12px; border-radius: 999px; background: #1c96f3; color: #fff; font-weight: 800; border: 0; cursor: pointer; font-size: 0.85rem; }
     .copy-btn:hover { background: #1580d1; }
     .download-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 16px 0; }
-    .download-card { background: #fff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 14px; text-align: center; }
+    .download-card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px; text-align: center; }
     .download-card a { display: inline-block; margin-top: 8px; padding: 8px 16px; border-radius: 999px; background: #2c005f; color: #fff; font-weight: 800; text-decoration: none; font-size: 0.9rem; }
     .download-card a:hover { background: #43007f; }
     .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 16px 0; }
     .card-thumb { text-align: center; }
-    .card-thumb a { display: block; border-radius: 12px; overflow: hidden; border: 1px solid #e5e7eb; box-shadow: 0 4px 10px rgba(15,23,42,0.12); }
+    .card-thumb a { display: block; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 4px 10px var(--card-shadow); }
     .card-thumb img { width: 100%; height: auto; display: block; border-radius: 0; border: none; transition: transform 160ms ease; }
     .card-thumb a:hover img { transform: scale(1.03); }
-    .card-thumb span { display: block; margin-top: 8px; font-size: 0.85rem; font-weight: 700; color: #334155; }
+    .card-thumb span { display: block; margin-top: 8px; font-size: 0.85rem; font-weight: 700; color: var(--ink-2); }
   </style>
 
   <script type="application/ld+json">
@@ -140,7 +142,8 @@
         <span class="brand-tagline">Daily fun, weird, and wonderful observances</span>
       </div>
     </a>
-    <nav class="nav-links">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-bars" aria-hidden="true"></span>Menu</button>
+    <nav class="nav-links" id="site-nav">
       <a href="/holiday/">Holidays</a>
       <a href="/articles/">Articles</a>
       <a href="/marketing-calendar/">2027 Marketing Calendar</a>
@@ -149,6 +152,7 @@
       <a href="/holidays/animals-nature/">Animals &amp; Nature Hub</a>
       <a href="/holidays/seasonal-holidays/">Seasonal Hub</a>
     </nav>
+    <script>(function(h){var b=h.querySelector(".nav-toggle");if(!b)return;h.classList.add("nav-ready");b.addEventListener("click",function(){var o=h.classList.toggle("nav-open");b.setAttribute("aria-expanded",o?"true":"false");});})(document.currentScript.parentNode);</script>
   </header>
 
   <main class="report-wrap">
@@ -165,18 +169,18 @@
       <p>We rebuilt the categorization from the ground up with a wider, more specific keyword model and an honestly-labeled catch-all bucket (see <a href="#methodology">Methodology</a>). The numbers below are not a light refresh of the old ones — several headline claims have changed because the old ones were wrong, not just stale.</p>
     </section>
 
-    <section class="exec-summary" aria-label="Cite this report" style="border-left: 4px solid #2c005f;">
+    <section class="exec-summary" aria-label="Cite this report" style="border-left: 4px solid var(--acc-label);">
       <h2 style="margin-top: 0;">Cite this report</h2>
       <p class="report-meta" style="margin: 0 0 10px;">Use the formats below. Each includes the canonical URL for verification.</p>
       <div class="cite-grid" style="display: grid; gap: 10px;">
-        <div class="cite-item" style="background: #fff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 10px;">
+        <div class="cite-item" style="background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px;">
           <div style="font-weight: 700; margin-bottom: 6px;">APA-style</div>
           <pre id="cite-apa" style="margin: 0; white-space: pre-wrap; word-break: break-word; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;">
 Obscure Holiday Calendar. (2026, July 16). 2026 National Day Report: 743 observances, fully re-audited. https://www.obscureholidaycalendar.com/reports/2026-national-day-report/
           </pre>
           <button type="button" class="copy-btn" data-copy-target="cite-apa">📋 Copy APA citation</button>
         </div>
-        <div class="cite-item" style="background: #fff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 10px;">
+        <div class="cite-item" style="background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px;">
           <div style="font-weight: 700; margin-bottom: 6px;">Short (1‑line)</div>
           <pre id="cite-short" style="margin: 0; white-space: pre-wrap; word-break: break-word; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;">
 Obscure Holiday Calendar — 2026 National Day Report. https://www.obscureholidaycalendar.com/reports/2026-national-day-report/
@@ -400,12 +404,12 @@ Obscure Holiday Calendar — 2026 National Day Report. https://www.obscureholida
       <div class="download-grid">
         <div class="download-card">
           <div style="font-weight:700;">CSV (all 743 rows)</div>
-          <div style="color:#475569; font-size:0.85rem;">date, name, category, emoji, floating</div>
+          <div style="color:var(--ink-2); font-size:0.85rem;">date, name, category, emoji, floating</div>
           <a href="/reports/2026_national_day_report_rows.csv" download>Download CSV</a>
         </div>
         <div class="download-card">
           <div style="font-weight:700;">JSON (full computed stats)</div>
-          <div style="color:#475569; font-size:0.85rem;">category table, food subtypes, emoji, naming</div>
+          <div style="color:var(--ink-2); font-size:0.85rem;">category table, food subtypes, emoji, naming</div>
           <a href="/reports/2026_national_day_report_data.json" download>Download JSON</a>
         </div>
       </div>

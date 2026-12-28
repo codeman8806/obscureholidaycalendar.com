@@ -137,36 +137,18 @@
 }
   </script>
 
-  <link rel="stylesheet" href="/styles.css?v=20261227">
+  <link rel="stylesheet" href="/styles.css?v=20261228">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link id="ohc-fonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&amp;display=swap" media="print" onload="this.media='all'" />
   <style>
+    /* Home page tokens map onto the paper theme in styles.css (light + dark). */
     :root {
-      --home-bg: #f4edff;
-      --home-ink: #0f172a;
-      --home-muted: #475569;
-      --home-accent: #6d28d9;
-      --home-accent-2: #a855f7;
-      --home-panel: #ffffff;
-      --home-line: #ddd6fe;
-      --home-soft: #ede9fe;
-    }
-    body.page.home {
-      background: linear-gradient(180deg, #efe6ff 0%, #f7f0ff 45%, #ffffff 100%);
-      color: var(--home-ink);
-    }
-    .page.home .site-header {
-      padding-top: 24px;
-    }
-    .page.home .brand-tagline {
-      color: var(--home-muted);
-    }
-    .page.home .brand-name {
-      color: #2c005f;
-    }
-    .page.home .nav-links a {
-      color: var(--home-ink);
-    }
-    .page.home .nav-links a:hover {
-      color: #1e293b;
+      --home-ink: var(--ink);
+      --home-muted: var(--ink-2);
+      --home-accent: var(--acc-label);
+      --home-panel: var(--card);
+      --home-line: var(--line);
+      --home-soft: var(--chip);
     }
     .page.home .page-wrap {
       max-width: 1100px;
@@ -183,7 +165,7 @@
       align-items: center;
       padding: 26px;
       border-radius: 28px;
-      background: linear-gradient(120deg, rgba(109, 40, 217, 0.12), rgba(168, 85, 247, 0.08));
+      background: transparent;
     }
     .hero-kicker {
       font-weight: 700;
@@ -221,14 +203,14 @@
       border: 1px solid transparent;
     }
     .hero-actions .btn.primary {
-      background: var(--home-accent);
-      color: #fff;
-      box-shadow: 0 12px 24px rgba(109, 40, 217, 0.25);
+      background: var(--acc-btn);
+      color: var(--acc-on);
+      box-shadow: 0 8px 20px var(--card-shadow);
     }
     .hero-actions .btn.secondary {
       border-color: var(--home-line);
       color: var(--home-ink);
-      background: #fff;
+      background: var(--chip);
     }
     .hero-actions .btn.is-disabled {
       opacity: 0.55;
@@ -265,18 +247,18 @@
     }
     .hero-card {
       background: var(--home-panel);
-      border: 1px solid var(--home-line);
-      border-radius: 18px;
-      padding: 20px;
-      box-shadow: 0 16px 34px rgba(15, 23, 42, 0.08);
-      display: grid;
-      gap: 10px;
+      border-radius: 28px;
+      box-shadow: 0 14px 34px var(--card-shadow);
+      overflow: visible;
     }
+    .hero-card .cal-band { min-height: 140px; }
+    .hero-card-body { display: grid; gap: 8px; padding: 30px 22px 22px; }
+    .hero-card-body .card-label { color: var(--acc-label); letter-spacing: 1.8px; font-size: 11px; }
     .today-emoji {
       font-size: 1.5rem;
       padding: 6px 10px;
       border-radius: 12px;
-      background: #f1f5f9;
+      background: var(--chip);
       border: 1px solid var(--home-line);
       white-space: nowrap;
       width: fit-content;
@@ -289,6 +271,7 @@
       font-weight: 700;
     }
     #name {
+      font-family: var(--serif);
       font-weight: 800;
       font-size: 1.4rem;
       margin: 0;
@@ -304,15 +287,15 @@
       justify-content: center;
       padding: 10px 16px;
       border-radius: 999px;
-      background: #0f172a;
-      color: #fff;
+      background: var(--acc-btn);
+      color: var(--acc-on);
       font-weight: 700;
       text-decoration: none;
       width: fit-content;
     }
     .download-panel {
-      background: linear-gradient(120deg, #6d28d9, #a855f7);
-      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: linear-gradient(rgba(0,0,0,.14), rgba(0,0,0,.14)), linear-gradient(135deg, var(--acc-mid) 0%, var(--acc-mid) 35%, var(--acc-deep) 100%);
+      border: 0;
       border-radius: 18px;
       padding: 22px;
       text-align: center;
@@ -421,7 +404,7 @@
     .ev-cta { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; background: var(--home-soft); border: 1px solid var(--home-line); border-radius: 16px; padding: 14px 18px; }
     .ev-cta > span { font-size: 1.8rem; }
     .ev-cta div { flex: 1 1 220px; color: var(--home-ink); line-height: 1.5; }
-    .ev-cta a { background: var(--home-accent); color: #fff; font-weight: 800; padding: 10px 18px; border-radius: 999px; text-decoration: none; white-space: nowrap; }
+    .ev-cta a { background: var(--acc-btn); color: var(--acc-on); font-weight: 800; padding: 10px 18px; border-radius: 999px; text-decoration: none; white-space: nowrap; }
     .home-faq dl { margin: 0; background: var(--home-panel); border: 1px solid var(--home-line); border-radius: 16px; padding: 4px 18px 14px; }
     .home-faq dt { font-weight: 800; margin-top: 12px; }
     .home-faq dd { margin: 4px 0 0; color: var(--home-muted); line-height: 1.6; }
@@ -556,7 +539,7 @@
       border: 1px solid var(--home-line);
       border-radius: 14px;
       padding: 14px;
-      background: #fff;
+      background: var(--card);
     }
     .quick-card h3 {
       margin: 0 0 8px;
@@ -589,8 +572,8 @@
       height: auto;
       padding: 10px 14px;
       margin: 8px 12px;
-      background: #ffffff;
-      color: #000;
+      background: var(--card);
+      color: var(--ink);
       border-radius: 10px;
       z-index: 1000;
       box-shadow: 0 8px 18px rgba(0,0,0,0.12);
@@ -629,7 +612,8 @@
         <span class="brand-tagline">Daily fun, weird, and wonderful observances</span>
       </div>
     </a>
-        <nav class="nav-links">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-bars" aria-hidden="true"></span>Menu</button>
+    <nav class="nav-links" id="site-nav">
       <a href="/holiday/">Holidays</a>
       <a href="/articles/">Articles</a>
       <a href="/play/">Holidle</a>
@@ -640,6 +624,7 @@
       <a href="/about/">About</a>
       <a href="/contact/">Contact</a>
     </nav>
+    <script>(function(h){var b=h.querySelector(".nav-toggle");if(!b)return;h.classList.add("nav-ready");b.addEventListener("click",function(){var o=h.classList.toggle("nav-open");b.setAttribute("aria-expanded",o?"true":"false");});})(document.currentScript.parentNode);</script>
   </header>
 
   
@@ -658,12 +643,27 @@
           </div>
         </div>
         <div class="hero-right">
-          <div class="hero-card float-subtle">
-            <span class="card-label">Today’s holiday</span>
-            <div id="emoji" class="today-emoji"></div>
-            <p id="name">Explore today’s featured holiday</p>
-            <div id="date"></div>
-            <a id="learn-more" href="/holiday/">View the holiday page</a>
+          <div class="hero-card">
+            <div class="cal-band" id="home-band"><span class="cal-hole"></span><span class="cal-hole"></span><p class="cal-top" id="home-band-top" aria-hidden="true">&nbsp;</p><p class="cal-day" id="home-band-day" aria-hidden="true">&nbsp;</p><span class="cal-medal" id="emoji" aria-hidden="true"></span></div>
+            <div class="cal-tear" aria-hidden="true"></div>
+            <div class="hero-card-body">
+              <span class="card-label">Today’s holiday</span>
+              <p id="name">Explore today’s featured holiday</p>
+              <div id="date"></div>
+              <a id="learn-more" href="/holiday/">View the holiday page</a>
+            </div>
+            <script>
+              // The app's calendar page header for today: weekday · month, day number, and the day's palette
+              // (same 14 palettes and day index as the app's HolidayBackground.kt; holiday_card.py on holiday pages).
+              (function () {
+                var P = [["#d9435a","#5b1e5f","242,153,74"],["#1f4fb8","#13235e","47,128,237"],["#a8236a","#4a1240","232,72,123"],["#3949ab","#1a1f5e","92,107,192"],["#2e7d6e","#173f3f","38,166,154"],["#6a3ab8","#2b1a5e","155,81,224"],["#b83220","#4d1414","235,94,40"],["#13798f","#0d3b54","23,162,184"],["#c0661f","#5a2a12","224,165,38"],["#3e8e41","#1b4d2e","124,179,66"],["#e04e6a","#5a1e4b","255,122,89"],["#8e3b83","#3d1a4a","194,80,143"],["#3c6fc4","#232f73","79,163,224"],["#1c7259","#0f3d3a","52,162,107"]];
+                var d = new Date(), band = document.getElementById("home-band");
+                var n = Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5), p = P[((n % 14) + 14) % 14];
+                band.style.setProperty("--acc-mid", p[0]); band.style.setProperty("--acc-deep", p[1]); band.style.setProperty("--acc-wash", p[2]);
+                document.getElementById("home-band-top").textContent = d.toLocaleDateString("en-US", { weekday: "long" }) + " · " + d.toLocaleDateString("en-US", { month: "long" });
+                document.getElementById("home-band-day").textContent = d.getDate();
+              })();
+            </script>
           </div>
         </div>
       </section>
@@ -1114,10 +1114,10 @@
           items.forEach(function(it){
             if(!it || !it.name || !it.url) return;
             var li = document.createElement('li');
-            li.style.border = '1px solid #ddd6fe';
+            li.style.border = '1px solid var(--line)';
             li.style.borderRadius = '12px';
             li.style.padding = '8px 12px';
-            li.style.background = '#fff';
+            li.style.background = 'var(--card)';
             var a = document.createElement('a');
             a.href = it.url; a.target = '_blank'; a.rel = 'nofollow noopener'; a.textContent = it.name; a.style.fontWeight='700';
             li.appendChild(a); ul.appendChild(li);

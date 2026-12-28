@@ -153,29 +153,31 @@
       ]
     }
   </script>
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/styles.css?v=20261228">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link id="ohc-fonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&amp;display=swap" media="print" onload="this.media='all'" />
   <style>
     :root {
-      --discord-bg: #f5efff;
-      --discord-ink: #0f172a;
-      --discord-muted: #475569;
-      --discord-accent: #5865f2;
-      --discord-accent-2: #7c3aed;
-      --discord-panel: #ffffff;
-      --discord-line: #ddd6fe;
+      --discord-bg: var(--paper);
+      --discord-ink: var(--ink);
+      --discord-muted: var(--ink-2);
+      --discord-accent: var(--acc-label);
+      --discord-accent-2: var(--acc-label);
+      --discord-panel: var(--card);
+      --discord-line: var(--line);
     }
     body.page.discord {
-      background: linear-gradient(180deg, #efe6ff 0%, #f7f0ff 45%, #ffffff 100%);
+      background: transparent;
       color: var(--discord-ink);
     }
     .page.discord .nav-links a {
-      color: #1f2937;
+      color: var(--ink);
     }
     .page.discord .nav-links a:hover {
-      color: #111827;
+      color: var(--ink);
     }
     .page.discord .brand-name {
-      color: #2c005f;
+      color: var(--ink);
     }
     .page.discord .brand-tagline {
       color: var(--discord-muted);
@@ -225,7 +227,7 @@
       border-radius: 999px;
       border: 1px solid rgba(88, 101, 242, 0.2);
       background: rgba(88, 101, 242, 0.08);
-      color: #1f2a6b;
+      color: var(--ink);
       font-weight: 600;
       font-size: 0.95rem;
       margin: 6px 0 14px;
@@ -261,13 +263,13 @@
       border: 1px solid transparent;
     }
     .discord-cta .btn.primary {
-      background: var(--discord-accent);
+      background: var(--discord, #4752c4);
       color: #fff;
       box-shadow: 0 12px 24px rgba(88, 101, 242, 0.25);
     }
     .discord-cta .btn.secondary {
       border-color: var(--discord-line);
-      background: #fff;
+      background: var(--card);
       color: var(--discord-ink);
     }
     .discord-panel {
@@ -275,7 +277,7 @@
       border: 1px solid var(--discord-line);
       border-radius: 18px;
       padding: 18px;
-      box-shadow: 0 14px 30px rgba(15, 23, 42, 0.08);
+      box-shadow: 0 14px 30px var(--card-shadow);
       display: grid;
       gap: 12px;
     }
@@ -295,7 +297,7 @@
     }
     .command-pills .pill {
       border: 1px solid var(--discord-line);
-      background: #fff;
+      background: var(--card);
       font-weight: 600;
     }
     .feature-grid {
@@ -307,8 +309,8 @@
       border: 1px solid var(--discord-line);
       border-radius: 14px;
       padding: 16px;
-      background: #fff;
-      box-shadow: 0 10px 20px rgba(12, 18, 52, 0.08);
+      background: var(--card);
+      box-shadow: 0 10px 20px var(--card-shadow);
     }
     .feature-card strong {
       display: block;
@@ -320,17 +322,17 @@
       gap: 16px;
     }
     .step-card {
-      background: #fff;
+      background: var(--card);
       border: 1px solid var(--discord-line);
       border-radius: 14px;
       padding: 16px;
-      box-shadow: 0 10px 20px rgba(12, 18, 52, 0.08);
+      box-shadow: 0 10px 20px var(--card-shadow);
     }
     .step-number {
       width: 34px;
       height: 34px;
       border-radius: 999px;
-      background: #ede9fe;
+      background: var(--chip);
       color: var(--discord-accent);
       display: inline-flex;
       align-items: center;
@@ -348,7 +350,7 @@
       border-radius: 14px;
       border: 1px solid var(--discord-line);
       box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
-      background: #fff;
+      background: var(--card);
     }
     .discord-faq {
       display: grid;
@@ -420,7 +422,8 @@
         <span class="brand-tagline">Daily fun, weird, and wonderful observances</span>
       </div>
     </a>
-        <nav class="nav-links">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-bars" aria-hidden="true"></span>Menu</button>
+    <nav class="nav-links" id="site-nav">
       <a href="/holiday/">Holidays</a>
       <a href="/articles/">Articles</a>
       <a href="/play/">Holidle</a>
@@ -431,6 +434,7 @@
       <a href="/about/">About</a>
       <a href="/contact/">Contact</a>
     </nav>
+    <script>(function(h){var b=h.querySelector(".nav-toggle");if(!b)return;h.classList.add("nav-ready");b.addEventListener("click",function(){var o=h.classList.toggle("nav-open");b.setAttribute("aria-expanded",o?"true":"false");});})(document.currentScript.parentNode);</script>
   </header>
 
   <main class="discord-wrap">

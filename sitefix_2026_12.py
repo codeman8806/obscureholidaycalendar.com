@@ -16,7 +16,7 @@ import datetime
 import glob
 import re
 
-CSS_VERSION = '20261227'
+CSS_VERSION = '20261228'  # keep in step with reskin_2026_12.py (rerunning this must not roll the version back)
 MC_LINK = '<a href="/marketing-calendar/">2027 Marketing Calendar</a>'
 IG_FOOTER = '<a href="https://instagram.com/obscureholidaycalendar" target="_blank" rel="noopener">Instagram</a>'
 

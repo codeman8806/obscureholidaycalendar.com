@@ -15,7 +15,8 @@
   <meta name="twitter:description" content="Cabbage Day 2027 is Wednesday, February 17. Cabbage Day is a day dedicated to appreciating the humble yet versatile cabbage." />
   <meta name="twitter:image" content="https://www.obscureholidaycalendar.com/assets/app-icon.png" />
   <meta name="last-modified" content="2026-12-25" />
-  <meta name="theme-color" content="#125b6e" />
+  <meta name="theme-color" content="#fbf4ea" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#16121c" media="(prefers-color-scheme: dark)" />
   <script>try{var tq=location.search.match(/[?&]tester=([01])/);if(tq){localStorage.setItem('tester',tq[1]);alert(tq[1]==='1'?'Tester mode on: this browser will not be counted in analytics.':'Tester mode off: this browser is counted again.')}if(localStorage.getItem('tester')==='1'){window['ga-disable-G-J015CDHG00']=true;window['ga-disable-G-JTLDP7FMGV']=true;window['ga-disable-G-2MCCWVDBV3']=true}}catch(e){}</script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-JTLDP7FMGV"></script>
   <script>
@@ -32,458 +33,57 @@
     }
   </script>
   <link rel="canonical" href="https://www.obscureholidaycalendar.com/holiday/cabbage-day/" />
-  <link rel="preload" href="/styles.css?v=20261227" as="style" crossorigin="anonymous" onload="this.onload=null;this.rel='stylesheet'" />
   <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin />
   <link rel="preconnect" href="https://www.google-analytics.com" crossorigin />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <!-- Critical above-the-fold CSS -->
   <style>
-    body {
-      margin: 0;
-      font-family: "Manrope", "Inter", system-ui, -apple-system, sans-serif;
-      background: radial-gradient(circle at 20% 20%, #1a0c3f 0%, #0f0a2a 40%, #0b0b24 70%);
-      color: #0f172a;
-    }
-    .page-wrap {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 18px 16px 42px;
-    }
-    .site-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      padding: 14px 16px;
-      margin: 8px auto;
-      max-width: 1120px;
-    }
-    .brand {
-      display: inline-flex;
-      gap: 10px;
-      align-items: center;
-      text-decoration: none;
-    }
-    .brand-mark {
-      width: 44px;
-      height: 44px;
-      border-radius: 12px;
-    }
-    .holiday-card {
-      background: linear-gradient(180deg, #ffffff 0%, #f8f5ff 100%);
-      border-radius: var(--card-radius);
-      padding: 32px;
-      box-shadow: 0 24px 64px rgba(20, 12, 70, 0.16);
-    }
-    .hero {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) 240px;
-      gap: 28px;
-      align-items: start;
-    }
-    .hero-aside {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 10px;
-    }
-    .badge-frame {
-      padding: 12px;
-      border-radius: 18px;
-      background: #f9f6ff;
-      border: 1px solid #ece9ff;
-      box-shadow: 0 16px 34px rgba(44, 0, 95, 0.12);
-    }
-    .hero-badge {
-      max-width: 220px;
-      width: min(90%, 220px);
-      margin: 0;
-      filter: drop-shadow(0 12px 30px rgba(var(--brand-rgb),0.18));
-    }
-    .holiday-title {
-      margin: 8px 0 6px;
-      font-size: 2.3rem;
-      line-height: 1.08;
-    }
-    @media (max-width: 900px) {
-      .hero {
-        grid-template-columns: 1fr;
-      }
-      .hero-aside {
-        order: -1;
-      }
-    }
-    .next-rail {
-      display: none;
-    }
-    .continue-lead {
-      margin: 0 0 12px;
-      color: #42526b;
-      font-weight: 600;
-      line-height: 1.5;
-    }
-    #related-mid .link-list li {
-      background: linear-gradient(90deg, rgba(28,150,243,0.08), rgba(255,255,255,0.8));
-      border-color: rgba(28,150,243,0.2);
-    }
-    @media (min-width: 1680px) {
-      .next-rail {
-        display: block;
-        position: fixed;
-        right: max(16px, calc((100vw - 1120px) / 2 - 264px));
-        top: 120px;
-        width: 248px;
-        border-radius: 16px;
-        border: 1px solid #ded7ff;
-        background: linear-gradient(180deg, #ffffff, #f6f3ff);
-        box-shadow: 0 16px 34px rgba(var(--brand-rgb),0.18);
-        padding: 14px;
-        z-index: 160;
-      }
-      .next-rail-head {
-        font-weight: 800;
-        color: var(--brand-purple);
-        margin: 0 0 10px;
-        font-size: 0.95rem;
-      }
-      .next-rail-list {
-        list-style: none;
-        margin: 0;
-        padding: 0;
-        display: grid;
-        gap: 8px;
-      }
-      .next-rail-list a {
-        display: block;
-        border-radius: 10px;
-        border: 1px solid #e8e2ff;
-        background: #fff;
-        color: var(--brand-purple);
-        text-decoration: none;
-        font-weight: 700;
-        padding: 9px 10px;
-        font-size: 0.92rem;
-      }
-      .next-rail-list a:hover {
-        border-color: #d5caff;
-        text-decoration: underline;
-        text-underline-offset: 3px;
-      }
-      .next-rail-fallback {
-        display: inline-block;
-        margin-top: 10px;
-        font-size: 0.86rem;
-        font-weight: 700;
-        color: #334155;
-      }
-    }
+    /* ohc-paper critical: written by holiday_card.py */
     :root {
-      --brand-purple: #125b6e;
-      --brand-pink: #7149e9;
-      --brand-blue: #e0522e;
-      --brand-rgb: 18, 91, 110;
-      --brand-pink-rgb: 113, 73, 233;
-      --brand-blue-rgb: 224, 82, 46;
-      --bg: radial-gradient(circle at 20% 20%, #10343c 0%, #0f1f2f 40%, #0e1125 70%);
-      --card: #ffffff;
-      --muted: #586b7e;
-      --border: #dfe4ec;
-      --shadow: 0 24px 64px rgba(27, 90, 106, 0.18);
-      --pill: linear-gradient(135deg, rgba(23, 109, 130,0.12), rgba(113, 73, 233,0.12));
-      --related-bg: linear-gradient(180deg, #f4f8fb 0%, #fbf2ef 100%);
-      --card-radius: 22px;
+      --acc-light: #34a26b; --acc-mid: #1c7259; --acc-deep: #0f3d3a; --acc-wash: 52,162,107;
+      --acc-label: #1c7259; --acc-btn: #0f3d3a; --acc-on: #fff;
+      --paper: #fbf4ea; --dot: rgba(90,60,30,.10); --card: #fffdf8; --ink: #3b2a1f; --ink-2: #6b5a4a;
+      --line: rgba(59,42,31,.14); --chip: #f3e9da; --card-shadow: rgba(120,79,30,.22); --wash-alpha: .22;
     }
-    body {
-      background: var(--bg);
-    }
-    .skip-link {
-      position: absolute;
-      left: -999px;
-      top: auto;
-      width: 1px;
-      height: 1px;
-      overflow: hidden;
-    }
-    .skip-link:focus {
-      position: static;
-      width: auto;
-      height: auto;
-      padding: 10px 14px;
-      margin: 8px 12px;
-      background: #ffffff;
-      color: #000;
-      border-radius: 10px;
-      z-index: 1000;
-      box-shadow: 0 8px 18px rgba(0,0,0,0.12);
-    }
-    .breadcrumb {
-      display: flex;
-      gap: 8px;
-      align-items: center;
-      flex-wrap: wrap;
-      margin: 10px 0 16px;
-      color: #e5e7ef;
-      font-weight: 600;
-      font-size: 0.96rem;
-    }
-    .breadcrumb a {
-      color: #f5f3ff;
-      text-decoration: none;
-      padding: 6px 10px;
-      border-radius: 999px;
-      background: rgba(255,255,255,0.08);
-      border: 1px solid rgba(255,255,255,0.08);
-    }
-    .breadcrumb a:hover {
-      border-color: rgba(255,255,255,0.18);
-    }
-    .breadcrumb span {
-      color: #ffffff;
-      font-weight: 700;
-    }
-    .holiday-card {
-      background: linear-gradient(180deg, #ffffff 0%, #f8f5ff 100%);
-      border: 1px solid var(--border);
-      box-shadow: var(--shadow);
-      border-radius: 22px;
-    }
-    .holiday-title {
-      color: var(--brand-purple);
-      font-size: clamp(2rem, 2.4vw + 1.2rem, 2.8rem);
-      line-height: 1.1;
-      word-break: break-word;
-      hyphens: auto;
-    }
-    .meta-line {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin: 10px 0 16px;
-      align-items: center;
-    }
-    .eyebrow {
-      color: var(--brand-pink);
-      font-weight: 800;
-      letter-spacing: 0.08em;
-    }
-    .pill {
-      background: var(--pill);
-      color: #1f2937;
-      border: 1px solid #ece9ff;
-    }
-    .pill-secondary {
-      background: linear-gradient(135deg, rgba(var(--brand-blue-rgb),0.12), rgba(var(--brand-pink-rgb),0.12));
-      border: 1px solid #dbeafe;
-    }
-    .lead {
-      color: #1f2533;
-    }
-    h2.section-title, .section h2 {
-      color: var(--brand-purple);
-    }
-    .list li::marker {
-      color: var(--brand-pink);
-    }
-    .store-buttons-top .store-badge {
-      filter: drop-shadow(0 10px 24px rgba(var(--brand-rgb),0.12));
-    }
-    .nav-links a {
-      color: #f0f4ff;
-    }
-    .nav-links a:hover {
-      color: #fff;
-    }
-    .brand-name {
-      color: #fff;
-    }
-    .brand-tagline {
-      color: #e2e8f0;
-    }
-    .link-list {
-      list-style: none;
-      margin: 10px 0 0;
-      padding: 0;
-      display: grid;
-      gap: 10px;
-    }
-    .link-list li {
-      padding: 10px 12px;
-      border-radius: 12px;
-      background: rgba(255,255,255,0.72);
-      border: 1px solid #e5e7eb;
-    }
-    .link-list a {
-      color: #1f2937;
-      text-decoration: none;
-      font-weight: 600;
-    }
-    .link-list a:hover {
-      text-decoration: underline;
-      text-underline-offset: 3px;
-    }
-    .link-list .meta {
-      display: block;
-      color: #6b7280;
-      font-size: 0.92rem;
-      margin-top: 4px;
-      font-weight: 500;
-    }
-    .soft-divider {
-      height: 1px;
-      background: linear-gradient(90deg, rgba(var(--brand-rgb),0.05), rgba(var(--brand-rgb),0.2), rgba(var(--brand-rgb),0.05));
-      margin: 18px 0;
-      border: 0;
-    }
-
-    #continue .link-list li {
-      background: linear-gradient(90deg, rgba(var(--brand-rgb),0.08), rgba(255,255,255,0.72));
-      border-color: rgba(var(--brand-rgb),0.18);
-    }
-    #continue .link-list a {
-      color: var(--brand-purple);
-    }
-    #continue .link-list .meta {
-      color: #5b6174;
-    }
-    .share-tools {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin: 12px 0 4px;
-    }
-    .btn-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 10px 14px;
-      background: linear-gradient(120deg, var(--brand-purple), var(--brand-pink));
-      color: #fff;
-      border-radius: 999px;
-      font-weight: 800;
-      text-decoration: none;
-      border: none;
-      cursor: pointer;
-      box-shadow: 0 12px 28px rgba(var(--brand-rgb),0.26);
-      transition: transform 120ms ease, box-shadow 120ms ease;
-    }
-    .btn-pill.secondary {
-      background: linear-gradient(120deg, var(--brand-blue), #5ad4ff);
-      box-shadow: 0 12px 24px rgba(28,150,243,0.22);
-    }
-    .btn-pill:hover {
-      transform: translateY(-1px);
-      box-shadow: 0 14px 30px rgba(var(--brand-rgb),0.3);
-    }
-    .btn-pill:focus-visible {
-      outline: 2px solid #fff;
-      outline-offset: 2px;
-    }
-    .share-feedback {
-      color: #0f172a;
-      font-weight: 700;
-      margin: 6px 0 0;
-    }
-    .recent-list {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 10px;
-    }
-    .recent-list li a {
-      display: block;
-      padding: 10px 12px;
-      border-radius: 12px;
-      background: rgba(255,255,255,0.78);
-      border: 1px solid #e5e7eb;
-      color: #1f2937;
-      text-decoration: none;
-      font-weight: 600;
-    }
-    .recent-list li a:hover {
-      border-color: #cbd5e1;
-      text-decoration: underline;
-      text-underline-offset: 3px;
-    }
-    .section {
-      opacity: 0;
-      transform: translateY(10px);
-      animation: sectionFade 520ms ease forwards;
-    }
-    .section:nth-of-type(1) { animation-delay: 40ms; }
-    .section:nth-of-type(2) { animation-delay: 80ms; }
-    .section:nth-of-type(3) { animation-delay: 120ms; }
-    .section:nth-of-type(4) { animation-delay: 160ms; }
-    .section:nth-of-type(5) { animation-delay: 200ms; }
-    .section:nth-of-type(6) { animation-delay: 240ms; }
-    .section:nth-of-type(7) { animation-delay: 280ms; }
-    .section:nth-of-type(8) { animation-delay: 320ms; }
-    .section:nth-of-type(9) { animation-delay: 360ms; }
-    @keyframes sectionFade {
-      to {
-        opacity: 1;
-        transform: translateY(0);
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --acc-label: #48ab7a; --acc-btn: #48ab7a; --acc-on: #2a1a0a;
+        --paper: #16121c; --dot: rgba(255,255,255,.06); --card: #221c2b; --ink: #f4ede4; --ink-2: #b7aec2;
+        --line: rgba(255,255,255,.10); --chip: #2b2534; --card-shadow: rgba(0,0,0,.55); --wash-alpha: .28;
       }
     }
-    @media (prefers-reduced-motion: reduce) {
-      .section {
-        animation: none;
-        opacity: 1;
-        transform: none;
-      }
-    }
-    .quick-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin: 12px 0 18px;
-    }
-    .quick-links a {
-      background: rgba(255,255,255,0.12);
-      color: #f8fafc;
-      padding: 8px 12px;
-      border-radius: 999px;
-      border: 1px solid rgba(255,255,255,0.18);
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 0.95rem;
-    }
-    .quick-links a:hover {
-      border-color: rgba(255,255,255,0.28);
-    }
-    .note-bar {
-      background: linear-gradient(90deg, rgba(var(--brand-rgb),0.14), rgba(var(--brand-blue-rgb),0.14));
-      color: #0f172a;
-      border: 1px solid rgba(var(--brand-rgb),0.16);
-      padding: 12px 14px;
-      border-radius: 14px;
-      font-weight: 600;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 14px;
-    }
-    .note-bar strong {
-      color: var(--brand-purple);
-    }
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      flex-wrap: wrap;
-    }
-    .nav-links .ig-icon {
-      width: 18px;
-      height: 18px;
-      vertical-align: middle;
-    }
-    .nav-links .ig-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
+    html { color-scheme: light dark; }
+    body { margin: 0; color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6;
+      background: radial-gradient(ellipse 120% 420px at 50% 0, rgba(var(--acc-wash), var(--wash-alpha)), transparent 70%),
+        radial-gradient(circle, var(--dot) 1.25px, transparent 1.6px) 0 0 / 18px 18px, var(--paper); }
+    .site-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 18px; max-width: 1120px; margin: 0 auto; padding: 14px 16px; }
+    .brand { display: inline-flex; gap: 10px; align-items: center; text-decoration: none; color: var(--ink); }
+    .brand-mark { width: 44px; height: 44px; border-radius: 12px; }
+    .brand-text { display: flex; flex-direction: column; }
+    .brand-name { font-weight: 800; color: var(--ink); }
+    .brand-tagline { font-size: .86rem; color: var(--ink-2); }
+    .nav-links a { color: var(--ink); font-weight: 600; text-decoration: none; }
+    .nav-toggle { display: none; }
+    @media (max-width: 1100px) { .nav-ready .nav-toggle { display: inline-flex; } .nav-ready .nav-links, .nav-ready > .bot-banner { display: none; } .nav-ready.nav-open .nav-links { display: flex; } }
+    @media (max-width: 1320px) { .brand-tagline { display: none; } }
+    .page-wrap { max-width: 1120px; margin: 0 auto; padding: 4px 12px 42px; }
+    .holiday-card { position: relative; max-width: 820px; margin: 0 auto; background: var(--card); border-radius: 28px; box-shadow: 0 14px 34px var(--card-shadow); }
+    .cal-band { position: relative; min-height: 150px; padding: 32px 22px 12px; border-radius: 28px 28px 0 0; color: #fff;
+      background: linear-gradient(rgba(0,0,0,.14), rgba(0,0,0,.14)), linear-gradient(135deg, var(--acc-mid) 0%, var(--acc-mid) 35%, var(--acc-deep) 100%); }
+    .cal-top { margin: 0; font-size: 12px; line-height: 16px; letter-spacing: 2.5px; font-weight: 700; text-transform: uppercase; text-shadow: 0 2px 4px rgba(0,0,0,.25); }
+    .cal-day { margin: 0; font-family: "Fraunces", Georgia, "Times New Roman", serif; font-weight: 800; font-size: 76px; line-height: 84px; text-shadow: 0 5px 16px rgba(0,0,0,.25); }
+    .cal-hole { position: absolute; top: 10px; width: 14px; height: 14px; border-radius: 50%; background: var(--paper); box-shadow: inset 0 1.3px 0 rgba(0,0,0,.32); }
+    .cal-hole:first-of-type { left: calc(50% - 69px); } .cal-hole:nth-of-type(2) { left: calc(50% + 55px); }
+    .cal-medal { position: absolute; right: 18px; bottom: -34px; z-index: 2; width: 96px; height: 96px; border-radius: 50%; display: grid; place-items: center;
+      font-size: 50px; line-height: 1; background: radial-gradient(circle, rgba(var(--acc-wash), .28) 0, transparent 66%), var(--card); box-shadow: 0 6px 16px rgba(0,0,0,.18); }
+    .cal-tear { height: 2px; background: repeating-linear-gradient(90deg, var(--line) 0 5px, transparent 5px 9px); }
+    .cal-body { padding: 30px 22px 18px; }
+    .cal-body .eyebrow { margin: 0 0 4px; color: var(--acc-label); font-size: 11px; letter-spacing: 1.8px; font-weight: 700; text-transform: uppercase; }
+    .holiday-title { margin: 0 110px 8px 0; font-family: "Fraunces", Georgia, serif; font-weight: 800; font-size: clamp(1.9rem, 1.6vw + 1.4rem, 2.6rem); line-height: 1.1; color: var(--ink); overflow-wrap: anywhere; }
+    .holiday-title .holiday-emoji { display: none; }
   </style>
+  <link rel="preload" href="/styles.css?v=20261228" as="style" crossorigin="anonymous" onload="this.onload=null;this.rel='stylesheet'" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link id="ohc-fonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&amp;display=swap" media="print" onload="this.media='all'" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -625,18 +225,9 @@
     }, true);
   </script>
 </head>
-<body class="page">
+<body class="page holiday-page">
   <a class="skip-link" href="#main">Skip to main content</a>
   <header class="site-header">
-    <div class="bot-banner">
-      <span>Now available for Slack and Discord</span>
-      <a class="bot-banner-link" href="/slack-bot/">
-        <img class="bot-banner-badge" src="https://platform.slack-edge.com/img/add_to_slack.png" alt="Add to Slack" />
-      </a>
-      <a class="bot-banner-link" href="/discord-bot/">
-        <img class="bot-banner-badge" src="/assets/brands/chat-badge.svg" alt="Add to Discord" />
-      </a>
-    </div>
     <a class="brand" href="/">
       <img src="/assets/app-icon-96.webp" alt="Obscure Holiday Calendar icon" class="brand-mark" width="46" height="46" />
       <div class="brand-text">
@@ -644,7 +235,8 @@
         <span class="brand-tagline">Daily fun, weird, and wonderful observances</span>
       </div>
     </a>
-        <nav class="nav-links">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-bars" aria-hidden="true"></span>Menu</button>
+    <nav class="nav-links" id="site-nav">
       <a href="/holiday/">Holidays</a>
       <a href="/articles/">Articles</a>
       <a href="/play/">Holidle</a>
@@ -655,6 +247,7 @@
       <a href="/about/">About</a>
       <a href="/contact/">Contact</a>
     </nav>
+    <script>(function(h){var b=h.querySelector(".nav-toggle");if(!b)return;h.classList.add("nav-ready");b.addEventListener("click",function(){var o=h.classList.toggle("nav-open");b.setAttribute("aria-expanded",o?"true":"false");});})(document.currentScript.parentNode);</script>
   </header>
 
   <main id="main" class="page-wrap">
@@ -679,8 +272,9 @@
       <a class="next-rail-fallback" href="/holiday/">Browse all holidays</a>
     </aside>
     <article class="holiday-card">
-      <header class="hero">
-        <div class="hero-content">
+      <header class="hero cal-page">
+        <div class="cal-band" role="img" aria-label="Wednesday, February 17, 2027"><span class="cal-hole"></span><span class="cal-hole"></span><p class="cal-top" aria-hidden="true">Wednesday · February 2027</p><p class="cal-day" aria-hidden="true">17</p><span class="cal-medal" aria-hidden="true">🥬</span></div><div class="cal-tear" aria-hidden="true"></div>
+        <div class="hero-content cal-body">
           <div class="eyebrow">Annual observance</div>
           <h1 class="holiday-title">Cabbage Day <span class="holiday-emoji" aria-hidden="true">🥬</span></h1>
           <div class="meta-line">
@@ -688,7 +282,7 @@
             <span class="pill pill-secondary">Health / Wellness</span>
             <span class="pill pill-secondary">Updated Dec 25, 2026</span>
           </div>
-          <p class="date-answer" style="margin:0 0 14px;padding:10px 14px;border-radius:12px;background:#fff;border:1px solid var(--border);border-left:4px solid var(--brand-purple);color:#1f2533;line-height:1.45"><strong>When is Cabbage Day 2027?</strong> Wednesday, February 17, 2027.</p>
+          <p class="date-answer"><strong>When is Cabbage Day 2027?</strong> Wednesday, February 17, 2027.</p>
           <p class="lead">
             Plan around Cabbage Day 🥬 with the <a class="inline-link" href="https://www.obscureholidaycalendar.com/app/" target="_blank" rel="noopener">Obscure Holiday Calendar app</a>, including alerts, art packs, and instant sharing.
           </p>
@@ -712,12 +306,6 @@
             </a>
           </div>
         </div>
-        <aside class="hero-aside">
-          <div class="badge-frame">
-            <img src="/assets/badges/cabbage-day.svg" alt="Cabbage Day badge" class="hero-badge" loading="lazy" decoding="async" />
-          </div>
-          <p class="badge-caption">Shareable holiday card preview</p>
-        </aside>
       </header>
 
       <section class="section" id="overview">
@@ -726,17 +314,10 @@
         
       </section>
 
-      <div class="note-bar" role="note">
-        <strong>Why it matters:</strong> Cabbage Day on February 17 highlights the nutritional benefits and culinary versatility of cabbage, a key vegetable in promoting health and wellness. Celebrating this day encourages individuals to explore healthy cooking and appreciate the role of nutrient-rich foods in their diets.
-      </div>
-
       <aside class="po-strip" aria-label="Puzzle Otters, daily holiday puzzles">
         <a href="https://puzzleotters.com/daily?utm_source=obscureholidaycalendar&amp;utm_medium=referral&amp;utm_campaign=holiday_top" data-po-promo="web"><img src="/assets/brands/puzzle-otters.png" alt="" width="32" height="32" loading="lazy"><span><strong>Like puzzles?</strong> Play today&rsquo;s free Puzzle Otters set: three quick holiday puzzles and a bonus board.</span><span class="po-strip-go" aria-hidden="true">Play &rarr;</span></a>
         <script>document.currentScript.parentNode.addEventListener("click",function(e){var a=e.target.closest("a[data-po-promo]");if(a&&window.gtag)gtag("event","po_promo_click",{target:a.getAttribute("data-po-promo"),placement:"holiday_top",transport_type:"beacon"});});</script>
       </aside>
-      <aside class="cal-strip" aria-label="Add these holidays to your calendar" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:14px 0;padding:10px 14px;border:1px solid #ddd6fe;border-radius:12px;background:#f5f3ff;color:#1e293b;line-height:1.45"><span aria-hidden="true" style="font-size:1.4rem">📅</span><span style="flex:1 1 220px"><strong>Never miss one:</strong> get every weird holiday on your calendar (free for Google, Apple and Outlook).</span><a href="/calendar/?utm_source=site&amp;utm_medium=holiday_page&amp;utm_campaign=calendar_cta" style="font-weight:800;color:#fff;background:#5b21b6;padding:8px 14px;border-radius:999px;text-decoration:none;white-space:nowrap" onclick="window.gtag&amp;&amp;gtag('event','calendar_cta_click',{placement:'holiday_page',transport_type:'beacon'})">Add to my calendar &rarr;</a></aside>
-
-
 
       <section class="section">
         <h2>Origin and story</h2>
@@ -753,22 +334,12 @@
         </ul>
       </section>
 
-      <aside class="holidle-promo" aria-label="Holidle, the daily holiday guessing game">
-        <span class="holidle-promo-emoji" aria-hidden="true">🎯</span>
-        <div class="holidle-promo-text">
-          <strong>Think you know your weird holidays?</strong>
-          <span>Guess today’s mystery holiday in 5 tries. A new puzzle every day.</span>
-        </div>
-        <a class="holidle-promo-btn" href="/play/?utm_source=site&amp;utm_medium=holiday_page&amp;utm_campaign=holidle">Play Holidle</a>
-      </aside>
-
       <section class="section" id="same-date">
         <h2>Also on this date</h2>
         <div class="share-tools">
           <a class="btn-pill secondary" href="/holiday/random-acts-of-kindness-day/">Random Acts of Kindness Day</a><a class="btn-pill" href="/holiday/cabbage-day/" aria-current="page">Cabbage Day</a>
         </div>
       </section>
-
 
       <section class="section" id="related-mid">
         <h2>Related holidays</h2>
@@ -785,34 +356,6 @@
           <li>Make coleslaw or salads.</li><li>Cook soups and stews.</li><li>Try stir-fries or roasted cabbage.</li><li>Make fermented dishes like sauerkraut or kimchi.</li><li>Explore cabbage dishes from different cultures.</li><li>Learn about fermentation and preservation.</li>
         </ul>
       </section>
-
-      <aside class="work-promo" aria-label="Get a daily holiday in Slack or Discord">
-        <span class="work-promo-emoji" aria-hidden="true">💼</span>
-        <div class="work-promo-text">
-          <strong>Celebrate it at work</strong>
-          <span>Get a fun holiday like this one posted to your team’s Slack or Discord every morning. Free to add.</span>
-          <em class="work-promo-mc">Run social media for a business? The <a href="/marketing-calendar/?utm_source=site&amp;utm_medium=holiday_page&amp;utm_campaign=mc_line" onclick="window.gtag&amp;&amp;gtag('event','mc_promo_click',{placement:'holiday_page_line',transport_type:'beacon'})">2027 Holiday Marketing Calendar</a> plans a year of posts. $19 PDF.</em>
-        </div>
-        <div class="work-promo-links">
-          <a class="work-promo-btn" href="/slack-bot/" data-bot-promo="slack">Add to Slack</a>
-          <a class="work-promo-btn work-promo-btn--discord" href="/discord-bot/" data-bot-promo="discord">Add to Discord</a>
-        </div>
-        <script>document.currentScript.parentNode.addEventListener("click",function(e){var a=e.target.closest("a[data-bot-promo]");if(a&&window.gtag)gtag("event","bot_promo_click",{bot:a.getAttribute("data-bot-promo"),placement:"holiday_page",transport_type:"beacon"});});</script>
-      </aside>
-      <aside class="po-promo" aria-label="Puzzle Otters, daily holiday puzzles">
-        <img class="po-promo-icon" src="/assets/brands/puzzle-otters.png" alt="" width="56" height="56" loading="lazy">
-        <div class="po-promo-text">
-          <strong>Like puzzles? Meet Puzzle Otters</strong>
-          <span>Every day it turns a fun holiday like this one into three quick puzzles (Otter Trail, Otter Guess and Otter Pond), plus a bonus board. Solve them with friends, race, or start a league. Free from the makers of this calendar.</span>
-        </div>
-        <div class="po-promo-links">
-          <a class="po-promo-btn" href="https://puzzleotters.com/daily?utm_source=obscureholidaycalendar&amp;utm_medium=referral&amp;utm_campaign=holiday_page" data-po-promo="web">Play free</a>
-          <a class="po-promo-btn po-promo-btn--app" href="https://apps.apple.com/app/id6847216812" data-po-promo="ios">iPhone app</a>
-        </div>
-        <script>document.currentScript.parentNode.addEventListener("click",function(e){var a=e.target.closest("a[data-po-promo]");if(a&&window.gtag)gtag("event","po_promo_click",{target:a.getAttribute("data-po-promo"),placement:"holiday_page",transport_type:"beacon"});});</script>
-      </aside>
-
-
 
       <section class="section" id="fun-facts">
         <h2>Fun facts</h2>
@@ -838,28 +381,12 @@
         </ul>
       </section>
 
-
       <section class="section" id="faq">
         <h2>FAQ</h2>
         <dl class="faq">
           <div class="faq-item"><dt>When is Cabbage Day?</dt><dd>It is observed on February 17 each year. In 2027 it falls on Wednesday, February 17.</dd></div><div class="faq-item"><dt>What is Cabbage Day?</dt><dd>Cabbage Day, celebrated on February 17, is a day dedicated to appreciating the humble yet versatile cabbage. From its crunchy texture to its numerous health benefits, this leafy green vegetable deserves its own moment in the spotlight. It&#x27;s a perfect day to cook with cabbage, learn about its history, or simply enjoy a delicious dish featuring this staple food.</dd></div><div class="faq-item"><dt>How do people celebrate Cabbage Day?</dt><dd>Cook a cabbage dish or try a fermented recipe like sauerkraut.</dd></div>
         </dl>
       </section>
-
-      <section class="section app-cta">
-  <h2>Get the app</h2>
-  <p>700+ fun holidays, daily widgets, reminders and fun facts, free on iOS and Android.</p>
-  <div class="store-buttons-top">
-    <a href="https://apps.apple.com/us/app/obscure-holiday-calendar/id6755315850?utm_source=site&utm_medium=store_badge&utm_campaign=holiday_page&utm_content=cabbage-day" target="_blank" rel="noopener">
-      <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
-           alt="Download on the App Store" class="store-badge" />
-    </a>
-    <a href="https://play.google.com/store/apps/details?id=com.codeman8806.obscureholidaycalendar&utm_source=site&utm_medium=store_badge&utm_campaign=holiday_page&utm_content=cabbage-day" target="_blank" rel="noopener">
-      <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
-           alt="Get it on Google Play" class="store-badge" />
-    </a>
-  </div>
-</section>
 
       <section class="section" id="recently-viewed">
         <h2>Recently viewed holidays</h2>

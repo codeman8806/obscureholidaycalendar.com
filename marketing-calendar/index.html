@@ -33,7 +33,9 @@
       gtag('config', 'G-JTLDP7FMGV');
     }
   </script>
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/styles.css?v=20261228">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link id="ohc-fonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&amp;display=swap" media="print" onload="this.media='all'" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -80,19 +82,19 @@
     .mc-kicker { color: var(--accent); font-weight: 800; letter-spacing: .08em; text-transform: uppercase; font-size: .8rem; }
     .mc-hero h1 { font-size: 2.2rem; margin: 8px 0 10px; line-height: 1.15; }
     .mc-hero .lead { font-size: 1.1rem; color: var(--muted); max-width: 600px; margin: 0 auto 18px; line-height: 1.6; }
-    .mc-buy { display: inline-block; background: var(--accent); color: #fff !important; font-weight: 800; font-size: 1.1rem;
-      padding: 14px 30px; border-radius: 999px; text-decoration: none; box-shadow: 0 10px 24px rgba(255,122,60,.35); }
+    .mc-buy { display: inline-block; background: var(--acc-btn); color: var(--acc-on) !important; font-weight: 800; font-size: 1.1rem;
+      padding: 14px 30px; border-radius: 999px; text-decoration: none; box-shadow: 0 10px 24px var(--card-shadow); }
     .mc-buy:hover { filter: brightness(1.05); }
     .mc-meta { margin-top: 10px; color: var(--muted); font-size: .92rem; }
     .mc-gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin: 18px 0 6px; }
     .mc-gallery figure { margin: 0; }
-    .mc-gallery img { width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--border); box-shadow: 0 6px 18px rgba(15,23,42,.08); display: block; }
+    .mc-gallery img { width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--border); box-shadow: 0 6px 18px var(--card-shadow); display: block; }
     .mc-gallery figcaption { font-size: .85rem; color: var(--muted); text-align: center; margin-top: 6px; }
-    .mc-sample { border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; background: #fffaf6; }
+    .mc-sample { border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; background: var(--chip); }
     .mc-sample p { margin: 6px 0; line-height: 1.5; }
-    .mc-sample .tags { color: #c2410c; font-weight: 700; }
+    .mc-sample .tags { color: var(--acc-label); font-weight: 700; }
     .mc-industries { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0 !important; }
-    .mc-industries li { background: #eef2ff; color: #3730a3; font-weight: 700; font-size: .85rem; padding: 4px 10px; border-radius: 999px; }
+    .mc-industries li { background: var(--chip); color: var(--ink); border: 1px solid var(--line); font-weight: 700; font-size: .85rem; padding: 4px 10px; border-radius: 999px; }
     .mc-faq dt { font-weight: 800; margin-top: 14px; }
     .mc-faq dd { margin: 4px 0 0; line-height: 1.6; color: var(--text); }
     .mc-cta-bottom { text-align: center; margin-top: 26px; padding-top: 20px; border-top: 1px solid var(--border); }
@@ -117,7 +119,8 @@
         <span class="brand-tagline">Daily fun, weird, and wonderful observances</span>
       </div>
     </a>
-        <nav class="nav-links">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-bars" aria-hidden="true"></span>Menu</button>
+    <nav class="nav-links" id="site-nav">
       <a href="/holiday/">Holidays</a>
       <a href="/articles/">Articles</a>
       <a href="/marketing-calendar/">2027 Marketing Calendar</a>
@@ -127,6 +130,7 @@
       <a href="/about/">About</a>
       <a href="/contact/">Contact</a>
     </nav>
+    <script>(function(h){var b=h.querySelector(".nav-toggle");if(!b)return;h.classList.add("nav-ready");b.addEventListener("click",function(){var o=h.classList.toggle("nav-open");b.setAttribute("aria-expanded",o?"true":"false");});})(document.currentScript.parentNode);</script>
   </header>
 
   <main class="content-page">

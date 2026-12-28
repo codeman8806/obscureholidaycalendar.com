@@ -49,7 +49,9 @@
       gtag('config', 'G-JTLDP7FMGV');
     }
   </script>
-  <link rel="stylesheet" href="/styles.css?v=20261227">
+  <link rel="stylesheet" href="/styles.css?v=20261228">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link id="ohc-fonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&amp;display=swap" media="print" onload="this.media='all'" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -158,19 +160,19 @@
     @media (max-width: 560px) { .x-hero h1 { font-size: 1.65rem; } }
     .cal-pick { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 20px 0 12px; }
     .cal-opt { display: flex; gap: 10px; align-items: flex-start; border: 2px solid var(--border); border-radius: 12px; padding: 12px 14px; cursor: pointer; line-height: 1.35; }
-    .cal-opt:has(input:checked) { border-color: var(--accent); background: #fff7f2; }
+    .cal-opt:has(input:checked) { border-color: var(--acc-label); background: var(--chip); }
     .cal-opt input { margin-top: 4px; accent-color: var(--accent); }
     .cal-opt small { color: var(--muted); }
     .cal-buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    .cal-btn { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; padding: 10px 14px; border-radius: 12px; background: #0f172a; color: #fff !important; font-weight: 800; text-decoration: none; text-align: center; }
+    .cal-btn { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; padding: 10px 14px; border-radius: 12px; background: #1f1a17; color: #fff !important; border: 1px solid var(--line); font-weight: 800; text-decoration: none; text-align: center; }
     .cal-btn:hover { filter: brightness(1.2); }
-    .cal-btn[data-app="google"] { background: var(--accent); }
+    .cal-btn[data-app="google"] { background: var(--acc-btn); color: var(--acc-on) !important; }
     .cal-copy { margin: 14px 0 6px; }
     .cal-copyrow { display: flex; gap: 8px; }
-    .cal-copyrow input { flex: 1; min-width: 0; font: inherit; font-size: .9rem; padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px; background: #f8fafc; color: var(--text); }
-    .cal-copyrow button { font: inherit; font-weight: 800; padding: 10px 16px; border: 0; border-radius: 10px; background: #e2e8f0; color: #0f172a; cursor: pointer; }
+    .cal-copyrow input { flex: 1; min-width: 0; font: inherit; font-size: .9rem; padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--chip); color: var(--ink); }
+    .cal-copyrow button { font: inherit; font-weight: 800; padding: 10px 16px; border: 0; border-radius: 10px; background: var(--chip); color: var(--ink); border: 1px solid var(--line); cursor: pointer; }
     .cal-sample { list-style: none; padding: 0 !important; max-width: 420px; border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
-    .cal-sample li { padding: 10px 14px; border-top: 1px solid var(--border); background: #fff; }
+    .cal-sample li { padding: 10px 14px; border-top: 1px solid var(--border); background: var(--card); }
     .cal-sample li:first-child { border-top: 0; }
     .cal-sample span { display: inline-block; width: 42px; color: var(--muted); font-weight: 700; }
     @media (max-width: 560px) { .cal-pick, .cal-buttons { grid-template-columns: 1fr; } }
@@ -194,7 +196,8 @@
         <span class="brand-tagline">Daily fun, weird, and wonderful observances</span>
       </div>
     </a>
-        <nav class="nav-links">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-bars" aria-hidden="true"></span>Menu</button>
+    <nav class="nav-links" id="site-nav">
       <a href="/holiday/">Holidays</a>
       <a href="/articles/">Articles</a>
       <a href="/marketing-calendar/">2027 Marketing Calendar</a>
@@ -204,6 +207,7 @@
       <a href="/about/">About</a>
       <a href="/contact/">Contact</a>
     </nav>
+    <script>(function(h){var b=h.querySelector(".nav-toggle");if(!b)return;h.classList.add("nav-ready");b.addEventListener("click",function(){var o=h.classList.toggle("nav-open");b.setAttribute("aria-expanded",o?"true":"false");});})(document.currentScript.parentNode);</script>
   </header>
 
   <main class="content-page">

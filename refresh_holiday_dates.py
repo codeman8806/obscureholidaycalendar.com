@@ -11,6 +11,7 @@ script rewrites only them (nothing else on the page):
   - the FAQ "When is ...?" answer, visible and in the FAQPage JSON-LD:
     "... each year. In 2027 it falls on Saturday, December 4."
   - the static date pill / Quick facts date on floating pages (their JS still updates them)
+  - the calendar page card at the top (weekday, day number, month, the day's colors): holiday_card.refresh()
 
 Dates come from holidays.json: fixed MM-DD keys, and floatingHolidays dateRules resolved
 with generate_sitemaps.resolve_date_rule (the same resolver build_feeds.py uses).
@@ -27,6 +28,7 @@ import re
 import sys
 from pathlib import Path
 
+import holiday_card
 from generate_sitemaps import resolve_date_rule
 
 ROOT = Path(__file__).resolve().parent
@@ -179,7 +181,7 @@ def page_name(s, slug):
     return TITLE_NAMES.get(slug, name)
 
 
-def process(path, slug, dates, floating, year):
+def process(path, slug, dates, floating, year, pos=None):
     s = path.read_text(encoding="utf-8")
     orig = s
     name = page_name(s, slug)
@@ -226,9 +228,7 @@ def process(path, slug, dates, floating, year):
     s = re.sub(r'<script type="application/ld\+json">\s*(.*?)</script>', ld_block, s, flags=re.S)
 
     # --- answer box under the date pills
-    box = (f'<p class="date-answer" style="margin:0 0 14px;padding:10px 14px;border-radius:12px;background:#fff;'
-           f'border:1px solid var(--border);border-left:4px solid var(--brand-purple);color:#1f2533;line-height:1.45">'
-           f'{answer}</p>')
+    box = f'<p class="date-answer">{answer}</p>'  # styled in styles.css
     if 'class="date-answer"' in s:
         s = re.sub(r'<p class="date-answer"[^>]*>.*?</p>', lambda _: box, s, count=1, flags=re.S)
     else:
@@ -261,6 +261,9 @@ def process(path, slug, dates, floating, year):
         pm, pd = dates[slug]
         s = s.replace('<span class="pill"></span>', f'<span class="pill">{MONTHS[pm - 1]} {pd}</span>', 1)
 
+    # --- the calendar page card
+    s = holiday_card.refresh(s, slug, year, dates, pos if pos is not None else holiday_card.positions())
+
     if s != orig:
         path.write_text(s, encoding="utf-8")
         return True, None
@@ -270,11 +273,12 @@ def process(path, slug, dates, floating, year):
 def main():
     year = int(sys.argv[1]) if len(sys.argv) > 1 else dt.date.today().year + (dt.date.today().month == 12)
     dates, floating = load_dates(year)
+    pos = holiday_card.positions()
     changed = unchanged = 0
     problems = []
     for path in sorted((ROOT / "holiday").glob("*/index.html")):
         slug = path.parent.name
-        res, err = process(path, slug, dates, floating, year)
+        res, err = process(path, slug, dates, floating, year, pos)
         if err:
             problems.append(err)
         elif res:

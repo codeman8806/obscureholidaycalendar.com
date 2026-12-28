@@ -6,7 +6,9 @@
   <title>Seasonal Holidays Hub — Obscure Holiday Calendar</title>
   <meta name="description" content="Seasonal and major calendar moment holidays across the year. Browse all linked holidays in one place." />
   <link rel="canonical" href="https://www.obscureholidaycalendar.com/holidays/seasonal-holidays/" />
-  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/styles.css?v=20261228" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link id="ohc-fonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&amp;display=swap" media="print" onload="this.media='all'" />
   <meta name="apple-itunes-app" content="app-id=6755315850" />
   <!-- app_store_click: logs App Store / Google Play badge taps to GA4 -->
   <script>
@@ -31,7 +33,8 @@
         <span class="brand-tagline">Daily fun, weird, and wonderful observances</span>
       </div>
     </a>
-    <nav class="nav-links">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-bars" aria-hidden="true"></span>Menu</button>
+    <nav class="nav-links" id="site-nav">
       <a href="/holiday/">Holidays</a>
       <a href="/articles/">Articles</a>
       <a href="/marketing-calendar/">2027 Marketing Calendar</a>
@@ -39,6 +42,7 @@
       <a href="/contact/">Contact</a>
       <a href="/privacy/">Privacy</a>
     </nav>
+    <script>(function(h){var b=h.querySelector(".nav-toggle");if(!b)return;h.classList.add("nav-ready");b.addEventListener("click",function(){var o=h.classList.toggle("nav-open");b.setAttribute("aria-expanded",o?"true":"false");});})(document.currentScript.parentNode);</script>
   </header>
   <main class="content-page" style="max-width:980px;margin:0 auto;padding:24px;">
     <h1>Seasonal Holidays Hub</h1>

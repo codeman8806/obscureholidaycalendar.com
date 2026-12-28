@@ -75,11 +75,13 @@
   }
   </script>
 
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/styles.css?v=20261228">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link id="ohc-fonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&amp;display=swap" media="print" onload="this.media='all'" />
   <style>
     .app-page {
-      background: linear-gradient(180deg, #efe6ff 0%, #f7f0ff 45%, #ffffff 100%);
-      color: #0f172a;
+      background: transparent;
+      color: var(--ink);
     }
     .app-wrap {
       display: grid;
@@ -94,9 +96,9 @@
       align-items: center;
       padding: 28px;
       border-radius: 24px;
-      background: rgba(255, 255, 255, 0.92);
-      border: 1px solid #e9d5ff;
-      box-shadow: 0 24px 48px rgba(15, 23, 42, 0.1);
+      background: var(--card);
+      border: 1px solid var(--line);
+      box-shadow: 0 24px 48px var(--card-shadow);
       position: relative;
       overflow: hidden;
       animation: appFade 0.8s ease-out both;
@@ -129,7 +131,7 @@
       letter-spacing: 0.24em;
       font-weight: 700;
       font-size: 0.78rem;
-      color: #7c3aed;
+      color: var(--acc-label);
     }
     .app-hero h1 {
       font-size: clamp(2.4rem, 3.5vw, 3.4rem);
@@ -138,7 +140,7 @@
     }
     .app-lede {
       font-size: 1.15rem;
-      color: #475569;
+      color: var(--ink-2);
       margin: 0 0 24px;
       max-width: 520px;
     }
@@ -158,9 +160,9 @@
       gap: 8px;
       padding: 10px 14px;
       border-radius: 999px;
-      background: #f3e8ff;
+      background: var(--chip);
       font-weight: 600;
-      color: #4c1d95;
+      color: var(--acc-label);
     }
     .app-hero-media {
       display: grid;
@@ -171,7 +173,7 @@
       color: #fff;
       border-radius: 24px;
       padding: 22px;
-      box-shadow: 0 20px 40px rgba(15, 23, 42, 0.2);
+      box-shadow: 0 20px 40px var(--card-shadow);
       position: relative;
       overflow: hidden;
       animation: appFloat 0.9s ease-out both;
@@ -231,7 +233,7 @@
     .app-qr img {
       width: 120px;
       border-radius: 16px;
-      background: #fff;
+      background: var(--card);
       padding: 8px;
     }
     .app-section {
@@ -249,11 +251,11 @@
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     }
     .app-card-lite {
-      background: #ffffff;
+      background: var(--card);
       border-radius: 18px;
-      border: 1px solid #e9d5ff;
+      border: 1px solid var(--line);
       padding: 18px;
-      box-shadow: 0 14px 30px rgba(15, 23, 42, 0.08);
+      box-shadow: 0 14px 30px var(--card-shadow);
       display: grid;
       gap: 10px;
       animation: appFade 0.8s ease-out both;
@@ -267,7 +269,7 @@
     }
     .app-card-lite p {
       margin: 0;
-      color: #475569;
+      color: var(--ink-2);
     }
     .app-gallery {
       display: grid;
@@ -277,8 +279,8 @@
     .app-gallery img {
       width: 100%;
       border-radius: 18px;
-      box-shadow: 0 18px 34px rgba(15, 23, 42, 0.15);
-      border: 1px solid #e2e8f0;
+      box-shadow: 0 18px 34px var(--card-shadow);
+      border: 1px solid var(--line);
     }
     .app-download {
       background: #1f2937;
@@ -294,10 +296,10 @@
       justify-content: center;
     }
     .app-page .site-footer {
-      color: #475569;
+      color: var(--ink-2);
     }
     .app-page .footer-links a {
-      color: #334155;
+      color: var(--ink-2);
     }
     @keyframes appFade {
       from {
@@ -388,7 +390,8 @@
         <span class="brand-tagline">Daily fun, weird, and wonderful observances</span>
       </div>
     </a>
-    <nav class="nav-links">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-bars" aria-hidden="true"></span>Menu</button>
+    <nav class="nav-links" id="site-nav">
       <a href="/holiday/">Holidays</a>
       <a href="/articles/">Articles</a>
       <a href="/play/">Holidle</a>
@@ -399,6 +402,7 @@
       <a href="/about/">About</a>
       <a href="/contact/">Contact</a>
     </nav>
+    <script>(function(h){var b=h.querySelector(".nav-toggle");if(!b)return;h.classList.add("nav-ready");b.addEventListener("click",function(){var o=h.classList.toggle("nav-open");b.setAttribute("aria-expanded",o?"true":"false");});})(document.currentScript.parentNode);</script>
   </header>
 
   <main class="page-wrap app-wrap">

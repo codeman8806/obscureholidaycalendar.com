@@ -49,7 +49,9 @@
       gtag('config', 'G-JTLDP7FMGV');
     }
   </script>
-  <link rel="stylesheet" href="/styles.css?v=20261227">
+  <link rel="stylesheet" href="/styles.css?v=20261228">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link id="ohc-fonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&amp;display=swap" media="print" onload="this.media='all'" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -158,10 +160,10 @@
     @media (max-width: 560px) { .x-hero h1 { font-size: 1.65rem; } }
     .em-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 24px; margin-top: 18px; align-items: start; }
     .em-grid > div { min-width: 0; }
-    .em-preview { padding: 16px; border: 1px dashed var(--border); border-radius: 14px; background: #f8fafc; margin-bottom: 12px; }
+    .em-preview { padding: 16px; border: 1px dashed var(--border); border-radius: 14px; background: var(--paper); margin-bottom: 12px; }
     .em-dark { background: #0b1220; border-color: #334155; }
     .em-code { white-space: pre-wrap; word-break: break-all; background: #0f172a; color: #e2e8f0; padding: 12px 14px; border-radius: 10px; font-size: .82rem; line-height: 1.5; margin: 8px 0; }
-    .em-copy { font: inherit; font-weight: 800; padding: 10px 18px; border: 0; border-radius: 999px; background: var(--accent); color: #fff; cursor: pointer; }
+    .em-copy { font: inherit; font-weight: 800; padding: 10px 18px; border: 0; border-radius: 999px; background: var(--acc-btn); color: var(--acc-on); cursor: pointer; }
     .em-h2b { margin-top: 26px; }
     @media (max-width: 760px) { .em-grid { grid-template-columns: 1fr; } }
   </style>
@@ -184,7 +186,8 @@
         <span class="brand-tagline">Daily fun, weird, and wonderful observances</span>
       </div>
     </a>
-        <nav class="nav-links">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-bars" aria-hidden="true"></span>Menu</button>
+    <nav class="nav-links" id="site-nav">
       <a href="/holiday/">Holidays</a>
       <a href="/articles/">Articles</a>
       <a href="/marketing-calendar/">2027 Marketing Calendar</a>
@@ -194,6 +197,7 @@
       <a href="/about/">About</a>
       <a href="/contact/">Contact</a>
     </nav>
+    <script>(function(h){var b=h.querySelector(".nav-toggle");if(!b)return;h.classList.add("nav-ready");b.addEventListener("click",function(){var o=h.classList.toggle("nav-open");b.setAttribute("aria-expanded",o?"true":"false");});})(document.currentScript.parentNode);</script>
   </header>
 
   <main class="content-page">
