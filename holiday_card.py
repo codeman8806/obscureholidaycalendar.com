@@ -131,6 +131,7 @@ def critical_css(index):
     .cal-body .eyebrow {{ margin: 0 0 4px; color: var(--acc-label); font-size: 11px; letter-spacing: 1.8px; font-weight: 700; text-transform: uppercase; }}
     .holiday-title {{ margin: 0 110px 8px 0; font-family: "Fraunces", Georgia, serif; font-weight: 800; font-size: clamp(1.9rem, 1.6vw + 1.4rem, 2.6rem); line-height: 1.1; color: var(--ink); overflow-wrap: anywhere; }}
     .holiday-title .holiday-emoji {{ display: none; }}
+    .cal-tagline {{ margin: 0 0 14px; max-width: 46ch; font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: 1.22rem; line-height: 1.4; color: var(--acc-label); text-wrap: pretty; }}
   </style>"""
 
 

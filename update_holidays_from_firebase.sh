@@ -75,3 +75,6 @@ python3 "$ROOT/build_game_puzzles.py"
 
 # Rebuild the calendar subscription feeds (calendar/*.ics) and the embed widget data (embed/days.json).
 python3 "$ROOT/build_feeds.py"
+
+# Put each holiday's tagline on its page (card lead line + meta/og descriptions). Idempotent.
+python3 "$ROOT/apply_taglines.py"

@@ -6,7 +6,8 @@ script rewrites only them (nothing else on the page):
 
   - <title>, og:title, twitter:title   "National Cookie Day 2027 (Dec 4): History & Ideas"
   - meta / og / twitter description     "National Cookie Day 2027 is Saturday, December 4. ..."
-    plus the Article and WebPage JSON-LD "description" (kept equal to the meta description)
+    plus the Article and WebPage JSON-LD "description" (kept equal to the meta description);
+    a holiday with a tagline gets it in the descriptions and under the card's <h1> (apply_taglines.py)
   - the answer box under the date pills <p class="date-answer">When is ... 2027? ...</p>
   - the FAQ "When is ...?" answer, visible and in the FAQPage JSON-LD:
     "... each year. In 2027 it falls on Saturday, December 4."
@@ -214,9 +215,14 @@ def process(path, slug, dates, floating, year, pos=None):
     ov = re.search(r'id="overview">\s*<h2>Overview</h2>\s*<p>(.*?)</p>', s, re.S)
     ov_text = html.unescape(re.sub(r"<[^>]+>", "", ov.group(1))).strip() if ov else ""
     new_desc = f"{html.unescape(lead)} {DESC_TAIL}" if sp else build_desc(html.unescape(lead), old_desc, ov_text)
+    # A holiday with a tagline (apply_taglines.py): it leads the card and the descriptions.
+    import apply_taglines
+    new_desc, social_desc = apply_taglines.describe(slug, html.unescape(lead), new_desc)
+    s = apply_taglines.set_card_line(s, slug)
     new_attr = attr(new_desc)
-    for key, prop in (("description", False), ("og:description", True), ("twitter:description", False)):
-        s, _ = set_meta(s, key, new_attr, prop)
+    for key, prop, value in (("description", False, new_attr), ("og:description", True, attr(social_desc)),
+                             ("twitter:description", False, attr(social_desc))):
+        s, _ = set_meta(s, key, value, prop)
     new_json = json.dumps(new_desc, ensure_ascii=False)
 
     def ld_block(m):

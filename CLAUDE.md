@@ -21,6 +21,7 @@ This repo is the public website (www.obscureholidaycalendar.com, served from Git
    ./update_holidays_from_firebase.sh
    ```
    This updates `holidays.json`, `bot/holidays.json` and `slack-bot/holidays.json`, writes a `holidays_snapshot_*.json`, **and rebuilds the Holidle puzzles** (`play/puzzles.json`). Existing puzzle numbers never change; new holidays join the end of the queue.
+   It also runs `apply_taglines.py` (see "Taglines" below), so a new batch of taglines lands on the pages; review and commit those page changes too.
 3. **Hand-write the page** `holiday/<slug>/index.html` by copying a current holiday page as the template, with researched content.
    - Pages are hand-maintained. The old generators were deleted on purpose; don't recreate them.
    - Then run `python3 refresh_holiday_dates.py <coming year>`: besides the title/date bits it redraws the copied calendar page card (weekday, day number, month, the day's colors) for the new page's date.
@@ -36,6 +37,18 @@ This repo is the public website (www.obscureholidaycalendar.com, served from Git
 5. **Commit and push.** Commit only the files from this change. Leave unrelated work-in-progress uncommitted; see "Paused work" below.
 
 Mobile apps need no rebuild for a new holiday; they read Firebase directly.
+
+## Taglines (2026-12-28)
+
+- Holidays in Firebase can have an optional `tagline`: a punchy one-liner (≤ ~140 characters), added in batches (Dec 29–Feb 28 first). The `description` paragraph stays as it is.
+- **`apply_taglines.py`** (idempotent; the sync script runs it) puts each tagline on its page, matched by slug:
+  - a `<p class="cal-tagline">` lead line right under the card's `<h1>` (styled by `.cal-tagline` in `holiday_card.critical_css()`: Fraunces, the day's `--acc-label`);
+  - meta description `<date sentence> <tagline>` when that fits in 160 characters, else the tagline alone (the title keeps the year and date); the Article/WebPage JSON-LD `description` matches it;
+  - og:description and twitter:description = the tagline.
+  - A holiday that loses its tagline gets the old description back and no lead line.
+- The logic lives in `refresh_holiday_dates.process()`, so the December date refresh keeps taglines. `apply_taglines.py` runs that for every page at the year the page already shows, so it never moves a page to a new year.
+- For a new hand-written page: run `refresh_holiday_dates.py` as usual; it adds the tagline too.
+- The apps show the tagline under the holiday name on the Today card ("Tell me more" reveals the description and fun facts). The apps' notifications, widgets, share cards (and Siri/Spotlight on iOS) prefer it over the description.
 
 ## Holidle (daily game), live since 2026-12-07
 
