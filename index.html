@@ -137,7 +137,7 @@
 }
   </script>
 
-  <link rel="stylesheet" href="/styles.css?v=20261223">
+  <link rel="stylesheet" href="/styles.css?v=20261227">
   <style>
     :root {
       --home-bg: #f4edff;
@@ -506,6 +506,12 @@
     .home-bots .section-heading {
       text-align: center;
     }
+    /* Phones: the Slack/Discord banner sits under the hero, so the fold shows today's holiday first. */
+    .bot-banner--after-hero { display: none; }
+    @media (max-width: 720px) {
+      .bot-banner--top { display: none; }
+      .bot-banner--after-hero { display: flex; order: 0; margin: -24px 0 0; }
+    }
     .reveal {
       opacity: 0;
       transform: translateY(18px);
@@ -607,7 +613,7 @@
 </head>
 <body class="modern page home">
   <header class="site-header">
-    <div class="bot-banner">
+    <div class="bot-banner bot-banner--top">
       <span>Now available for Slack and Discord</span>
       <a class="bot-banner-link" href="/slack-bot/">
         <img class="bot-banner-badge" src="https://platform.slack-edge.com/img/add_to_slack.png" alt="Add to Slack" />
@@ -617,7 +623,7 @@
       </a>
     </div>
     <a class="brand" href="/">
-      <img src="/assets/app-icon.png" alt="Obscure Holiday Calendar icon" class="brand-mark" />
+      <img src="/assets/app-icon-96.webp" alt="Obscure Holiday Calendar icon" class="brand-mark" width="46" height="46" />
       <div class="brand-text">
         <span class="brand-name">Obscure Holiday Calendar</span>
         <span class="brand-tagline">Daily fun, weird, and wonderful observances</span>
@@ -627,20 +633,19 @@
       <a href="/holiday/">Holidays</a>
       <a href="/articles/">Articles</a>
       <a href="/play/">Holidle</a>
+      <a href="/marketing-calendar/">2027 Marketing Calendar</a>
       <a href="/discord-bot/">Discord</a>
       <a href="/slack-bot/">Slack</a>
-      <a class="ig-link" href="https://instagram.com/obscureholidaycalendar" target="_blank" rel="noopener">Instagram</a>
       <a class="shop-link" href="https://shop.obscureholidaycalendar.com/" target="_blank" rel="noopener">Shop</a>
       <a href="/about/">About</a>
       <a href="/contact/">Contact</a>
-      <a href="/privacy/">Privacy</a>
     </nav>
   </header>
 
   
   <main id="main" class="page-wrap">
     <article class="home-shell">
-      <section class="home-hero reveal">
+      <section class="home-hero">
         <div class="hero-copy">
           <span class="hero-kicker">Daily fun holidays</span>
           <h1>Today’s weird &amp; obscure holidays</h1>
@@ -662,6 +667,15 @@
           </div>
         </div>
       </section>
+      <div class="bot-banner bot-banner--after-hero">
+        <span>Now available for Slack and Discord</span>
+        <a class="bot-banner-link" href="/slack-bot/">
+          <img class="bot-banner-badge" src="https://platform.slack-edge.com/img/add_to_slack.png" alt="Add to Slack" />
+        </a>
+        <a class="bot-banner-link" href="/discord-bot/">
+          <img class="bot-banner-badge" src="/assets/brands/chat-badge.svg" alt="Add to Discord" />
+        </a>
+      </div>
 
       <aside class="holidle-promo holidle-promo--home" aria-labelledby="holidle-promo-title" data-holidle-teaser="home_teaser">
         <span class="holidle-promo-emoji" id="holidle-emoji" aria-hidden="true">❓</span>
@@ -683,7 +697,7 @@
         <img class="po-promo-icon" src="/assets/brands/puzzle-otters.png" alt="" width="56" height="56" loading="lazy">
         <div class="po-promo-text">
           <strong>Like puzzles? Meet Puzzle Otters</strong>
-          <span>Every day it turns one of these fun holidays into four quick puzzles: a word search, a mini crossword and more. Solve them with friends, race, or start a league. Free from the makers of this calendar.</span>
+          <span>Every day it turns one of these fun holidays into three quick puzzles (Otter Trail, Otter Guess and Otter Pond), plus a bonus board. Solve them with friends, race, or start a league. Free from the makers of this calendar.</span>
         </div>
         <div class="po-promo-links">
           <a class="po-promo-btn" href="https://puzzleotters.com/daily?utm_source=obscureholidaycalendar&amp;utm_medium=referral&amp;utm_campaign=home" data-po-promo="web">Play free</a>
@@ -876,6 +890,7 @@
       <a href="/holiday/#December">December</a>
       <a href="/about/">About</a>
       <a href="/contact/">Contact</a>
+      <a href="https://instagram.com/obscureholidaycalendar" target="_blank" rel="noopener">Instagram</a>
       <a href="/privacy/">Privacy</a>
       <a href="/press/">Press</a>
       <a href="/discord-bot/">Discord Bot</a>
