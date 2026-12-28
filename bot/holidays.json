@@ -13,7 +13,8 @@
           "In Spain, it's customary to eat 12 grapes at each stroke of midnight on New Year's Eve, one for each month of good luck in the coming year."
         ],
         "name": "New Year's Day",
-        "slug": "new-years-day"
+        "slug": "new-years-day",
+        "tagline": "Happy new year! Fireworks, resolutions, a fresh calendar: it's all yours. What's the first good thing you'll do with it?"
       },
       {
         "date": "01-01",
@@ -28,7 +29,8 @@
           "While not officially recognized by any government, its observance is a widely acknowledged global phenomenon."
         ],
         "name": "National Hangover Day",
-        "slug": "national-hangover-day"
+        "slug": "national-hangover-day",
+        "tagline": "Curtains closed, water bottle in hand. Today's only job is a slow, quiet start to the year."
       }
     ],
     "01-02": [
@@ -44,7 +46,8 @@
           "Popular ways to celebrate include re-reading favorite sci-fi books, binging sci-fi movies or TV shows, visiting science museums, or engaging in discussions about the future of technology and humanity."
         ],
         "name": "Science Fiction Day",
-        "slug": "science-fiction-day"
+        "slug": "science-fiction-day",
+        "tagline": "Happy birthday, Isaac Asimov! Celebrate with a sci-fi book, movie, or show, and imagine the future for a while."
       },
       {
         "date": "01-02",
@@ -58,7 +61,8 @@
           "Buffets can significantly reduce food waste in restaurants by allowing diners to take only what they intend to eat, though over-serving can also lead to waste."
         ],
         "name": "National Buffet Day",
-        "slug": "national-buffet-day"
+        "slug": "national-buffet-day",
+        "tagline": "All you can eat, in any order you like. Dessert first? Nobody's judging today."
       }
     ],
     "01-03": [
@@ -74,7 +78,8 @@
           "Celebrating 'Women Rock!' can involve supporting women-owned businesses, advocating for gender equality, or simply recognizing the 'rockstar' women in your own life."
         ],
         "name": "Women Rock! Day",
-        "slug": "women-rock-day"
+        "slug": "women-rock-day",
+        "tagline": "Here's to the women who break barriers. Tell one who inspires you exactly why she rocks."
       },
       {
         "date": "01-03",
@@ -86,7 +91,8 @@
           "Fruitcakes are notoriously dense and durable, with some historical examples reportedly lasting for decades or even over a century, making them surprisingly resilient projectiles."
         ],
         "name": "Fruitcake Toss Day",
-        "slug": "fruitcake-toss-day"
+        "slug": "fruitcake-toss-day",
+        "tagline": "Still got that holiday fruitcake? Today you have permission to toss it. Some folks even hold tossing contests."
       }
     ],
     "01-04": [
@@ -103,7 +109,8 @@
           "The observance of World Braille Day emphasizes the critical role Braille plays in literacy, independence, and equal access to information for people with visual impairments worldwide."
         ],
         "name": "World Braille Day",
-        "slug": "world-braille-day"
+        "slug": "world-braille-day",
+        "tagline": "Today honors Louis Braille's birthday and the six-dot code that lets blind and partially sighted people read and write."
       },
       {
         "date": "01-04",
@@ -115,7 +122,8 @@
           "Americans consume over 6 billion pounds of pasta annually, with spaghetti consistently ranking among the most popular varieties."
         ],
         "name": "National Spaghetti Day",
-        "slug": "national-spaghetti-day"
+        "slug": "national-spaghetti-day",
+        "tagline": "Marinara, Bolognese, or carbonara? Twirl a big forkful of spaghetti tonight and share the pot."
       }
     ],
     "01-05": [
@@ -132,7 +140,8 @@
           "The longest-living bird on record is a major Mitchell's cockatoo named 'Cookie' who lived to be 82 years old at Brookfield Zoo in Illinois."
         ],
         "name": "National Bird Day",
-        "slug": "national-bird-day"
+        "slug": "national-bird-day",
+        "tagline": "Look up and listen. Today celebrates birds of every feather and the people working to protect them."
       },
       {
         "date": "01-05",
@@ -147,7 +156,8 @@
           "The world record for the largest dollop of whipped cream was over 1.7 metric tons, created in Wisconsin, USA."
         ],
         "name": "National Whipped Cream Day",
-        "slug": "national-whipped-cream-day"
+        "slug": "national-whipped-cream-day",
+        "tagline": "Pile it on cocoa, pie, or straight from the can. It's also the birthday of Reddi-wip inventor Aaron \"Bunny\" Lapin."
       }
     ],
     "01-06": [
@@ -164,7 +174,8 @@
           "The total amount of digital data created, captured, copied, and consumed globally is projected to reach over 180 zettabytes by 2025."
         ],
         "name": "National Technology Day",
-        "slug": "national-technology-day"
+        "slug": "national-technology-day",
+        "tagline": "Look around: almost everything you touch is technology. Take a minute to marvel at how far we've come and where we're headed."
       },
       {
         "date": "01-06",
@@ -179,7 +190,8 @@
           "In some cultures, communal cuddling or shared warmth is a traditional way to bond and brave the cold."
         ],
         "name": "Cuddle Up Day",
-        "slug": "cuddle-up-day"
+        "slug": "cuddle-up-day",
+        "tagline": "Grab a loved one, a pet, or a cozy blanket. It's cold out, and today's whole plan is to snuggle."
       }
     ],
     "01-07": [
@@ -196,7 +208,8 @@
           "Fossils, which provide clues to ancient life, are typically preserved within sedimentary rocks."
         ],
         "name": "Old Rock Day",
-        "slug": "old-rock-day"
+        "slug": "old-rock-day",
+        "tagline": "That pebble in your yard has been around a very long time. Pick up a rock today and wonder where it's been."
       },
       {
         "date": "01-07",
@@ -211,7 +224,8 @@
           "Despite its foreign origin, tempura has become an iconic and integral part of Japanese cuisine."
         ],
         "name": "National Tempura Day",
-        "slug": "national-tempura-day"
+        "slug": "national-tempura-day",
+        "tagline": "Light batter, a quick fry, that perfect crunch. Treat yourself to Japanese tempura, shrimp or veggie."
       }
     ],
     "01-08": [
@@ -227,7 +241,8 @@
           "Earth's rotation is responsible for the alternating cycle of day and night, the Coriolis effect that influences ocean currents and weather patterns, and the slight bulge at the equator."
         ],
         "name": "Earth's Rotation Day",
-        "slug": "earths-rotation-day"
+        "slug": "earths-rotation-day",
+        "tagline": "Feeling dizzy? You should be. In 1851 Léon Foucault used a pendulum to prove Earth spins, and it hasn't stopped since."
       },
       {
         "date": "01-08",
@@ -242,7 +257,8 @@
           "Many bubble bath products include essential oils like lavender or chamomile to enhance the relaxing experience."
         ],
         "name": "Bubble Bath Day",
-        "slug": "bubble-bath-day"
+        "slug": "bubble-bath-day",
+        "tagline": "Run the water warm, add way too many bubbles, and let the day's stress float away."
       }
     ],
     "01-09": [
@@ -258,7 +274,8 @@
           "It's a day to also remember the K9 officers and other service animals who play vital roles in law enforcement."
         ],
         "name": "National Law Enforcement Appreciation Day",
-        "slug": "national-law-enforcement-appreciation-day"
+        "slug": "national-law-enforcement-appreciation-day",
+        "tagline": "A thank-you goes a long way. Today honors the officers who keep communities safe and remembers those who fell in the line of duty."
       },
       {
         "date": "01-09",
@@ -272,7 +289,8 @@
           "The first known systematic study of electricity began with Thales of Miletus, who observed that rubbing amber could attract light objects."
         ],
         "name": "Static Electricity Day",
-        "slug": "static-electricity-day"
+        "slug": "static-electricity-day",
+        "tagline": "Shuffle in socks, touch a doorknob, zap! Rub a balloon on your hair today and watch invisible forces at work."
       }
     ],
     "01-10": [
@@ -288,7 +306,8 @@
           "While not an officially recognized federal holiday, Houseplant Appreciation Day has gained significant traction and celebration within gardening communities and plant enthusiasts."
         ],
         "name": "Houseplant Appreciation Day",
-        "slug": "houseplant-appreciation-day"
+        "slug": "houseplant-appreciation-day",
+        "tagline": "Your leafy roommates work hard. Give them a drink, a dusting, or a bigger pot today."
       },
       {
         "date": "01-10",
@@ -302,7 +321,8 @@
           "Embracing one's peculiarities can lead to greater self-acceptance and foster an appreciation for diversity in others."
         ],
         "name": "Peculiar People Day",
-        "slug": "peculiar-people-day"
+        "slug": "peculiar-people-day",
+        "tagline": "Your quirks are your superpower. Let your weird flag fly, and celebrate the wonderfully odd people you love."
       }
     ],
     "01-11": [
@@ -319,7 +339,8 @@
           "In many cultures, milk is considered a symbol of purity, nourishment, and prosperity, playing a significant role in various traditions and festivals."
         ],
         "name": "National Milk Day",
-        "slug": "national-milk-day"
+        "slug": "national-milk-day",
+        "tagline": "In 1878, milk first arrived at doorsteps in sterilized glass bottles. Raise a glass today, and thank a dairy farmer."
       },
       {
         "date": "01-11",
@@ -332,7 +353,8 @@
           "The international distress signal 'SOS' (…---…) is arguably the most famous Morse code sequence, standardized in 1908."
         ],
         "name": "Learn Your Name in Morse Code Day",
-        "slug": "learn-your-name-in-morse-code-day"
+        "slug": "learn-your-name-in-morse-code-day",
+        "tagline": "Dot, dash, you! Look up your name in Morse code and tap it out on the table."
       }
     ],
     "01-12": [
@@ -349,7 +371,8 @@
           "Many pharmacists specialize in various fields, including clinical pharmacy, nuclear pharmacy, compounding, and pharmaceutical research."
         ],
         "name": "National Pharmacist Day",
-        "slug": "national-pharmacist-day"
+        "slug": "national-pharmacist-day",
+        "tagline": "Your pharmacist keeps your medicine safe and answers all your questions. Today's a great day to say thanks."
       },
       {
         "date": "01-12",
@@ -364,7 +387,8 @@
           "The 'five o'clock tea' tradition was popularized by Anna, the 7th Duchess of Bedford, in the 1840s."
         ],
         "name": "National Hot Tea Day",
-        "slug": "national-hot-tea-day"
+        "slug": "national-hot-tea-day",
+        "tagline": "Put the kettle on. Try a new blend, wrap your hands around the mug, and warm up."
       }
     ],
     "01-13": [
@@ -381,7 +405,8 @@
           "The observance fosters a deeper understanding of the Korean American experience and promotes cross-cultural appreciation."
         ],
         "name": "Korean American Day",
-        "slug": "korean-american-day"
+        "slug": "korean-american-day",
+        "tagline": "In 1903 the first Korean immigrants arrived in the U.S. Today celebrates the culture and contributions of Korean Americans."
       },
       {
         "date": "01-13",
@@ -396,7 +421,8 @@
           "Rubber ducks are popular collectibles, with some rare versions fetching high prices."
         ],
         "name": "National Rubber Ducky Day",
-        "slug": "national-rubber-ducky-day"
+        "slug": "national-rubber-ducky-day",
+        "tagline": "Squeak! Today honors the little yellow duck that made bath time fun for generations. Give yours a float."
       }
     ],
     "01-14": [
@@ -412,7 +438,8 @@
           "Social media platforms like Instagram and TikTok see a significant increase in adorable pet costume photos shared on this day."
         ],
         "name": "Dress Up Your Pet Day",
-        "slug": "dress-up-your-pet-day"
+        "slug": "dress-up-your-pet-day",
+        "tagline": "Tiny hat? Cozy sweater? Dress up your pet (only if they're comfy with it) and share the photos."
       },
       {
         "date": "01-14",
@@ -427,7 +454,8 @@
           "Organizing can be a mindful activity, allowing you to reflect on your belongings and habits."
         ],
         "name": "Organize Your Home Day",
-        "slug": "organize-your-home-day"
+        "slug": "organize-your-home-day",
+        "tagline": "Pick one drawer, closet, or shelf and conquer it. A tidier home is a calmer home."
       }
     ],
     "01-15": [
@@ -443,7 +471,8 @@
           "The world's largest hat is over 14 feet tall and was created in 2018 for National Hat Day celebrations in Texas."
         ],
         "name": "National Hat Day",
-        "slug": "national-hat-day"
+        "slug": "national-hat-day",
+        "tagline": "Top hat, ball cap, or beanie: wear your favorite hat everywhere today. Bonus points for style."
       },
       {
         "date": "01-15",
@@ -457,7 +486,8 @@
           "Wikipedia operates under a model of open collaboration, allowing anyone with internet access to write and edit articles."
         ],
         "name": "Wikipedia Day",
-        "slug": "wikipedia-day"
+        "slug": "wikipedia-day",
+        "tagline": "Happy birthday, Wikipedia! It launched in 2001. Thank the volunteers, then get lost in a few random articles."
       }
     ],
     "01-16": [
@@ -471,7 +501,8 @@
           "It has been listed in Chase's Calendar of Events since 1973, granting it unofficial recognition."
         ],
         "name": "National Nothing Day",
-        "slug": "national-nothing-day"
+        "slug": "national-nothing-day",
+        "tagline": "Columnist Harold Coffin proposed one day a year to do absolutely nothing. Today's the day. Carry on."
       },
       {
         "date": "01-16",
@@ -483,7 +514,8 @@
           "Activities on this day often include reading dragon stories, watching films featuring dragons, or learning about dragon mythology."
         ],
         "name": "Appreciate a Dragon Day",
-        "slug": "appreciate-a-dragon-day"
+        "slug": "appreciate-a-dragon-day",
+        "tagline": "From wise guardians in Eastern lore to fire-breathing beasts in Western tales, dragons rule today. Read, draw, or roar."
       }
     ],
     "01-17": [
@@ -498,7 +530,8 @@
           "Annually, the USPTO (United States Patent and Trademark Office) often recognizes and celebrates young inventors around this time."
         ],
         "name": "Kid Inventors' Day",
-        "slug": "kid-inventors-day"
+        "slug": "kid-inventors-day",
+        "tagline": "Got a wild idea? Kids have invented amazing things. Grab some cardboard and tape and build yours today."
       },
       {
         "date": "01-17",
@@ -510,7 +543,8 @@
           "Popeye was originally created by Elzie Crisler Segar for King Features Syndicate."
         ],
         "name": "Popeye's Birthday",
-        "slug": "popeye-s-birthday"
+        "slug": "popeye-s-birthday",
+        "tagline": "Pass the spinach! Popeye the Sailor first appeared in E.C. Segar's Thimble Theatre comic strip in 1929."
       }
     ],
     "01-18": [
@@ -524,7 +558,8 @@
           "Roget's original thesaurus, first published in 1852, listed words not alphabetically but by concept and meaning."
         ],
         "name": "Thesaurus Day",
-        "slug": "thesaurus-day"
+        "slug": "thesaurus-day",
+        "tagline": "Fantastic, superb, splendid! Celebrate Peter Mark Roget's birthday by swapping a tired word for a fresh one."
       },
       {
         "date": "01-18",
@@ -536,7 +571,8 @@
           "Many of the characters, including Pooh, Piglet, Eeyore, Kanga, Roo, and Tigger, were based on Christopher Robin Milne's actual stuffed animals."
         ],
         "name": "Winnie the Pooh Day",
-        "slug": "winnie-the-pooh-day"
+        "slug": "winnie-the-pooh-day",
+        "tagline": "Oh, bother! It's A.A. Milne's birthday. Visit the Hundred Acre Wood with a Pooh story and a little honey."
       }
     ],
     "01-19": [
@@ -550,7 +586,8 @@
           "The characteristic 'pop' occurs when a popcorn kernel is heated; the moisture inside turns to steam, creating immense pressure that eventually causes the kernel to burst open and turn inside out."
         ],
         "name": "National Popcorn Day",
-        "slug": "national-popcorn-day"
+        "slug": "national-popcorn-day",
+        "tagline": "Butter, caramel, or cheese? Pop a big bowl of one of the world's oldest snacks and start a movie."
       },
       {
         "date": "01-19",
@@ -563,7 +600,8 @@
           "The first practical can opener was patented in 1855 in England by Robert Yeates, and in 1858 in the United States by Ezra Warner."
         ],
         "name": "Tin Can Day",
-        "slug": "tin-can-day"
+        "slug": "tin-can-day",
+        "tagline": "Peter Durand got the tin can patent in 1810, and food has traveled the world ever since. Thank your pantry today."
       }
     ],
     "01-20": [
@@ -577,7 +615,8 @@
           "Reportedly the world's most expensive cheese, 'Pule' from Serbia is made from Balkan donkey milk and can cost around $600 per pound, reflecting its rarity and labor-intensive production."
         ],
         "name": "National Cheese Lovers Day",
-        "slug": "national-cheese-lovers-day"
+        "slug": "national-cheese-lovers-day",
+        "tagline": "Cheddar, brie, blue, mozzarella... Today's a fine excuse to build the cheese board of your dreams."
       },
       {
         "date": "01-20",
@@ -590,7 +629,8 @@
           "Penguins can drink saltwater because they have a special gland above their eyes that filters out salt from their bloodstream."
         ],
         "name": "Penguin Awareness Day",
-        "slug": "penguin-awareness-day"
+        "slug": "penguin-awareness-day",
+        "tagline": "Waddle over and learn about penguins, flightless birds facing threats like climate change and overfishing. They need fans."
       }
     ],
     "01-21": [
@@ -607,7 +647,8 @@
           "You don't need to ask permission to hug on National Hugging Day, but always ensure the recipient is comfortable with a hug."
         ],
         "name": "National Hugging Day",
-        "slug": "national-hugging-day"
+        "slug": "national-hugging-day",
+        "tagline": "Hugs can lower stress and lift your mood. Share a warm one with family and friends today (ask first!)."
       },
       {
         "date": "01-21",
@@ -622,7 +663,8 @@
           "Their front teeth continuously grow throughout their lives, which is why they must constantly gnaw on things to keep them at a manageable length."
         ],
         "name": "Squirrel Appreciation Day",
-        "slug": "squirrel-appreciation-day"
+        "slug": "squirrel-appreciation-day",
+        "tagline": "Those busy, bushy-tailed nut stashers help plant forests. Watch some squirrel antics today and enjoy the show."
       }
     ],
     "01-22": [
@@ -638,7 +680,8 @@
           "Many feline behaviors, like slow blinking or head bunting, are actual forms of communication, often conveying trust and affection, serving as their 'questions' of connection."
         ],
         "name": "National Answer Your Cat's Questions Day",
-        "slug": "national-answer-your-cat-s-questions-day"
+        "slug": "national-answer-your-cat-s-questions-day",
+        "tagline": "Your cat has been staring at you. It has questions. Try answering with extra play, treats, and attention."
       },
       {
         "date": "01-22",
@@ -652,7 +695,8 @@
           "Some people choose to volunteer or perform acts of service on this day, extending their celebration of life to benefit others in their community."
         ],
         "name": "Celebration of Life Day",
-        "slug": "celebration-of-life-day"
+        "slug": "celebration-of-life-day",
+        "tagline": "You're here, and that's worth celebrating. Hug someone you love, do something kind, and soak up the good stuff."
       }
     ],
     "01-23": [
@@ -666,7 +710,8 @@
           "The word 'pie' is widely believed to have originated from the magpie bird, known for collecting various items, akin to the diverse fillings found in pies."
         ],
         "name": "National Pie Day",
-        "slug": "national-pie-day"
+        "slug": "national-pie-day",
+        "tagline": "Apple, pecan, or chicken pot? Sweet or savory, any pie counts today. Bake one, share one, or just eat one."
       },
       {
         "date": "01-23",
@@ -678,7 +723,8 @@
           "Regular measurement helps ensure a better shoe fit, which can improve posture, reduce joint strain, and enhance overall comfort."
         ],
         "name": "National Measure Your Feet Day",
-        "slug": "national-measure-your-feet-day"
+        "slug": "national-measure-your-feet-day",
+        "tagline": "Feet can change size over time. Grab a ruler, measure up, and make sure your shoes still fit."
       }
     ],
     "01-24": [
@@ -695,7 +741,8 @@
           "Some sources suggest the holiday was started by Kathy Chamberlin and Deborah Hoffman in New Hampshire."
         ],
         "name": "National Compliment Day",
-        "slug": "national-compliment-day"
+        "slug": "national-compliment-day",
+        "tagline": "Notice something great about someone? Say it out loud. A sincere compliment can make their whole day."
       },
       {
         "date": "01-24",
@@ -710,7 +757,8 @@
           "The sound of laughter can be contagious, often triggering laughter in others even if they don't know the reason for it."
         ],
         "name": "Global Belly Laugh Day",
-        "slug": "global-belly-laugh-day"
+        "slug": "global-belly-laugh-day",
+        "tagline": "Find the funniest thing you can and laugh until your sides hurt. It's good for your mood, and better shared."
       }
     ],
     "01-25": [
@@ -724,7 +772,8 @@
           "The concept of 'Opposite Day' is a recurring theme in popular culture, featuring in children's books, television shows, and movies to highlight its playful paradoxes."
         ],
         "name": "Opposite Day",
-        "slug": "opposite-day"
+        "slug": "opposite-day",
+        "tagline": "Today is definitely not Opposite Day. Say the reverse of what you mean, and have zero fun doing it."
       },
       {
         "date": "01-25",
@@ -736,7 +785,8 @@
           "Traditionally, Irish coffee is enjoyed without stirring, allowing drinkers to sip the hot coffee and whiskey mixture through the cool, unsweetened cream."
         ],
         "name": "Irish Coffee Day",
-        "slug": "irish-coffee-day"
+        "slug": "irish-coffee-day",
+        "tagline": "Hot coffee, Irish whiskey, sugar, and a crown of cream. A grown-up warmer for a cold January night."
       }
     ],
     "01-26": [
@@ -752,7 +802,8 @@
           "One of the largest citizenship ceremonies in the country takes place on Australia Day, welcoming new Australians."
         ],
         "name": "Australia Day",
-        "slug": "australia-day"
+        "slug": "australia-day",
+        "tagline": "Australia's national day marks the First Fleet's 1788 arrival. Many celebrate; many Indigenous Australians mourn it as Invasion Day."
       },
       {
         "date": "01-26",
@@ -766,7 +817,8 @@
           "Many people use this day to plan a special date, prepare a favorite meal, or simply spend quality time together."
         ],
         "name": "Spouse's Day",
-        "slug": "spouse-s-day"
+        "slug": "spouse-s-day",
+        "tagline": "Tell your spouse or partner thanks for all the little things. A note, a favorite meal, or a long hug works."
       }
     ],
     "01-27": [
@@ -782,7 +834,8 @@
           "In the U.S., chocolate cake is the most popular cake flavor, followed closely by vanilla."
         ],
         "name": "Chocolate Cake Day",
-        "slug": "chocolate-cake-day"
+        "slug": "chocolate-cake-day",
+        "tagline": "Rich, fudgy, layered with frosting. Homemade or bakery-bought, today calls for a slice of chocolate cake."
       },
       {
         "date": "01-27",
@@ -796,7 +849,8 @@
           "Some companies acknowledge this day by hosting wellness programs focused on stress relief and work-life balance."
         ],
         "name": "Punch the Clock Day",
-        "slug": "punch-the-clock-day"
+        "slug": "punch-the-clock-day",
+        "tagline": "Clock in, clock out, and give yourself a nod for the daily grind. Then take a real break. You earned it."
       }
     ],
     "01-28": [
@@ -813,7 +867,8 @@
           "Understanding privacy policies, using strong passwords, and enabling two-factor authentication are key practices promoted on this day."
         ],
         "name": "Data Privacy Day",
-        "slug": "data-privacy-day"
+        "slug": "data-privacy-day",
+        "tagline": "Who knows your passwords, location, and birthday? Take ten minutes today to check your privacy settings."
       },
       {
         "date": "01-28",
@@ -828,7 +883,8 @@
           "The first LEGO minifigure with posable arms and legs was introduced in 1978."
         ],
         "name": "International LEGO Day",
-        "slug": "international-lego-day"
+        "slug": "international-lego-day",
+        "tagline": "Dump out the bricks and build something nobody's ever seen. Bonus points if you don't step on any."
       }
     ],
     "01-29": [
@@ -845,7 +901,8 @@
           "Many public libraries and community centers host puzzle-solving events and competitions on National Puzzle Day."
         ],
         "name": "National Puzzle Day",
-        "slug": "national-puzzle-day"
+        "slug": "national-puzzle-day",
+        "tagline": "Jigsaw, crossword, sudoku, or logic puzzle? Pick one and enjoy that sweet click of the last piece."
       },
       {
         "date": "01-29",
@@ -857,7 +914,8 @@
           "Unlike tortilla chips, which are typically made from masa (nixtamalized corn dough), traditional corn chips are often made from a finely ground cornmeal mixture, giving them a distinct texture and flavor."
         ],
         "name": "Corn Chip Day",
-        "slug": "corn-chip-day"
+        "slug": "corn-chip-day",
+        "tagline": "Crunch time! Grab your favorite corn chips, plain or seasoned, and find something to dip them in."
       }
     ],
     "01-30": [
@@ -871,7 +929,8 @@
           "The buttery, flaky croissant we know today is a distinctly French invention, developed in Parisian bakeries in the 19th century, evolving from its plainer Austrian predecessor."
         ],
         "name": "National Croissant Day",
-        "slug": "national-croissant-day"
+        "slug": "national-croissant-day",
+        "tagline": "Flaky, buttery, and a little messy. Brush off the crumbs and enjoy a croissant, plain or filled."
       },
       {
         "date": "01-30",
@@ -883,7 +942,8 @@
           "The 'inane' aspect of the holiday often refers to the quirky, comedic, or overly dramatic outgoing messages people would record on their machines before the advent of digital voicemail."
         ],
         "name": "National Inane Answering Machine Day",
-        "slug": "national-inane-answering-machine-day"
+        "slug": "national-inane-answering-machine-day",
+        "tagline": "Hi, you've reached... today! Record the silliest voicemail greeting you can and see who notices."
       }
     ],
     "01-31": [
@@ -897,7 +957,8 @@
           "There is no clear historical origin for Backward Day; it is largely considered a modern, grassroots tradition."
         ],
         "name": "Backward Day",
-        "slug": "backward-day"
+        "slug": "backward-day",
+        "tagline": "Wear your shirt backward, walk backward, eat dessert first. !yad nuf a evaH"
       },
       {
         "date": "01-31",
@@ -909,7 +970,8 @@
           "Engaging with art has been shown to reduce stress, promote critical thinking, and foster empathy and understanding of different perspectives."
         ],
         "name": "Inspire Your Heart With Art Day",
-        "slug": "inspire-your-heart-with-art-day"
+        "slug": "inspire-your-heart-with-art-day",
+        "tagline": "Visit a museum, doodle in a notebook, or just stare at a painting a while. Let some art move you today."
       }
     ],
     "02-01": [
@@ -925,7 +987,8 @@
           "Some studies suggest that consuming dark chocolate may help improve mood due to its ability to stimulate the production of endorphins."
         ],
         "name": "National Dark Chocolate Day",
-        "slug": "national-dark-chocolate-day"
+        "slug": "national-dark-chocolate-day",
+        "tagline": "Bittersweet and rich in antioxidants. Break off a square of dark chocolate and savor it slowly."
       },
       {
         "date": "02-01",
@@ -939,7 +1002,8 @@
           "Many experts recommend using two-factor authentication alongside strong passwords."
         ],
         "name": "Change Your Password Day",
-        "slug": "change-your-password-day"
+        "slug": "change-your-password-day",
+        "tagline": "Is your password still \"password123\"? Today's the day to swap in something strong for your important accounts."
       }
     ],
     "02-02": [
@@ -953,7 +1017,8 @@
           "The holiday gained significant popular awareness after the 1993 Bill Murray film \"Groundhog Day,\" which is set around the celebration in Punxsutawney, Pennsylvania."
         ],
         "name": "Groundhog Day",
-        "slug": "groundhog-day"
+        "slug": "groundhog-day",
+        "tagline": "Shadow or no shadow? If the groundhog sees it, six more weeks of winter. If not, an early spring. Fingers crossed!"
       },
       {
         "date": "02-02",
@@ -965,7 +1030,8 @@
           "Crêpes can be enjoyed with a vast array of fillings, from sweet options like sugar, jam, Nutella, or fruit, to savory choices like ham, cheese, eggs, or vegetables."
         ],
         "name": "Crepe Day",
-        "slug": "crepe-day"
+        "slug": "crepe-day",
+        "tagline": "In France it's La Chandeleur, and round golden crêpes stand in for the returning sun. Flip a few and fill them up."
       }
     ],
     "02-03": [
@@ -979,7 +1045,8 @@
           "The musicians chartered the plane to avoid a long, cold bus ride after their tour bus's heating system broke down during the \"Winter Dance Party\" tour."
         ],
         "name": "The Day the Music Died Day",
-        "slug": "the-day-the-music-died-day"
+        "slug": "the-day-the-music-died-day",
+        "tagline": "In 1959 a plane crash took Buddy Holly, Ritchie Valens, and the Big Bopper. Play their songs loud today."
       },
       {
         "date": "02-03",
@@ -991,7 +1058,8 @@
           "The world's largest carrot cake, weighing 8,247 pounds (3,741 kg), was baked in Oakhurst, California, in 2011, setting a Guinness World Record."
         ],
         "name": "Carrot Cake Day",
-        "slug": "carrot-cake-day"
+        "slug": "carrot-cake-day",
+        "tagline": "Carrots once sweetened cakes when sugar was scarce. Now cream cheese frosting helps too. Grab a slice."
       }
     ],
     "02-04": [
@@ -1005,7 +1073,8 @@
           "Stone soup is a classic European folktale illustrating cooperation, where hungry strangers persuade villagers to share food by collectively making a communal soup."
         ],
         "name": "National Homemade Soup Day",
-        "slug": "national-homemade-soup-day"
+        "slug": "national-homemade-soup-day",
+        "tagline": "Chop, simmer, stir, share. Make a big pot of your favorite soup and warm up somebody you love."
       },
       {
         "date": "02-04",
@@ -1017,7 +1086,8 @@
           "The concept of organized mail delivery dates back thousands of years, with systems established by ancient civilizations like the Egyptians and Romans."
         ],
         "name": "Thank a Mailman Day",
-        "slug": "thank-a-mailman-day"
+        "slug": "thank-a-mailman-day",
+        "tagline": "Rain or shine, your mail carrier shows up. Leave a thank-you note in the mailbox today."
       }
     ],
     "02-05": [
@@ -1031,7 +1101,8 @@
           "Globally, a jar of Nutella is sold approximately every 2.5 seconds, showcasing its widespread popularity."
         ],
         "name": "World Nutella Day",
-        "slug": "world-nutella-day"
+        "slug": "world-nutella-day",
+        "tagline": "Blogger Sara Rosso started this in 2007 so fans could share their hazelnut-cocoa love. Grab a spoon (or toast)."
       },
       {
         "date": "02-05",
@@ -1043,7 +1114,8 @@
           "The original fondue, dating back to the 18th century, was a savory dish made with melted cheese, not chocolate."
         ],
         "name": "Chocolate Fondue Day",
-        "slug": "chocolate-fondue-day"
+        "slug": "chocolate-fondue-day",
+        "tagline": "Strawberries, marshmallows, pretzels, dip! Gather your people around a pot of melted chocolate."
       }
     ],
     "02-06": [
@@ -1057,7 +1129,8 @@
           "Chopsticks vary significantly across cultures; Japanese chopsticks are typically shorter and pointed, Chinese chopsticks are longer and blunter, and Korean chopsticks are often flatter and made of metal."
         ],
         "name": "National Chopsticks Day",
-        "slug": "national-chopsticks-day"
+        "slug": "national-chopsticks-day",
+        "tagline": "Pick up a pair and practice your grip. Bonus challenge: eat a whole meal without a fork."
       },
       {
         "date": "02-06",
@@ -1069,7 +1142,8 @@
           "The self-serve model, allowing customers to choose their own flavors and toppings, was a key factor in the resurgence of frozen yogurt's popularity in the late 2000s."
         ],
         "name": "National Frozen Yogurt Day",
-        "slug": "national-frozen-yogurt-day"
+        "slug": "national-frozen-yogurt-day",
+        "tagline": "Creamy, tangy, and loaded with whatever toppings you like. Build your dream froyo cup today."
       }
     ],
     "02-07": [
@@ -1083,7 +1157,8 @@
           "The dish gained significant international fame after American silent film stars Mary Pickford and Douglas Fairbanks discovered it at Alfredo's restaurant in Rome and subsequently introduced it to Hollywood."
         ],
         "name": "National Fettuccine Alfredo Day",
-        "slug": "national-fettuccine-alfredo-day"
+        "slug": "national-fettuccine-alfredo-day",
+        "tagline": "Butter, Parmesan, and ribbons of fettuccine. Tonight's dinner is creamy, cozy, and very cheesy."
       },
       {
         "date": "02-07",
@@ -1095,7 +1170,8 @@
           "There are currently 118 confirmed elements on the Periodic Table, with efforts continuously underway to synthesize new ones."
         ],
         "name": "National Periodic Table Day",
-        "slug": "national-periodic-table-day"
+        "slug": "national-periodic-table-day",
+        "tagline": "Hydrogen, helium, and friends! Today honors John Newlands' 1865 Law of Octaves, an early step toward the periodic table."
       }
     ],
     "02-08": [
@@ -1112,7 +1188,8 @@
           "The largest kite ever officially flown measured 1,034 square meters (approximately 11,130 sq ft) and was launched in Kuwait."
         ],
         "name": "National Kite Flying Day",
-        "slug": "national-kite-flying-day"
+        "slug": "national-kite-flying-day",
+        "tagline": "Find a breezy spot, let out the string, and watch your kite dance. Kites once sent military signals, too!"
       },
       {
         "date": "02-08",
@@ -1126,7 +1203,8 @@
           "The world's largest potato, weighing 10 pounds, 14 ounces (4.98 kg), was grown by Peter Glazebrook in Nottinghamshire, UK, in 2011."
         ],
         "name": "National Potato Lovers Day",
-        "slug": "national-potato-lovers-day"
+        "slug": "national-potato-lovers-day",
+        "tagline": "Mashed, fried, baked, or roasted? The humble potato deserves a starring role on your plate today."
       }
     ],
     "02-09": [
@@ -1140,7 +1218,8 @@
           "Pepperoni remains the most popular pizza topping in the United States."
         ],
         "name": "National Pizza Day",
-        "slug": "national-pizza-day"
+        "slug": "national-pizza-day",
+        "tagline": "Pepperoni, plain cheese, or pineapple? No topping debate can stop you from grabbing a slice today."
       },
       {
         "date": "02-09",
@@ -1152,7 +1231,8 @@
           "Many individuals find the quiet, enclosed environment of a bathroom, especially during a bath, to be exceptionally conducive to focused reading and profound relaxation."
         ],
         "name": "Read in the Bathtub Day",
-        "slug": "read-in-the-bathtub-day"
+        "slug": "read-in-the-bathtub-day",
+        "tagline": "Warm water, a good book, and nowhere to be. Just keep the pages dry."
       }
     ],
     "02-10": [
@@ -1166,7 +1246,8 @@
           "In 18th-century England, Jonas Hanway is famously credited with popularizing the use of umbrellas for rain, enduring years of public ridicule for carrying one."
         ],
         "name": "National Umbrella Day",
-        "slug": "national-umbrella-day"
+        "slug": "national-umbrella-day",
+        "tagline": "Once a status symbol for shade, now your best friend in a downpour. Give your umbrella some love today."
       },
       {
         "date": "02-10",
@@ -1179,7 +1260,8 @@
           "The basic Plimsoll Line symbol is a circle intersected by a horizontal line, often accompanied by letters indicating different loading conditions for various water types and seasons."
         ],
         "name": "Plimsoll Day",
-        "slug": "plimsoll-day"
+        "slug": "plimsoll-day",
+        "tagline": "Samuel Plimsoll, \"The Seamen's Friend,\" fought for the hull mark showing a ship's safe load limit. Thank him for safer seas."
       }
     ],
     "02-11": [
@@ -1193,7 +1275,8 @@
           "Sit-down strikes were a revolutionary tactic, preventing companies from using strikebreakers or removing equipment, thus exerting immense pressure for negotiations."
         ],
         "name": "White T-Shirt Day",
-        "slug": "white-t-shirt-day"
+        "slug": "white-t-shirt-day",
+        "tagline": "Wear a white shirt to honor the 1936-37 Flint Sit-Down Strike, when GM workers stood together and won."
       },
       {
         "date": "02-11",
@@ -1205,7 +1288,8 @@
           "The purpose of the day is to recognize inventors, encourage young people to consider inventing as a career, and promote the benefits of invention to humankind."
         ],
         "name": "National Inventors' Day",
-        "slug": "national-inventors-day"
+        "slug": "national-inventors-day",
+        "tagline": "It's Thomas Edison's birthday, and he held over a thousand patents. What would you invent? Sketch it out today."
       }
     ],
     "02-12": [
@@ -1219,7 +1303,8 @@
           "The five-year voyage of HMS Beagle (1831-1836) was pivotal in shaping Darwin's ideas, especially his observations in the Galápagos Islands."
         ],
         "name": "Darwin Day",
-        "slug": "darwin-day"
+        "slug": "darwin-day",
+        "tagline": "Happy birthday, Charles Darwin! Celebrate science today: visit a museum, watch some nature, ask big questions."
       },
       {
         "date": "02-12",
@@ -1231,7 +1316,8 @@
           "It is a British Christmas staple, often prepared on 'Stir-up Sunday' (the last Sunday before Advent) and traditionally served flaming with brandy, sometimes containing silver charms for good luck."
         ],
         "name": "Plum Pudding Day",
-        "slug": "plum-pudding-day"
+        "slug": "plum-pudding-day",
+        "tagline": "Surprise: plum pudding usually has no plums! \"Plum\" once meant raisins and currants. Some serve it flaming."
       }
     ],
     "02-13": [
@@ -1245,7 +1331,8 @@
           "Radio remains the most widely consumed medium worldwide, reaching an estimated 4 billion people globally."
         ],
         "name": "World Radio Day",
-        "slug": "world-radio-day"
+        "slug": "world-radio-day",
+        "tagline": "Tune in! UNESCO made it official in 2011. Find a local station today and enjoy the voices of your community."
       },
       {
         "date": "02-13",
@@ -1257,7 +1344,8 @@
           "Leslie Knope famously described it as 'Ladies celebrating ladies.'"
         ],
         "name": "Galentine's Day",
-        "slug": "galentines-day"
+        "slug": "galentines-day",
+        "tagline": "Brunch, gifts, or a long chat with your best gals. Today is all about the friends who've always got your back."
       }
     ],
     "02-14": [
@@ -1274,7 +1362,8 @@
           "In some countries, like Japan, it is customary for women to give chocolates to men on Valentine's Day, with men reciprocating a month later on White Day."
         ],
         "name": "Valentine's Day",
-        "slug": "valentine-s-day"
+        "slug": "valentine-s-day",
+        "tagline": "Cards, flowers, chocolate, or a simple \"I love you.\" Show your partner, friends, and family some heart today."
       },
       {
         "date": "02-14",
@@ -1289,7 +1378,8 @@
           "Upon its opening in 2021, Ain Dubai was the world's tallest Ferris wheel, reaching 820 feet (250 meters)."
         ],
         "name": "Ferris Wheel Day",
-        "slug": "ferris-wheel-day"
+        "slug": "ferris-wheel-day",
+        "tagline": "Happy birthday, George Ferris! His giant wheel debuted at Chicago's 1893 World's Fair. Climb aboard and enjoy the view."
       }
     ],
     "02-15": [
@@ -1303,7 +1393,8 @@
           "Many interpret the day as an 'anti-Valentine's Day,' emphasizing self-love, independence, and the value of platonic relationships over romantic partnerships."
         ],
         "name": "Singles Awareness Day",
-        "slug": "singles-awareness-day"
+        "slug": "singles-awareness-day",
+        "tagline": "Single and thriving? Treat yourself, call your friends, and enjoy the half-price chocolate."
       },
       {
         "date": "02-15",
@@ -1315,7 +1406,8 @@
           "Modern gumdrops often utilize gelatin or pectin as gelling agents and come in a wide variety of vibrant fruit and spice flavors, typically coated in granulated sugar."
         ],
         "name": "Gumdrop Day",
-        "slug": "gumdrop-day"
+        "slug": "gumdrop-day",
+        "tagline": "Spice or fruity? Grab a handful of chewy, colorful gumdrops and keep the Valentine's sweetness going."
       }
     ],
     "02-16": [
@@ -1329,11 +1421,12 @@
           "While the Act was signed in 1918, full international recognition and consolidation of independence took several years due to ongoing conflicts and political turmoil in the region after World War I."
         ],
         "name": "Lithuanian Independence Day",
-        "slug": "lithuanian-independence-day"
+        "slug": "lithuanian-independence-day",
+        "tagline": "In 1918 the Council of Lithuania signed the act restoring the state. Today Lithuania celebrates with parades and ceremonies."
       },
       {
         "date": "02-16",
-        "description": "Do a Grouch a Favor Day, observed annually on February 16th, is an unofficial holiday dedicated to spreading kindness and positivity to those who might need it most \nis the perpetually grumpy or ill-tempered individuals in our lives. The day encourages people to perform small acts of service, offer a kind word, or simply extend a favor to someone known for their sour disposition, hoping to brighten their day, even if only momentarily.",
+        "description": "Do a Grouch a Favor Day, observed annually on February 16th, is an unofficial holiday dedicated to spreading kindness and positivity to those who might need it most is the perpetually grumpy or ill-tempered individuals in our lives. The day encourages people to perform small acts of service, offer a kind word, or simply extend a favor to someone known for their sour disposition, hoping to brighten their day, even if only momentarily.",
         "emoji": "😠",
         "funFacts": [
           "This unofficial observance encourages acts of kindness towards those perceived as grumpy or ill-tempered.",
@@ -1341,7 +1434,8 @@
           "The character Oscar the Grouch from Sesame Street is often associated with the concept of a 'grouch', embodying a curmudgeonly yet beloved disposition."
         ],
         "name": "Do a Grouch a Favor Day",
-        "slug": "do-a-grouch-a-favor-day"
+        "slug": "do-a-grouch-a-favor-day",
+        "tagline": "Know a grump? Surprise them with a kind word or a small favor. You might get a smile. Maybe."
       }
     ],
     "02-17": [
@@ -1357,7 +1451,8 @@
           "The holiday aims to inspire people to integrate kindness into their daily lives, not just on one specific day."
         ],
         "name": "Random Acts of Kindness Day",
-        "slug": "random-acts-of-kindness-day"
+        "slug": "random-acts-of-kindness-day",
+        "tagline": "Pay for someone's coffee, leave a nice note, hold the door. Small kindness, big ripple."
       },
       {
         "date": "02-17",
@@ -1371,7 +1466,8 @@
           "Sauerkraut, a popular fermented cabbage dish, was a staple for sailors in the past to prevent scurvy on long voyages."
         ],
         "name": "Cabbage Day",
-        "slug": "cabbage-day"
+        "slug": "cabbage-day",
+        "tagline": "Coleslaw, cabbage rolls, sauerkraut, stir-fry... Give this crunchy, leafy hero a spot at dinner."
       }
     ],
     "02-18": [
@@ -1385,7 +1481,8 @@
           "The 'legs' or 'tears' seen in a wine glass are an indicator of alcohol content and viscosity, not necessarily quality or sweetness."
         ],
         "name": "National Drink Wine Day",
-        "slug": "national-drink-wine-day"
+        "slug": "national-drink-wine-day",
+        "tagline": "For the grown-ups: pour a glass of something new and toast wine's long history. Cheers, responsibly."
       },
       {
         "date": "02-18",
@@ -1397,7 +1494,8 @@
           "The name 'Pluto' was suggested by an 11-year-old girl named Venetia Burney from Oxford, England, after the Roman god of the underworld."
         ],
         "name": "Pluto Discovery Day",
-        "slug": "pluto-discovery-day"
+        "slug": "pluto-discovery-day",
+        "tagline": "In 1930 Clyde Tombaugh spotted Pluto from Lowell Observatory in Flagstaff. Planet or not, give it a wave tonight."
       }
     ],
     "02-19": [
@@ -1412,7 +1510,8 @@
           "Chocolate mint has been a favored flavor combination in confectionery for centuries, with its presence noted in various European sweet traditions."
         ],
         "name": "National Chocolate Mint Day",
-        "slug": "national-chocolate-mint-day"
+        "slug": "national-chocolate-mint-day",
+        "tagline": "Cool mint meets rich chocolate. Candies, desserts, or a minty cocoa all count today."
       },
       {
         "date": "02-19",
@@ -1424,7 +1523,8 @@
           "While it might seem like a simple test of strength, successful tug-of-war teams often employ specific techniques, coordination, and rhythm to gain an advantage."
         ],
         "name": "National Tug-of-War Day",
-        "slug": "national-tug-of-war-day"
+        "slug": "national-tug-of-war-day",
+        "tagline": "Grab a rope and pick your team. On three: pull! Teamwork wins this one."
       }
     ],
     "02-20": [
@@ -1440,7 +1540,8 @@
           "Adopting a pet from an animal shelter or rescue organization provides a loving home for an animal in need and helps combat pet overpopulation."
         ],
         "name": "Love Your Pet Day",
-        "slug": "love-your-pet-day"
+        "slug": "love-your-pet-day",
+        "tagline": "Extra treats, a longer walk, belly rubs on demand. Today your furry, feathered, or scaly friend runs the house."
       },
       {
         "date": "02-20",
@@ -1453,7 +1554,8 @@
           "The earliest known written recipe for muffins appeared in 'The Art of Cookery Made Plain and Easy' by Hannah Glasse in 1747."
         ],
         "name": "Muffin Day",
-        "slug": "muffin-day"
+        "slug": "muffin-day",
+        "tagline": "Blueberry, corn, chocolate chip? Bake a batch of muffins and share them warm."
       }
     ],
     "02-21": [
@@ -1467,7 +1569,8 @@
           "Traditionally, sticky buns are baked with the sticky topping and nuts (most commonly pecans) at the bottom of the pan, then flipped over after baking so the sweet glaze coats the entire bun."
         ],
         "name": "National Sticky Bun Day",
-        "slug": "national-sticky-bun-day"
+        "slug": "national-sticky-bun-day",
+        "tagline": "Cinnamon, pecans, and gooey caramel that drips down when you flip the pan. Breakfast is sorted."
       },
       {
         "date": "02-21",
@@ -1479,7 +1582,8 @@
           "Trevithick's pioneering engine, while a success, proved too heavy for the brittle cast-iron plateways of its time, leading to frequent breakages and hindering its immediate widespread adoption."
         ],
         "name": "First Steam Locomotive Journey Day",
-        "slug": "first-steam-locomotive-journey-day"
+        "slug": "first-steam-locomotive-journey-day",
+        "tagline": "Choo-choo! In 1804 Richard Trevithick's steam locomotive made its first railway run and changed travel forever."
       }
     ],
     "02-22": [
@@ -1493,7 +1597,8 @@
           "The Margarita is consistently ranked among the most popular cocktails globally, known for its refreshing and vibrant taste."
         ],
         "name": "National Margarita Day",
-        "slug": "national-margarita-day"
+        "slug": "national-margarita-day",
+        "tagline": "Grown-ups: tequila, lime, and orange liqueur with a salted rim. Frozen or on the rocks? Cheers!"
       },
       {
         "date": "02-22",
@@ -1506,7 +1611,8 @@
           "Her creation demonstrated that cells from an adult animal could be reprogrammed to create an entirely new organism, challenging previous scientific assumptions."
         ],
         "name": "Dolly the Sheep Day",
-        "slug": "dolly-the-sheep-day"
+        "slug": "dolly-the-sheep-day",
+        "tagline": "Hello, Dolly! On this day in 1997, Scotland's Roslin Institute announced the first clone of an adult mammal: a sheep."
       }
     ],
     "02-23": [
@@ -1520,7 +1626,8 @@
           "One of the earliest known published recipes for banana bread appeared in the 1933 'Balanced Recipes' cookbook from Pillsbury."
         ],
         "name": "National Banana Bread Day",
-        "slug": "national-banana-bread-day"
+        "slug": "national-banana-bread-day",
+        "tagline": "Got spotty bananas? Perfect. Bake a loaf of banana bread, share a slice, and waste nothing."
       },
       {
         "date": "02-23",
@@ -1532,7 +1639,8 @@
           "Sweden is a dominant force in international curling, with a history of achieving significant success in both men's and women's competitions at the World Championships and Olympic Games."
         ],
         "name": "Curling Day (Sweden)",
-        "slug": "curling-day-sweden"
+        "slug": "curling-day-sweden",
+        "tagline": "Sweden celebrates Curlingens Dag! Slide the stone, sweep like mad, and admire a game of precision and teamwork."
       }
     ],
     "02-24": [
@@ -1546,7 +1654,8 @@
           "Beyond being a standalone snack, tortilla chips serve as the fundamental base for iconic dishes such as nachos and are an indispensable staple alongside a variety of popular dips."
         ],
         "name": "National Tortilla Chip Day",
-        "slug": "national-tortilla-chip-day"
+        "slug": "national-tortilla-chip-day",
+        "tagline": "Salsa, guac, or queso? Grab a bag of tortilla chips, or go big and build a plate of nachos."
       },
       {
         "date": "02-24",
@@ -1558,7 +1667,8 @@
           "While its exact origin is debated, one popular theory suggests the word \"cocktail\" comes from the practice of stirring mixed drinks with a rooster's tail feather, given its colorful appearance."
         ],
         "name": "World Bartender Day",
-        "slug": "world-bartender-day"
+        "slug": "world-bartender-day",
+        "tagline": "Here's to the people who shake, stir, and remember your usual. Say thanks to a bartender today."
       }
     ],
     "02-25": [
@@ -1573,7 +1683,8 @@
           "In 1939, a bill was proposed in the Maine Legislature aiming to outlaw tomatoes in clam chowder, a testament to the passionate regional debates over its proper preparation."
         ],
         "name": "National Clam Chowder Day",
-        "slug": "national-clam-chowder-day"
+        "slug": "national-clam-chowder-day",
+        "tagline": "Creamy New England or tomato-red Manhattan? Grab a spoon and pick your side of the chowder debate."
       },
       {
         "date": "02-25",
@@ -1586,7 +1697,8 @@
           "Actor Lee Majors, who portrayed Steve Austin, performed many of the character's signature slow-motion stunts himself."
         ],
         "name": "International Bionic Man Day",
-        "slug": "international-bionic-man-day"
+        "slug": "international-bionic-man-day",
+        "tagline": "Better, stronger, faster! The Six Million Dollar Man pilot premiered in 1973. Cue the slow-motion run."
       }
     ],
     "02-26": [
@@ -1602,7 +1714,8 @@
           "The mystery of the disappearing sock has been a subject of numerous informal 'scientific' studies and comedic essays."
         ],
         "name": "Left Sock Day",
-        "slug": "left-sock-day"
+        "slug": "left-sock-day",
+        "tagline": "Where do left socks go? Nobody knows. Wear a mismatched pair today in honor of the lost ones."
       },
       {
         "date": "02-26",
@@ -1614,7 +1727,8 @@
           "The characteristic green color of pistachio kernels is primarily due to the presence of chlorophyll, which is retained because of specific carotenoids and anthocyanins found in the nut, preventing the breakdown of the green pigment."
         ],
         "name": "Pistachio Day",
-        "slug": "pistachio-day"
+        "slug": "pistachio-day",
+        "tagline": "Crack a shell, snack on the little green nut, or grab pistachio ice cream. One of the oldest tree nuts deserves it."
       }
     ],
     "02-27": [
@@ -1630,7 +1744,8 @@
           "Strawberries are rich in Vitamin C."
         ],
         "name": "National Strawberry Day",
-        "slug": "national-strawberry-day"
+        "slug": "national-strawberry-day",
+        "tagline": "Strawberries in February? Yes, please. Eat them fresh, blend a smoothie, or pile them on ice cream."
       },
       {
         "date": "02-27",
@@ -1642,7 +1757,8 @@
           "They possess an extraordinary sense of smell, capable of detecting seals under three feet of snow from nearly 20 miles away, making them highly efficient hunters."
         ],
         "name": "International Polar Bear Day",
-        "slug": "international-polar-bear-day"
+        "slug": "international-polar-bear-day",
+        "tagline": "Polar bears need sea ice to hunt, and it's melting. Learn how Polar Bears International helps, and spread the word."
       }
     ],
     "02-28": [
@@ -1656,7 +1772,8 @@
           "The Ikebana tradition, a highly disciplined Japanese art form of flower arrangement, emphasizes harmony, line, color, and space."
         ],
         "name": "Floral Design Day",
-        "slug": "floral-design-day"
+        "slug": "floral-design-day",
+        "tagline": "Pick up a few stems and try your own arrangement, or thank a florist for turning flowers into art."
       },
       {
         "date": "02-28",
@@ -1669,7 +1786,8 @@
           "While often rumored to be named after New York and London, DuPont maintains that \"nylon\" was a deliberately coined, meaningless word."
         ],
         "name": "Nylon Invention Day",
-        "slug": "nylon-invention-day"
+        "slug": "nylon-invention-day",
+        "tagline": "Your jacket, backpack, and toothbrush owe a lot to 1935, when Wallace Carothers' DuPont team created nylon."
       }
     ],
     "02-29": [
@@ -9949,11 +10067,12 @@
           "The holiday emphasizes productivity and the satisfaction of completing tasks before a major transition."
         ],
         "name": "Tick Tock Day",
-        "slug": "tick-tock-day"
+        "slug": "tick-tock-day",
+        "tagline": "Hear that ticking? The year is almost over. Pick one thing you meant to finish and knock it out today."
       },
       {
         "date": "12-29",
-        "description": "Still Need to Do Day\" on December 29th humorously acknowledges the persistent backlog of tasks, errands, and commitments that individuals find themselves facing just before the year concludes. It serves as a lighthearted, yet often relatable, reminder to either frantically finish lingering items or to accept that some things will simply carry over into the new year, embodying the last-minute scramble of end-of-year responsibilities.",
+        "description": "Still Need to Do Day on December 29th humorously acknowledges the persistent backlog of tasks, errands, and commitments that individuals find themselves facing just before the year concludes. It serves as a lighthearted, yet often relatable, reminder to either frantically finish lingering items or to accept that some things will simply carry over into the new year, embodying the last-minute scramble of end-of-year responsibilities.",
         "emoji": "📝⏳",
         "funFacts": [
           "Many organizations and individuals often rush to complete administrative and financial tasks, such as making tax-deductible donations, before the calendar year officially ends.",
@@ -9961,7 +10080,8 @@
           "Psychological research indicates that the 'endowment effect' can make people feel a stronger sense of ownership and urgency over tasks they've already started, even if unfinished."
         ],
         "name": "Still Need to Do Day",
-        "slug": "still-need-to-do-day"
+        "slug": "still-need-to-do-day",
+        "tagline": "That to-do list from January? Today you either finish it or officially roll it into next year. Both count."
       }
     ],
     "12-30": [
@@ -9978,7 +10098,8 @@
           "In some cultures, bacon is an essential part of festive meals and traditions."
         ],
         "name": "Bacon Day",
-        "slug": "bacon-day"
+        "slug": "bacon-day",
+        "tagline": "Crispy or chewy? There are no wrong answers today, only more bacon."
       },
       {
         "date": "12-30",
@@ -9993,7 +10114,8 @@
           "The scent of pine needles is often associated with stress reduction and improved mood."
         ],
         "name": "Falling Needles Family Fest Day",
-        "slug": "falling-needles-family-fest-day"
+        "slug": "falling-needles-family-fest-day",
+        "tagline": "Your Christmas tree is shedding everywhere. Grab the family, share favorite holiday memories, and make cleanup a party."
       }
     ],
     "12-31": [
@@ -10010,7 +10132,8 @@
           "The act of writing down pros and cons can be a powerful tool to visualize and evaluate choices."
         ],
         "name": "Make Up Your Mind Day",
-        "slug": "make-up-your-mind-day"
+        "slug": "make-up-your-mind-day",
+        "tagline": "That decision you've dodged all year? Today's the day. Make the call and start the new year decided."
       },
       {
         "date": "12-31",
@@ -10025,7 +10148,8 @@
           "The benefits extend beyond productivity, fostering better problem-solving skills and encouraging innovative thinking."
         ],
         "name": "No Interruptions Day",
-        "slug": "no-interruptions-day"
+        "slug": "no-interruptions-day",
+        "tagline": "Silence the pings, close the tabs, and give one thing your full attention. The world can wait an hour."
       }
     ]
   },
