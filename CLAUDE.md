@@ -32,6 +32,7 @@ This repo is the public website (www.obscureholidaycalendar.com, served from Git
    - "Also on this date" sibling links;
    - neighbouring days' "Continue your streak" links;
    - the sitemaps (`python3 generate_sitemaps.py`; static pages are listed in its `STATIC_PAGE_PATHS`).
+   - its share image: `node tools/og/build_og_images.js <slug>` writes `assets/og/<slug>.jpg` and points the page's og:image/twitter:image at it (see `tools/og/README.md`).
 5. **Commit and push.** Commit only the files from this change. Leave unrelated work-in-progress uncommitted; see "Paused work" below.
 
 Mobile apps need no rebuild for a new holiday; they read Firebase directly.
