@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [ "MK57Y9HCDN.codeman8806.Obscure-Holiday-Calendar" ],
+        "components": [
+          { "/": "/holiday/*", "comment": "A holiday page opens that holiday in the app" },
+          { "/": "/play/*", "comment": "Holidle opens the in-app Holidle" }
+        ]
+      }
+    ]
+  },
+  "webcredentials": { "apps": [] }
+}
